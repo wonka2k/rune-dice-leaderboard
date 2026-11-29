@@ -1,0 +1,19 @@
+{
+ "kind": "daily",
+ "period": "2026-11-29",
+ "final": false,
+ "updatedUtc": "2026-11-29T00:26:23+00:00",
+ "players": 2,
+ "top": [
+  {
+   "place": 1,
+   "score": 2456,
+   "name": "harald"
+  },
+  {
+   "place": 2,
+   "score": 1280,
+   "name": "Malicoire"
+  }
+ ]
+}
