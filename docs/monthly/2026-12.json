@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-11-29T17:39:49+00:00",
+ "updatedUtc": "2026-11-29T18:24:32+00:00",
  "rules": {
   "points": [
    25,
@@ -422,7 +422,7 @@
   },
   {
    "place": 41,
-   "name": "Koybe",
+   "name": "Kepslok",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -432,7 +432,7 @@
   },
   {
    "place": 42,
-   "name": "dagumym",
+   "name": "Koybe",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -442,7 +442,7 @@
   },
   {
    "place": 43,
-   "name": "romantiqueamour01",
+   "name": "dagumym",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -452,7 +452,7 @@
   },
   {
    "place": 44,
-   "name": "Larran",
+   "name": "romantiqueamour01",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -462,7 +462,7 @@
   },
   {
    "place": 45,
-   "name": "Melancholic_Kun",
+   "name": "Larran",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -472,7 +472,7 @@
   },
   {
    "place": 46,
-   "name": "esinel",
+   "name": "Melancholic_Kun",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -482,7 +482,7 @@
   },
   {
    "place": 47,
-   "name": "polão da penha zona leste",
+   "name": "esinel",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -492,7 +492,7 @@
   },
   {
    "place": 48,
-   "name": "kosmos-s",
+   "name": "polão da penha zona leste",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -502,7 +502,7 @@
   },
   {
    "place": 49,
-   "name": "Domsie",
+   "name": "kosmos-s",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,
@@ -512,7 +512,7 @@
   },
   {
    "place": 50,
-   "name": "Tehkjel",
+   "name": "Domsie",
    "points": 5,
    "dailyPoints": 0,
    "weeklyPoints": 5,

@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W48",
  "final": false,
- "updatedUtc": "2026-11-29T17:39:49+00:00",
- "players": 154,
+ "updatedUtc": "2026-11-29T18:24:32+00:00",
+ "players": 156,
  "top": [
   {
    "place": 1,
@@ -207,53 +207,53 @@
   },
   {
    "place": 41,
+   "score": 11081,
+   "name": "Kepslok"
+  },
+  {
+   "place": 42,
    "score": 11009,
    "name": "Koybe"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 10945,
    "name": "dagumym"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 10939,
    "name": "romantiqueamour01"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 10810,
    "name": "Larran"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 10742,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 10642,
    "name": "esinel"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 10565,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 10465,
    "name": "kosmos-s"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 10416,
    "name": "Domsie"
-  },
-  {
-   "place": 50,
-   "score": 10330,
-   "name": "Tehkjel"
   }
  ]
 }
