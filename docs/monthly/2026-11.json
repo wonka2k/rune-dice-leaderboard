@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-11",
  "final": false,
- "updatedUtc": "2026-11-30T01:55:17+00:00",
+ "updatedUtc": "2026-11-30T07:55:07+00:00",
  "rules": {
   "points": [
    25,
@@ -43,12 +43,12 @@
   {
    "place": 3,
    "name": "nknp11092019",
-   "points": 330,
-   "dailyPoints": 115,
+   "points": 348,
+   "dailyPoints": 133,
    "weeklyPoints": 215,
    "wins": 1,
-   "top10": 13,
-   "played": 20
+   "top10": 14,
+   "played": 21
   },
   {
    "place": 4,
@@ -102,16 +102,6 @@
   },
   {
    "place": 9,
-   "name": "pplzu",
-   "points": 97,
-   "dailyPoints": 92,
-   "weeklyPoints": 5,
-   "wins": 0,
-   "top10": 10,
-   "played": 15
-  },
-  {
-   "place": 10,
    "name": "Chekov",
    "points": 95,
    "dailyPoints": 90,
@@ -119,6 +109,16 @@
    "wins": 0,
    "top10": 10,
    "played": 16
+  },
+  {
+   "place": 10,
+   "name": "pplzu",
+   "points": 87,
+   "dailyPoints": 82,
+   "weeklyPoints": 5,
+   "wins": 0,
+   "top10": 10,
+   "played": 15
   },
   {
    "place": 11,
@@ -163,11 +163,11 @@
   {
    "place": 15,
    "name": "thor",
-   "points": 45,
-   "dailyPoints": 35,
+   "points": 42,
+   "dailyPoints": 32,
    "weeklyPoints": 10,
    "wins": 0,
-   "top10": 2,
+   "top10": 1,
    "played": 20
   },
   {
@@ -192,16 +192,6 @@
   },
   {
    "place": 18,
-   "name": "omberzombie",
-   "points": 37,
-   "dailyPoints": 27,
-   "weeklyPoints": 10,
-   "wins": 0,
-   "top10": 1,
-   "played": 20
-  },
-  {
-   "place": 19,
    "name": "skrrtBaba",
    "points": 36,
    "dailyPoints": 31,
@@ -211,7 +201,7 @@
    "played": 7
   },
   {
-   "place": 20,
+   "place": 19,
    "name": "SwedishIG",
    "points": 35,
    "dailyPoints": 30,
@@ -221,7 +211,7 @@
    "played": 11
   },
   {
-   "place": 21,
+   "place": 20,
    "name": "Neycon",
    "points": 35,
    "dailyPoints": 0,
@@ -231,14 +221,24 @@
    "played": 2
   },
   {
-   "place": 22,
-   "name": "harmlessmostly",
-   "points": 32,
-   "dailyPoints": 22,
-   "weeklyPoints": 10,
+   "place": 21,
+   "name": "james",
+   "points": 34,
+   "dailyPoints": 34,
+   "weeklyPoints": 0,
    "wins": 0,
    "top10": 2,
-   "played": 17
+   "played": 12
+  },
+  {
+   "place": 22,
+   "name": "Stern Howard",
+   "points": 32,
+   "dailyPoints": 17,
+   "weeklyPoints": 15,
+   "wins": 0,
+   "top10": 2,
+   "played": 10
   },
   {
    "place": 23,
@@ -252,6 +252,16 @@
   },
   {
    "place": 24,
+   "name": "imsobad",
+   "points": 30,
+   "dailyPoints": 30,
+   "weeklyPoints": 0,
+   "wins": 0,
+   "top10": 2,
+   "played": 16
+  },
+  {
+   "place": 25,
    "name": "Larran",
    "points": 30,
    "dailyPoints": 20,
@@ -261,7 +271,7 @@
    "played": 14
   },
   {
-   "place": 25,
+   "place": 26,
    "name": "GodWeasel",
    "points": 29,
    "dailyPoints": 19,
@@ -271,7 +281,7 @@
    "played": 20
   },
   {
-   "place": 26,
+   "place": 27,
    "name": "toranaga1985",
    "points": 28,
    "dailyPoints": 23,
@@ -281,27 +291,27 @@
    "played": 7
   },
   {
-   "place": 27,
-   "name": "Mihakiy",
-   "points": 27,
-   "dailyPoints": 27,
-   "weeklyPoints": 0,
-   "wins": 0,
-   "top10": 3,
-   "played": 7
-  },
-  {
    "place": 28,
-   "name": "imsobad",
-   "points": 27,
-   "dailyPoints": 27,
-   "weeklyPoints": 0,
+   "name": "omberzombie",
+   "points": 28,
+   "dailyPoints": 18,
+   "weeklyPoints": 10,
    "wins": 0,
-   "top10": 2,
-   "played": 16
+   "top10": 0,
+   "played": 20
   },
   {
    "place": 29,
+   "name": "greg.saunders",
+   "points": 28,
+   "dailyPoints": 18,
+   "weeklyPoints": 10,
+   "wins": 0,
+   "top10": 0,
+   "played": 20
+  },
+  {
+   "place": 30,
    "name": "Ascent",
    "points": 27,
    "dailyPoints": 2,
@@ -311,18 +321,8 @@
    "played": 4
   },
   {
-   "place": 30,
-   "name": "romantiqueamour01",
-   "points": 27,
-   "dailyPoints": 17,
-   "weeklyPoints": 10,
-   "wins": 0,
-   "top10": 0,
-   "played": 19
-  },
-  {
    "place": 31,
-   "name": "greg.saunders",
+   "name": "romantiqueamour01",
    "points": 27,
    "dailyPoints": 17,
    "weeklyPoints": 10,
@@ -392,6 +392,16 @@
   },
   {
    "place": 38,
+   "name": "harmlessmostly",
+   "points": 25,
+   "dailyPoints": 15,
+   "weeklyPoints": 10,
+   "wins": 0,
+   "top10": 1,
+   "played": 17
+  },
+  {
+   "place": 39,
    "name": "Draghmar 🐲",
    "points": 24,
    "dailyPoints": 19,
@@ -401,7 +411,7 @@
    "played": 17
   },
   {
-   "place": 39,
+   "place": 40,
    "name": "WhoAmIDoctor",
    "points": 24,
    "dailyPoints": 14,
@@ -411,7 +421,7 @@
    "played": 9
   },
   {
-   "place": 40,
+   "place": 41,
    "name": "numasan",
    "points": 24,
    "dailyPoints": 14,
@@ -421,7 +431,17 @@
    "played": 16
   },
   {
-   "place": 41,
+   "place": 42,
+   "name": "gcillo",
+   "points": 24,
+   "dailyPoints": 14,
+   "weeklyPoints": 10,
+   "wins": 0,
+   "top10": 0,
+   "played": 16
+  },
+  {
+   "place": 43,
    "name": "Dingus",
    "points": 23,
    "dailyPoints": 13,
@@ -431,37 +451,7 @@
    "played": 15
   },
   {
-   "place": 42,
-   "name": "gcillo",
-   "points": 23,
-   "dailyPoints": 13,
-   "weeklyPoints": 10,
-   "wins": 0,
-   "top10": 0,
-   "played": 15
-  },
-  {
-   "place": 43,
-   "name": "Stern Howard",
-   "points": 22,
-   "dailyPoints": 7,
-   "weeklyPoints": 15,
-   "wins": 0,
-   "top10": 1,
-   "played": 9
-  },
-  {
    "place": 44,
-   "name": "james",
-   "points": 22,
-   "dailyPoints": 22,
-   "weeklyPoints": 0,
-   "wins": 0,
-   "top10": 1,
-   "played": 11
-  },
-  {
-   "place": 45,
    "name": "Undead",
    "points": 22,
    "dailyPoints": 12,
@@ -471,7 +461,7 @@
    "played": 14
   },
   {
-   "place": 46,
+   "place": 45,
    "name": "jlb.bourdeau",
    "points": 22,
    "dailyPoints": 12,
@@ -481,7 +471,7 @@
    "played": 14
   },
   {
-   "place": 47,
+   "place": 46,
    "name": "Lola",
    "points": 22,
    "dailyPoints": 12,
@@ -491,7 +481,7 @@
    "played": 14
   },
   {
-   "place": 48,
+   "place": 47,
    "name": "Freep",
    "points": 21,
    "dailyPoints": 16,
@@ -501,7 +491,7 @@
    "played": 3
   },
   {
-   "place": 49,
+   "place": 48,
    "name": "no-kitty-no-life",
    "points": 21,
    "dailyPoints": 11,
@@ -511,8 +501,18 @@
    "played": 4
   },
   {
-   "place": 50,
+   "place": 49,
    "name": "h0ppet0ssE",
+   "points": 21,
+   "dailyPoints": 11,
+   "weeklyPoints": 10,
+   "wins": 0,
+   "top10": 0,
+   "played": 13
+  },
+  {
+   "place": 50,
+   "name": "Unemployed duke",
    "points": 21,
    "dailyPoints": 11,
    "weeklyPoints": 10,
