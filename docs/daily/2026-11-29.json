@@ -1,9 +1,9 @@
 {
  "kind": "daily",
  "period": "2026-11-29",
- "final": false,
- "updatedUtc": "2026-11-29T23:57:52+00:00",
- "players": 111,
+ "final": true,
+ "updatedUtc": "2026-11-30T01:55:17+00:00",
+ "players": 113,
  "top": [
   {
    "place": 1,
@@ -227,33 +227,33 @@
   },
   {
    "place": 45,
+   "score": 1778,
+   "name": "cssv"
+  },
+  {
+   "place": 46,
    "score": 1771,
    "name": "harmlessmostly"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 1765,
    "name": "Brocolate Chip"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 1755,
    "name": "Kotey"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 1747,
    "name": "Дед"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 1742,
    "name": "gegel.hune"
-  },
-  {
-   "place": 50,
-   "score": 1734,
-   "name": "Leo"
   }
  ]
 }
