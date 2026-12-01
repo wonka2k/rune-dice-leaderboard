@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W48",
  "final": false,
- "updatedUtc": "2026-11-30T21:13:02+00:00",
- "players": 175,
+ "updatedUtc": "2026-12-01T06:21:29+00:00",
+ "players": 179,
  "top": [
   {
    "place": 1,
@@ -62,73 +62,73 @@
   },
   {
    "place": 12,
+   "score": 15304,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 13,
    "score": 14696,
    "name": "Neycon"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 14255,
    "name": "grichill"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 14192,
    "name": "lautinho"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 13985,
    "name": "romantiqueamour01"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 13980,
    "name": "takodotpy"
   },
   {
-   "place": 17,
-   "score": 13965,
-   "name": "NightMonkey"
+   "place": 18,
+   "score": 13516,
+   "name": "teo.8989"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 13388,
    "name": "thor"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 13354,
    "name": "Noname"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 13301,
    "name": "xd"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 13058,
    "name": "sinnergonetohell"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 12993,
    "name": "GoodOldPeet"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 12960,
    "name": "donutman"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 12939,
    "name": "juliosisson"
-  },
-  {
-   "place": 25,
-   "score": 12937,
-   "name": "teo.8989"
   },
   {
    "place": 26,
@@ -217,43 +217,43 @@
   },
   {
    "place": 43,
+   "score": 11458,
+   "name": "papamoonkie"
+  },
+  {
+   "place": 44,
    "score": 11425,
    "name": "shit in my hands and clap"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 11362,
    "name": "hidamari983"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 11335,
    "name": "funahky0072"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 11326,
    "name": "Seyven"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 11282,
    "name": "Pimpy_Skrimpy"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 11174,
    "name": "MitterMak"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 11081,
    "name": "Kepslok"
-  },
-  {
-   "place": 50,
-   "score": 11009,
-   "name": "Koybe"
   }
  ]
 }

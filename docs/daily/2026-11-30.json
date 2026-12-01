@@ -1,19 +1,19 @@
 {
  "kind": "daily",
  "period": "2026-11-30",
- "final": false,
- "updatedUtc": "2026-11-30T21:13:02+00:00",
- "players": 104,
+ "final": true,
+ "updatedUtc": "2026-12-01T06:21:29+00:00",
+ "players": 117,
  "top": [
   {
    "place": 1,
-   "score": 17822,
-   "name": "Guilhão"
+   "score": 17923,
+   "name": "Lucyans"
   },
   {
    "place": 2,
-   "score": 15460,
-   "name": "Lucyans"
+   "score": 17822,
+   "name": "Guilhão"
   },
   {
    "place": 3,
@@ -32,228 +32,228 @@
   },
   {
    "place": 6,
+   "score": 5518,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 7,
    "score": 5394,
    "name": "pplzu"
   },
   {
-   "place": 7,
+   "place": 8,
    "score": 5314,
    "name": "Kwapmen"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 5039,
    "name": "Chekov"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 5020,
    "name": "imsobad"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 4763,
    "name": "james"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 4704,
    "name": "bichler70"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 4569,
    "name": "Stern Howard"
   },
   {
-   "place": 13,
+   "place": 14,
+   "score": 4479,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 15,
    "score": 4422,
    "name": "Caerie"
   },
   {
-   "place": 14,
+   "place": 16,
    "score": 4372,
    "name": "xd"
   },
   {
-   "place": 15,
+   "place": 17,
    "score": 4259,
    "name": "Mihakiy"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 4246,
    "name": "__TomBstOne__"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 4203,
    "name": "Luna寧"
   },
   {
-   "place": 18,
+   "place": 20,
+   "score": 4196,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 21,
    "score": 4168,
    "name": "Kepslok"
   },
   {
-   "place": 19,
+   "place": 22,
    "score": 4101,
    "name": "BlaZz<3R"
   },
   {
-   "place": 20,
+   "place": 23,
    "score": 4078,
    "name": "effrit"
   },
   {
-   "place": 21,
+   "place": 24,
    "score": 3942,
    "name": "GumboVariations"
   },
   {
-   "place": 22,
+   "place": 25,
    "score": 3940,
    "name": "Killerletz"
   },
   {
-   "place": 23,
+   "place": 26,
+   "score": 3845,
+   "name": "donutman"
+  },
+  {
+   "place": 27,
    "score": 3811,
    "name": "Koybe"
   },
   {
-   "place": 24,
+   "place": 28,
    "score": 3774,
    "name": "Groudox"
   },
   {
-   "place": 25,
+   "place": 29,
    "score": 3764,
    "name": "Hrumcia"
   },
   {
-   "place": 26,
+   "place": 30,
    "score": 3758,
    "name": "funahky0072"
   },
   {
-   "place": 27,
+   "place": 31,
    "score": 3687,
    "name": "NutriaHirsch"
   },
   {
-   "place": 28,
+   "place": 32,
    "score": 3658,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 29,
+   "place": 33,
    "score": 3640,
    "name": "greg.saunders"
   },
   {
-   "place": 30,
+   "place": 34,
    "score": 3630,
    "name": "hidamari983"
   },
   {
-   "place": 31,
+   "place": 35,
    "score": 3602,
    "name": "omberzombie"
   },
   {
-   "place": 32,
+   "place": 36,
    "score": 3541,
    "name": "Courtney Strike"
   },
   {
-   "place": 33,
+   "place": 37,
    "score": 3540,
    "name": "Larran"
   },
   {
-   "place": 34,
+   "place": 38,
    "score": 3533,
    "name": "h0ppet0ssE"
   },
   {
-   "place": 35,
+   "place": 39,
    "score": 3444,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 36,
+   "place": 40,
    "score": 3441,
    "name": "That Other Guy"
   },
   {
-   "place": 37,
+   "place": 41,
    "score": 3429,
    "name": "Pimpy_Skrimpy"
   },
   {
-   "place": 38,
+   "place": 42,
    "score": 3416,
    "name": "harmlessmostly"
   },
   {
-   "place": 39,
+   "place": 43,
    "score": 3415,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 40,
+   "place": 44,
    "score": 3393,
    "name": "tags2k"
   },
   {
-   "place": 41,
+   "place": 45,
    "score": 3390,
    "name": "Theoc"
   },
   {
-   "place": 42,
+   "place": 46,
    "score": 3370,
    "name": "Lisa"
   },
   {
-   "place": 43,
+   "place": 47,
    "score": 3370,
    "name": "FearLesS"
   },
   {
-   "place": 44,
+   "place": 48,
    "score": 3369,
    "name": "kashikoi26"
   },
   {
-   "place": 45,
+   "place": 49,
    "score": 3364,
    "name": "Filler"
   },
   {
-   "place": 46,
+   "place": 50,
    "score": 3351,
    "name": "nefffffffffff"
-  },
-  {
-   "place": 47,
-   "score": 3324,
-   "name": "papamoonkie"
-  },
-  {
-   "place": 48,
-   "score": 3257,
-   "name": "Buzuga"
-  },
-  {
-   "place": 49,
-   "score": 3169,
-   "name": "Zeronica"
-  },
-  {
-   "place": 50,
-   "score": 3162,
-   "name": "thor"
   }
  ]
 }
