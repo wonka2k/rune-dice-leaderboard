@@ -2,7 +2,7 @@
  "kind": "weekly",
  "period": "2026-W49",
  "final": false,
- "updatedUtc": "2026-12-04T07:46:16+00:00",
+ "updatedUtc": "2026-12-04T08:31:54+00:00",
  "players": 79,
  "top": [
   {
@@ -217,23 +217,23 @@
   },
   {
    "place": 43,
+   "score": 9544,
+   "name": "QR7"
+  },
+  {
+   "place": 44,
    "score": 9222,
    "name": "jacobrottmann"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 9197,
    "name": "ChenPe"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 9168,
    "name": "effrit"
-  },
-  {
-   "place": 46,
-   "score": 9053,
-   "name": "QR7"
   },
   {
    "place": 47,

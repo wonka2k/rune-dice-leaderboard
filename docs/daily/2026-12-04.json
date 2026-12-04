@@ -2,8 +2,8 @@
  "kind": "daily",
  "period": "2026-12-04",
  "final": false,
- "updatedUtc": "2026-12-04T07:46:16+00:00",
- "players": 41,
+ "updatedUtc": "2026-12-04T08:31:54+00:00",
+ "players": 42,
  "top": [
   {
    "place": 1,
@@ -187,26 +187,31 @@
   },
   {
    "place": 37,
+   "score": 1390,
+   "name": "Hitori"
+  },
+  {
+   "place": 38,
    "score": 1115,
    "name": "super_faz"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 838,
    "name": "Leviadon"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 808,
    "name": "agustinsebastiancabezas"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 608,
    "name": "Ago"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 582,
    "name": "MrRager"
   }
