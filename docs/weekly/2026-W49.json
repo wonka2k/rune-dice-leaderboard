@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W49",
  "final": false,
- "updatedUtc": "2026-12-05T17:01:58+00:00",
- "players": 103,
+ "updatedUtc": "2026-12-05T23:03:12+00:00",
+ "players": 107,
  "top": [
   {
    "place": 1,
@@ -17,243 +17,243 @@
   },
   {
    "place": 3,
+   "score": 26494,
+   "name": "Stern Howard"
+  },
+  {
+   "place": 4,
    "score": 22067,
    "name": "prostofilat"
   },
   {
-   "place": 4,
+   "place": 5,
    "score": 20171,
    "name": "Speiger"
   },
   {
-   "place": 5,
+   "place": 6,
    "score": 18788,
    "name": "公子小白"
   },
   {
-   "place": 6,
+   "place": 7,
    "score": 17525,
    "name": "funahky0072"
   },
   {
-   "place": 7,
+   "place": 8,
    "score": 17435,
    "name": "penguin_panguin"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 16965,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 16777,
    "name": "Tobal's Brothers"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 15378,
    "name": "thor"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 15300,
    "name": "romantiqueamour01"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 14788,
    "name": "NightMonkey"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 14733,
    "name": "Noname"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 14357,
    "name": "Great King Hank"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 14093,
    "name": "朔夜丶双树"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 14060,
    "name": "teo.8989"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 13847,
    "name": "Thibz"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 13829,
    "name": "skrrtBaba"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 13528,
    "name": "MitterMak"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 13505,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 13502,
    "name": "esinel"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 13386,
    "name": "donutman"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 13332,
    "name": "GodWeasel"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 13323,
    "name": "mhxy15976932136"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 13303,
    "name": "juliosisson"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 13052,
    "name": "__TomBstOne__"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 13025,
    "name": "Thurny007"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 12935,
    "name": "dagumym"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 12750,
    "name": "Bailes"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 12550,
    "name": "GoodOldPeet"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 12499,
    "name": "Neycon"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 12496,
    "name": "jnadal"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 12187,
    "name": "Gabriel"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 12175,
    "name": "虫子开大"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 12169,
    "name": "lautinho"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 12107,
    "name": "Ghost"
   },
   {
-   "place": 37,
-   "score": 11968,
+   "place": 38,
+   "score": 12008,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 11660,
    "name": "我觉得一般"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 11602,
    "name": "巨大持久有力"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 11400,
    "name": "Ascent"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 11390,
    "name": "FearLesS"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 11194,
    "name": "grichill"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 11114,
    "name": "gcillo"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 11070,
    "name": "The Haunted"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 11025,
    "name": "Tonan"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 10891,
    "name": "Korageesh"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 10813,
    "name": "DgM"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 10775,
    "name": "Sammy"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 10555,
    "name": "taraban neizbezhen"
-  },
-  {
-   "place": 50,
-   "score": 10407,
-   "name": "P69B"
   }
  ]
 }
