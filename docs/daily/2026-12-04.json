@@ -1,8 +1,8 @@
 {
  "kind": "daily",
  "period": "2026-12-04",
- "final": false,
- "updatedUtc": "2026-12-04T23:47:43+00:00",
+ "final": true,
+ "updatedUtc": "2026-12-05T07:26:52+00:00",
  "players": 100,
  "top": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "place": 2,
-   "score": 6600,
+   "score": 6747,
    "name": "Lucyans"
   },
   {
@@ -187,73 +187,73 @@
   },
   {
    "place": 37,
+   "score": 2234,
+   "name": "Oasis"
+  },
+  {
+   "place": 38,
    "score": 2220,
    "name": "dsbdn4"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 2206,
    "name": "NightMonkey"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 2187,
    "name": "R4"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 2154,
    "name": "巨大持久有力"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 2146,
    "name": "Ryuka"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 2126,
    "name": "harald"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 2125,
    "name": "QR7"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 2123,
    "name": "jonchristensen30"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 2123,
    "name": "Magistralis"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 2099,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 2078,
    "name": "wugedayige"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 2078,
    "name": "numasan"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 2055,
    "name": "gcillo"
-  },
-  {
-   "place": 50,
-   "score": 2050,
-   "name": "slinkanora"
   }
  ]
 }
