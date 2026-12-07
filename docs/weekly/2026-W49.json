@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W49",
  "final": false,
- "updatedUtc": "2026-12-07T04:09:17+00:00",
- "players": 126,
+ "updatedUtc": "2026-12-07T15:01:15+00:00",
+ "players": 134,
  "top": [
   {
    "place": 1,
@@ -72,133 +72,133 @@
   },
   {
    "place": 14,
+   "score": 14822,
+   "name": "Neycon"
+  },
+  {
+   "place": 15,
    "score": 14788,
    "name": "NightMonkey"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 14733,
    "name": "Noname"
   },
   {
-   "place": 16,
+   "place": 17,
+   "score": 14456,
+   "name": "dagumym"
+  },
+  {
+   "place": 18,
    "score": 14357,
    "name": "Great King Hank"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 14093,
    "name": "朔夜丶双树"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 14060,
    "name": "teo.8989"
   },
   {
-   "place": 19,
+   "place": 21,
    "score": 13847,
    "name": "Thibz"
   },
   {
-   "place": 20,
+   "place": 22,
    "score": 13829,
    "name": "skrrtBaba"
   },
   {
-   "place": 21,
+   "place": 23,
    "score": 13528,
    "name": "MitterMak"
   },
   {
-   "place": 22,
+   "place": 24,
    "score": 13506,
    "name": "FearLesS"
   },
   {
-   "place": 23,
+   "place": 25,
    "score": 13505,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 24,
+   "place": 26,
    "score": 13502,
    "name": "esinel"
   },
   {
-   "place": 25,
+   "place": 27,
    "score": 13386,
    "name": "donutman"
   },
   {
-   "place": 26,
+   "place": 28,
    "score": 13332,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 27,
+   "place": 29,
    "score": 13332,
    "name": "GodWeasel"
   },
   {
-   "place": 28,
+   "place": 30,
    "score": 13323,
    "name": "mhxy15976932136"
   },
   {
-   "place": 29,
+   "place": 31,
    "score": 13303,
    "name": "juliosisson"
   },
   {
-   "place": 30,
+   "place": 32,
    "score": 13052,
    "name": "__TomBstOne__"
   },
   {
-   "place": 31,
+   "place": 33,
    "score": 13025,
    "name": "Thurny007"
   },
   {
-   "place": 32,
+   "place": 34,
    "score": 13006,
    "name": "kindair"
   },
   {
-   "place": 33,
-   "score": 12935,
-   "name": "dagumym"
-  },
-  {
-   "place": 34,
+   "place": 35,
    "score": 12750,
    "name": "Bailes"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 12639,
    "name": "Kepslok"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 12550,
    "name": "GoodOldPeet"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 12528,
    "name": "Ascent"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 12500,
    "name": "andre100584"
-  },
-  {
-   "place": 39,
-   "score": 12499,
-   "name": "Neycon"
   },
   {
    "place": 40,
@@ -222,38 +222,38 @@
   },
   {
    "place": 44,
+   "score": 12124,
+   "name": "坑了不吭声"
+  },
+  {
+   "place": 45,
    "score": 12122,
    "name": "Den"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 12107,
    "name": "Ghost"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 11753,
    "name": "Tonan"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 11660,
    "name": "我觉得一般"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 11602,
    "name": "巨大持久有力"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 11194,
    "name": "grichill"
-  },
-  {
-   "place": 50,
-   "score": 11114,
-   "name": "gcillo"
   }
  ]
 }
