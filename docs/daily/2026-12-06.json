@@ -1,9 +1,9 @@
 {
  "kind": "daily",
  "period": "2026-12-06",
- "final": false,
- "updatedUtc": "2026-12-06T21:46:02+00:00",
- "players": 103,
+ "final": true,
+ "updatedUtc": "2026-12-07T03:17:24+00:00",
+ "players": 108,
  "top": [
   {
    "place": 1,
@@ -63,42 +63,42 @@
   {
    "place": 12,
    "score": 2833,
-   "name": "Stern Howard"
+   "name": "imsobad"
   },
   {
    "place": 13,
+   "score": 2833,
+   "name": "Stern Howard"
+  },
+  {
+   "place": 14,
    "score": 2746,
    "name": "🤘"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 2695,
    "name": "Rainbowbat"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 2630,
    "name": "james"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 2620,
    "name": "BlaZz<3R"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 2588,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 2469,
    "name": "ugrozaholod"
-  },
-  {
-   "place": 19,
-   "score": 2337,
-   "name": "imsobad"
   },
   {
    "place": 20,
@@ -172,88 +172,88 @@
   },
   {
    "place": 34,
+   "score": 2061,
+   "name": "gegel.hune"
+  },
+  {
+   "place": 35,
    "score": 2058,
    "name": "Thibz"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 2049,
    "name": "Stazz3399"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 2035,
    "name": "Libra89x"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 2027,
    "name": "Hitori"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 2021,
    "name": "kindair"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 1977,
    "name": "Courtney Strike"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 1928,
    "name": "OmegaDL"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 1910,
    "name": "CrazyMax"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 1908,
    "name": "toaster"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 1903,
    "name": "nefffffffffff"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 1841,
    "name": "donutman"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 1837,
    "name": "Nugget"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 1825,
    "name": "[BT] Master"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 1818,
    "name": "kaede5244"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 1817,
    "name": "NightMonkey"
   },
   {
-   "place": 49,
-   "score": 1779,
-   "name": "schiz87"
-  },
-  {
    "place": 50,
-   "score": 1771,
-   "name": "dagumym"
+   "score": 1782,
+   "name": "dlawson239"
   }
  ]
 }

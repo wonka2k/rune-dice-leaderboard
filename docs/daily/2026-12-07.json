@@ -1,0 +1,109 @@
+{
+ "kind": "daily",
+ "period": "2026-12-07",
+ "final": false,
+ "updatedUtc": "2026-12-07T03:17:24+00:00",
+ "players": 20,
+ "top": [
+  {
+   "place": 1,
+   "score": 9453,
+   "name": "Speiger"
+  },
+  {
+   "place": 2,
+   "score": 4186,
+   "name": "TacticalWalrus"
+  },
+  {
+   "place": 3,
+   "score": 4023,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 4,
+   "score": 3738,
+   "name": "thor"
+  },
+  {
+   "place": 5,
+   "score": 3107,
+   "name": "omberzombie"
+  },
+  {
+   "place": 6,
+   "score": 3061,
+   "name": "imsobad"
+  },
+  {
+   "place": 7,
+   "score": 3058,
+   "name": "Thurny007"
+  },
+  {
+   "place": 8,
+   "score": 3014,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 9,
+   "score": 2989,
+   "name": "itskatielynn"
+  },
+  {
+   "place": 10,
+   "score": 2462,
+   "name": "gcillo"
+  },
+  {
+   "place": 11,
+   "score": 2384,
+   "name": "Создатель"
+  },
+  {
+   "place": 12,
+   "score": 2375,
+   "name": "Yorch27X"
+  },
+  {
+   "place": 13,
+   "score": 2301,
+   "name": "damaton76"
+  },
+  {
+   "place": 14,
+   "score": 2219,
+   "name": "slinkanora"
+  },
+  {
+   "place": 15,
+   "score": 2154,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 16,
+   "score": 2076,
+   "name": "overkill314"
+  },
+  {
+   "place": 17,
+   "score": 1980,
+   "name": "Axl_elcrack-CR"
+  },
+  {
+   "place": 18,
+   "score": 1911,
+   "name": "APOL4ND"
+  },
+  {
+   "place": 19,
+   "score": 1684,
+   "name": "harmlessmostly"
+  },
+  {
+   "place": 20,
+   "score": 1272,
+   "name": "fatdaddybrian"
+  }
+ ]
+}
