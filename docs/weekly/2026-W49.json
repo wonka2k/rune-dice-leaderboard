@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W49",
  "final": false,
- "updatedUtc": "2026-12-08T04:13:54+00:00",
- "players": 137,
+ "updatedUtc": "2026-12-08T16:31:37+00:00",
+ "players": 143,
  "top": [
   {
    "place": 1,
@@ -47,43 +47,43 @@
   },
   {
    "place": 9,
+   "score": 17791,
+   "name": "Neycon"
+  },
+  {
+   "place": 10,
    "score": 17525,
    "name": "funahky0072"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 17435,
    "name": "penguin_panguin"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 16965,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 16777,
    "name": "Tobal's Brothers"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 15378,
    "name": "thor"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 15300,
    "name": "romantiqueamour01"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 15241,
    "name": "J-Renard"
-  },
-  {
-   "place": 16,
-   "score": 14822,
-   "name": "Neycon"
   },
   {
    "place": 17,
@@ -187,73 +187,73 @@
   },
   {
    "place": 37,
+   "score": 13165,
+   "name": "巨大持久有力"
+  },
+  {
+   "place": 38,
    "score": 13052,
    "name": "__TomBstOne__"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 13025,
    "name": "Thurny007"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 13006,
    "name": "kindair"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 12750,
    "name": "Bailes"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 12639,
    "name": "Kepslok"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 12550,
    "name": "GoodOldPeet"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 12544,
    "name": "soulrend"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 12500,
    "name": "andre100584"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 12496,
    "name": "jnadal"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 12187,
    "name": "Gabriel"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 12175,
    "name": "虫子开大"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 12124,
    "name": "坑了不吭声"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 12122,
    "name": "Den"
-  },
-  {
-   "place": 50,
-   "score": 12107,
-   "name": "Ghost"
   }
  ]
 }

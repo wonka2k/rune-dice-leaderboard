@@ -2,113 +2,258 @@
  "kind": "daily",
  "period": "2026-12-08",
  "final": false,
- "updatedUtc": "2026-12-08T04:13:54+00:00",
- "players": 21,
+ "updatedUtc": "2026-12-08T16:31:37+00:00",
+ "players": 63,
  "top": [
   {
    "place": 1,
+   "score": 12261,
+   "name": "Lucyans"
+  },
+  {
+   "place": 2,
+   "score": 10200,
+   "name": "prostofilat"
+  },
+  {
+   "place": 3,
+   "score": 9480,
+   "name": "nknp11092019"
+  },
+  {
+   "place": 4,
+   "score": 8744,
+   "name": "公子小白"
+  },
+  {
+   "place": 5,
    "score": 8430,
    "name": "Speiger"
   },
   {
-   "place": 2,
-   "score": 7904,
-   "name": "nknp11092019"
-  },
-  {
-   "place": 3,
+   "place": 6,
    "score": 6815,
    "name": "Stern Howard"
   },
   {
-   "place": 4,
+   "place": 7,
+   "score": 6439,
+   "name": "TacticalWalrus"
+  },
+  {
+   "place": 8,
    "score": 5721,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 5,
+   "place": 9,
+   "score": 5619,
+   "name": "james"
+  },
+  {
+   "place": 10,
+   "score": 5537,
+   "name": "Thibz"
+  },
+  {
+   "place": 11,
+   "score": 5536,
+   "name": "🤘"
+  },
+  {
+   "place": 12,
+   "score": 5034,
+   "name": "Tonan"
+  },
+  {
+   "place": 13,
+   "score": 5003,
+   "name": "pplzu"
+  },
+  {
+   "place": 14,
+   "score": 4770,
+   "name": "HumAn{Kamikaze}"
+  },
+  {
+   "place": 15,
    "score": 4549,
    "name": "Loxi"
   },
   {
-   "place": 6,
-   "score": 4470,
-   "name": "james"
+   "place": 16,
+   "score": 4493,
+   "name": "Silver"
   },
   {
-   "place": 7,
+   "place": 17,
    "score": 4461,
    "name": "omberzombie"
   },
   {
-   "place": 8,
+   "place": 18,
+   "score": 4439,
+   "name": "bichler70"
+  },
+  {
+   "place": 19,
+   "score": 4362,
+   "name": "imsobad"
+  },
+  {
+   "place": 20,
+   "score": 4288,
+   "name": "Isralizer"
+  },
+  {
+   "place": 21,
    "score": 4278,
    "name": "thor"
   },
   {
-   "place": 9,
-   "score": 4066,
-   "name": "pplzu"
+   "place": 22,
+   "score": 4255,
+   "name": "Sadistic"
   },
   {
-   "place": 10,
+   "place": 23,
+   "score": 4186,
+   "name": "taikaapina"
+  },
+  {
+   "place": 24,
+   "score": 4102,
+   "name": "Brutus"
+  },
+  {
+   "place": 25,
    "score": 3935,
    "name": "Oasis"
   },
   {
-   "place": 11,
+   "place": 26,
+   "score": 3788,
+   "name": "Thurny007"
+  },
+  {
+   "place": 27,
    "score": 3775,
    "name": "Wooster"
   },
   {
-   "place": 12,
+   "place": 28,
+   "score": 3751,
+   "name": "Jozzy"
+  },
+  {
+   "place": 29,
+   "score": 3750,
+   "name": "Luna寧"
+  },
+  {
+   "place": 30,
+   "score": 3748,
+   "name": "ShoDown"
+  },
+  {
+   "place": 31,
+   "score": 3742,
+   "name": "tags2k"
+  },
+  {
+   "place": 32,
    "score": 3718,
    "name": "GumboVariations"
   },
   {
-   "place": 13,
-   "score": 3283,
-   "name": "Tonan"
+   "place": 33,
+   "score": 3716,
+   "name": "soulrend"
   },
   {
-   "place": 14,
+   "place": 34,
+   "score": 3701,
+   "name": "QR7"
+  },
+  {
+   "place": 35,
+   "score": 3555,
+   "name": "JimmeN"
+  },
+  {
+   "place": 36,
+   "score": 3501,
+   "name": "Tolock"
+  },
+  {
+   "place": 37,
+   "score": 3491,
+   "name": "Leviadon"
+  },
+  {
+   "place": 38,
+   "score": 3483,
+   "name": "effrit"
+  },
+  {
+   "place": 39,
+   "score": 3452,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 40,
+   "score": 3434,
+   "name": "Anna"
+  },
+  {
+   "place": 41,
+   "score": 3424,
+   "name": "Ryuka"
+  },
+  {
+   "place": 42,
+   "score": 3326,
+   "name": "Brightstorm Rising"
+  },
+  {
+   "place": 43,
    "score": 3274,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 15,
+   "place": 44,
+   "score": 3143,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 45,
    "score": 3142,
    "name": "Ernasten"
   },
   {
-   "place": 16,
+   "place": 46,
    "score": 3141,
    "name": "hastur0"
   },
   {
-   "place": 17,
-   "score": 2957,
-   "name": "greg.saunders"
+   "place": 47,
+   "score": 3117,
+   "name": "Omumou"
   },
   {
-   "place": 18,
-   "score": 2700,
-   "name": "Melancholic_Kun"
+   "place": 48,
+   "score": 3088,
+   "name": "gintoxx"
   },
   {
-   "place": 19,
-   "score": 2414,
-   "name": "sinnergonetohell"
+   "place": 49,
+   "score": 3078,
+   "name": "Larran"
   },
   {
-   "place": 20,
-   "score": 2394,
-   "name": "effrit"
-  },
-  {
-   "place": 21,
-   "score": 779,
-   "name": "Uncle Gilliam"
+   "place": 50,
+   "score": 3033,
+   "name": "Merc Yamani"
   }
  ]
 }
