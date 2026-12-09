@@ -2,78 +2,133 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-09T08:34:17+00:00",
- "players": 14,
+ "updatedUtc": "2026-12-09T16:23:14+00:00",
+ "players": 25,
  "top": [
   {
    "place": 1,
+   "score": 23477,
+   "name": "nknp11092019"
+  },
+  {
+   "place": 2,
+   "score": 16621,
+   "name": "公子小白"
+  },
+  {
+   "place": 3,
    "score": 12621,
    "name": "Ascent"
   },
   {
-   "place": 2,
+   "place": 4,
+   "score": 11542,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 5,
+   "score": 8422,
+   "name": "Irathy"
+  },
+  {
+   "place": 6,
    "score": 8077,
    "name": "TacticalWalrus"
   },
   {
-   "place": 3,
+   "place": 7,
    "score": 8027,
    "name": "soulrend"
   },
   {
-   "place": 4,
+   "place": 8,
    "score": 7996,
    "name": "thor"
   },
   {
-   "place": 5,
-   "score": 5607,
-   "name": "effrit"
-  },
-  {
-   "place": 6,
-   "score": 5061,
-   "name": "YC_Mazi"
-  },
-  {
-   "place": 7,
-   "score": 4201,
-   "name": "MitterMak"
-  },
-  {
-   "place": 8,
-   "score": 3668,
-   "name": "Dingus"
-  },
-  {
    "place": 9,
-   "score": 3256,
-   "name": "greg.saunders"
+   "score": 7915,
+   "name": "dagumym"
   },
   {
    "place": 10,
-   "score": 1522,
+   "score": 7282,
    "name": "巨大持久有力"
   },
   {
    "place": 11,
+   "score": 6023,
+   "name": "DI-BOONG"
+  },
+  {
+   "place": 12,
+   "score": 5607,
+   "name": "effrit"
+  },
+  {
+   "place": 13,
+   "score": 5061,
+   "name": "YC_Mazi"
+  },
+  {
+   "place": 14,
+   "score": 4950,
+   "name": "yttsch610"
+  },
+  {
+   "place": 15,
+   "score": 4201,
+   "name": "MitterMak"
+  },
+  {
+   "place": 16,
+   "score": 3668,
+   "name": "Dingus"
+  },
+  {
+   "place": 17,
+   "score": 3256,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 18,
+   "score": 3014,
+   "name": "Sova"
+  },
+  {
+   "place": 19,
+   "score": 2841,
+   "name": "坑了不吭声"
+  },
+  {
+   "place": 20,
+   "score": 1411,
+   "name": "lautinho"
+  },
+  {
+   "place": 21,
    "score": 1351,
    "name": "Lease"
   },
   {
-   "place": 12,
+   "place": 22,
    "score": 1272,
    "name": "Unemployed duke"
   },
   {
-   "place": 13,
+   "place": 23,
    "score": 1024,
    "name": "curtisjhnsn2"
   },
   {
-   "place": 14,
+   "place": 24,
    "score": 821,
    "name": "Dragosyt"
+  },
+  {
+   "place": 25,
+   "score": 821,
+   "name": "Perro D. Mantequilla"
   }
  ]
 }

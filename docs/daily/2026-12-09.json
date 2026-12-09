@@ -2,208 +2,258 @@
  "kind": "daily",
  "period": "2026-12-09",
  "final": false,
- "updatedUtc": "2026-12-09T08:34:17+00:00",
- "players": 40,
+ "updatedUtc": "2026-12-09T16:23:14+00:00",
+ "players": 67,
  "top": [
   {
    "place": 1,
+   "score": 7203,
+   "name": "prostofilat"
+  },
+  {
+   "place": 2,
+   "score": 5518,
+   "name": "nknp11092019"
+  },
+  {
+   "place": 3,
+   "score": 5055,
+   "name": "pplzu"
+  },
+  {
+   "place": 4,
    "score": 4473,
    "name": "TacticalWalrus"
   },
   {
-   "place": 2,
+   "place": 5,
+   "score": 4425,
+   "name": "Bailes"
+  },
+  {
+   "place": 6,
    "score": 4092,
    "name": "Snafu"
   },
   {
-   "place": 3,
+   "place": 7,
    "score": 3958,
    "name": "thor"
   },
   {
-   "place": 4,
-   "score": 3683,
-   "name": "pplzu"
-  },
-  {
-   "place": 5,
+   "place": 8,
    "score": 3331,
    "name": "NightMonkey"
   },
   {
-   "place": 6,
+   "place": 9,
    "score": 3274,
    "name": "GumboVariations"
   },
   {
-   "place": 7,
+   "place": 10,
    "score": 3247,
    "name": "Wooster"
   },
   {
-   "place": 8,
+   "place": 11,
    "score": 3024,
    "name": "Thibz"
   },
   {
-   "place": 9,
-   "score": 2859,
-   "name": "RymdensRegent"
-  },
-  {
-   "place": 10,
-   "score": 2722,
-   "name": "gegel.hune"
-  },
-  {
-   "place": 11,
-   "score": 2720,
-   "name": "BlaZz<3R"
-  },
-  {
    "place": 12,
-   "score": 2666,
+   "score": 2962,
    "name": "james"
   },
   {
    "place": 13,
+   "score": 2859,
+   "name": "RymdensRegent"
+  },
+  {
+   "place": 14,
+   "score": 2722,
+   "name": "gegel.hune"
+  },
+  {
+   "place": 15,
+   "score": 2720,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 16,
+   "score": 2711,
+   "name": "bichler70"
+  },
+  {
+   "place": 17,
+   "score": 2573,
+   "name": "Sova"
+  },
+  {
+   "place": 18,
    "score": 2531,
    "name": "dagumym"
   },
   {
-   "place": 14,
+   "place": 19,
+   "score": 2492,
+   "name": "__TomBstOne__"
+  },
+  {
+   "place": 20,
+   "score": 2454,
+   "name": "tyrant666"
+  },
+  {
+   "place": 21,
+   "score": 2444,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 22,
    "score": 2427,
    "name": "Azula"
   },
   {
-   "place": 15,
+   "place": 23,
+   "score": 2405,
+   "name": "Tonan"
+  },
+  {
+   "place": 24,
+   "score": 2325,
+   "name": "KEMURI"
+  },
+  {
+   "place": 25,
    "score": 2308,
    "name": "Miguel0020"
   },
   {
-   "place": 16,
+   "place": 26,
    "score": 2294,
    "name": "YC_Mazi"
   },
   {
-   "place": 17,
+   "place": 27,
    "score": 2234,
    "name": "effrit"
   },
   {
-   "place": 18,
+   "place": 28,
+   "score": 2227,
+   "name": "juliosisson"
+  },
+  {
+   "place": 29,
    "score": 2178,
    "name": "omberzombie"
   },
   {
-   "place": 19,
+   "place": 30,
    "score": 2166,
    "name": "nefffffffffff"
   },
   {
-   "place": 20,
+   "place": 31,
    "score": 2160,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 21,
+   "place": 32,
    "score": 2144,
    "name": "donutman"
   },
   {
-   "place": 22,
+   "place": 33,
+   "score": 1986,
+   "name": "Xanatos"
+  },
+  {
+   "place": 34,
    "score": 1893,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 23,
+   "place": 35,
    "score": 1833,
    "name": "greg.saunders"
   },
   {
-   "place": 24,
+   "place": 36,
    "score": 1817,
    "name": "Blansiker"
   },
   {
-   "place": 25,
+   "place": 37,
+   "score": 1750,
+   "name": "Jozzy"
+  },
+  {
+   "place": 38,
+   "score": 1747,
+   "name": "yttsch610"
+  },
+  {
+   "place": 39,
+   "score": 1728,
+   "name": "Double Luigi"
+  },
+  {
+   "place": 40,
+   "score": 1695,
+   "name": "Hitori"
+  },
+  {
+   "place": 41,
    "score": 1692,
    "name": "curtisjhnsn2"
   },
   {
-   "place": 26,
+   "place": 42,
    "score": 1614,
    "name": "lyduton"
   },
   {
-   "place": 27,
+   "place": 43,
    "score": 1611,
    "name": "Shuffles"
   },
   {
-   "place": 28,
+   "place": 44,
    "score": 1528,
    "name": "CyberBlade"
   },
   {
-   "place": 29,
-   "score": 1443,
-   "name": "Tonan"
+   "place": 45,
+   "score": 1506,
+   "name": "riot_pupp1717"
   },
   {
-   "place": 30,
+   "place": 46,
+   "score": 1411,
+   "name": "Ryuka"
+  },
+  {
+   "place": 47,
    "score": 1400,
    "name": "Radyag21"
   },
   {
-   "place": 31,
+   "place": 48,
    "score": 1397,
    "name": "Leviadon"
   },
   {
-   "place": 32,
+   "place": 49,
    "score": 1309,
    "name": "Slainey"
   },
   {
-   "place": 33,
+   "place": 50,
    "score": 1244,
    "name": "Larran"
-  },
-  {
-   "place": 34,
-   "score": 1206,
-   "name": "snekar313"
-  },
-  {
-   "place": 35,
-   "score": 958,
-   "name": "soulrend"
-  },
-  {
-   "place": 36,
-   "score": 954,
-   "name": "sinnergonetohell"
-  },
-  {
-   "place": 37,
-   "score": 782,
-   "name": "Thurny007"
-  },
-  {
-   "place": 38,
-   "score": 776,
-   "name": "imsobad"
-  },
-  {
-   "place": 39,
-   "score": 481,
-   "name": "Mondu"
-  },
-  {
-   "place": 40,
-   "score": 393,
-   "name": "Dragosyt"
   }
  ]
 }
