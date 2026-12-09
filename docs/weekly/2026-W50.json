@@ -1,0 +1,29 @@
+{
+ "kind": "weekly",
+ "period": "2026-W50",
+ "final": false,
+ "updatedUtc": "2026-12-09T02:28:38+00:00",
+ "players": 4,
+ "top": [
+  {
+   "place": 1,
+   "score": 12621,
+   "name": "Ascent"
+  },
+  {
+   "place": 2,
+   "score": 1522,
+   "name": "巨大持久有力"
+  },
+  {
+   "place": 3,
+   "score": 1272,
+   "name": "Unemployed duke"
+  },
+  {
+   "place": 4,
+   "score": 1024,
+   "name": "curtisjhnsn2"
+  }
+ ]
+}

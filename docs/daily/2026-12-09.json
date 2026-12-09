@@ -1,0 +1,64 @@
+{
+ "kind": "daily",
+ "period": "2026-12-09",
+ "final": false,
+ "updatedUtc": "2026-12-09T02:28:38+00:00",
+ "players": 11,
+ "top": [
+  {
+   "place": 1,
+   "score": 3683,
+   "name": "pplzu"
+  },
+  {
+   "place": 2,
+   "score": 3331,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 3,
+   "score": 2722,
+   "name": "gegel.hune"
+  },
+  {
+   "place": 4,
+   "score": 2178,
+   "name": "omberzombie"
+  },
+  {
+   "place": 5,
+   "score": 2166,
+   "name": "nefffffffffff"
+  },
+  {
+   "place": 6,
+   "score": 2144,
+   "name": "donutman"
+  },
+  {
+   "place": 7,
+   "score": 1833,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 8,
+   "score": 1692,
+   "name": "curtisjhnsn2"
+  },
+  {
+   "place": 9,
+   "score": 1528,
+   "name": "CyberBlade"
+  },
+  {
+   "place": 10,
+   "score": 954,
+   "name": "sinnergonetohell"
+  },
+  {
+   "place": 11,
+   "score": 779,
+   "name": "Slainey"
+  }
+ ]
+}

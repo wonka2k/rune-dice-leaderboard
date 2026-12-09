@@ -1,9 +1,9 @@
 {
  "kind": "weekly",
  "period": "2026-W49",
- "final": false,
- "updatedUtc": "2026-12-08T16:31:37+00:00",
- "players": 143,
+ "final": true,
+ "updatedUtc": "2026-12-09T02:28:38+00:00",
+ "players": 147,
  "top": [
   {
    "place": 1,
@@ -27,7 +27,7 @@
   },
   {
    "place": 5,
-   "score": 22067,
+   "score": 25696,
    "name": "prostofilat"
   },
   {
@@ -137,123 +137,123 @@
   },
   {
    "place": 27,
+   "score": 13695,
+   "name": "Alex"
+  },
+  {
+   "place": 28,
    "score": 13531,
    "name": "Larran"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 13528,
    "name": "MitterMak"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 13506,
    "name": "FearLesS"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 13505,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 13502,
    "name": "esinel"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 13386,
    "name": "donutman"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 13332,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 13332,
    "name": "GodWeasel"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 13323,
    "name": "mhxy15976932136"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 13303,
    "name": "juliosisson"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 13165,
    "name": "巨大持久有力"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 13052,
    "name": "__TomBstOne__"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 13025,
    "name": "Thurny007"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 13006,
    "name": "kindair"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 12750,
    "name": "Bailes"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 12639,
    "name": "Kepslok"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 12550,
    "name": "GoodOldPeet"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 12544,
    "name": "soulrend"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 12500,
    "name": "andre100584"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 12496,
    "name": "jnadal"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 12187,
    "name": "Gabriel"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 12175,
    "name": "虫子开大"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 12124,
    "name": "坑了不吭声"
-  },
-  {
-   "place": 50,
-   "score": 12122,
-   "name": "Den"
   }
  ]
 }
