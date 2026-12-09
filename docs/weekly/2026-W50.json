@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-09T02:28:38+00:00",
- "players": 4,
+ "updatedUtc": "2026-12-09T08:34:17+00:00",
+ "players": 14,
  "top": [
   {
    "place": 1,
@@ -12,18 +12,68 @@
   },
   {
    "place": 2,
+   "score": 8077,
+   "name": "TacticalWalrus"
+  },
+  {
+   "place": 3,
+   "score": 8027,
+   "name": "soulrend"
+  },
+  {
+   "place": 4,
+   "score": 7996,
+   "name": "thor"
+  },
+  {
+   "place": 5,
+   "score": 5607,
+   "name": "effrit"
+  },
+  {
+   "place": 6,
+   "score": 5061,
+   "name": "YC_Mazi"
+  },
+  {
+   "place": 7,
+   "score": 4201,
+   "name": "MitterMak"
+  },
+  {
+   "place": 8,
+   "score": 3668,
+   "name": "Dingus"
+  },
+  {
+   "place": 9,
+   "score": 3256,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 10,
    "score": 1522,
    "name": "巨大持久有力"
   },
   {
-   "place": 3,
+   "place": 11,
+   "score": 1351,
+   "name": "Lease"
+  },
+  {
+   "place": 12,
    "score": 1272,
    "name": "Unemployed duke"
   },
   {
-   "place": 4,
+   "place": 13,
    "score": 1024,
    "name": "curtisjhnsn2"
+  },
+  {
+   "place": 14,
+   "score": 821,
+   "name": "Dragosyt"
   }
  ]
 }
