@@ -2,8 +2,8 @@
  "kind": "daily",
  "period": "2026-12-09",
  "final": false,
- "updatedUtc": "2026-12-09T16:23:14+00:00",
- "players": 67,
+ "updatedUtc": "2026-12-09T18:17:36+00:00",
+ "players": 72,
  "top": [
   {
    "place": 1,
@@ -167,93 +167,93 @@
   },
   {
    "place": 33,
+   "score": 2054,
+   "name": "Anna"
+  },
+  {
+   "place": 34,
    "score": 1986,
    "name": "Xanatos"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 1893,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 35,
+   "place": 36,
+   "score": 1884,
+   "name": "bxdfr"
+  },
+  {
+   "place": 37,
    "score": 1833,
    "name": "greg.saunders"
   },
   {
-   "place": 36,
+   "place": 38,
    "score": 1817,
    "name": "Blansiker"
   },
   {
-   "place": 37,
+   "place": 39,
+   "score": 1767,
+   "name": "KoniBobriK"
+  },
+  {
+   "place": 40,
    "score": 1750,
    "name": "Jozzy"
   },
   {
-   "place": 38,
+   "place": 41,
    "score": 1747,
    "name": "yttsch610"
   },
   {
-   "place": 39,
+   "place": 42,
    "score": 1728,
    "name": "Double Luigi"
   },
   {
-   "place": 40,
+   "place": 43,
+   "score": 1722,
+   "name": "toaster"
+  },
+  {
+   "place": 44,
    "score": 1695,
    "name": "Hitori"
   },
   {
-   "place": 41,
+   "place": 45,
    "score": 1692,
    "name": "curtisjhnsn2"
   },
   {
-   "place": 42,
+   "place": 46,
    "score": 1614,
    "name": "lyduton"
   },
   {
-   "place": 43,
+   "place": 47,
    "score": 1611,
    "name": "Shuffles"
   },
   {
-   "place": 44,
+   "place": 48,
    "score": 1528,
    "name": "CyberBlade"
   },
   {
-   "place": 45,
+   "place": 49,
    "score": 1506,
    "name": "riot_pupp1717"
   },
   {
-   "place": 46,
+   "place": 50,
    "score": 1411,
    "name": "Ryuka"
-  },
-  {
-   "place": 47,
-   "score": 1400,
-   "name": "Radyag21"
-  },
-  {
-   "place": 48,
-   "score": 1397,
-   "name": "Leviadon"
-  },
-  {
-   "place": 49,
-   "score": 1309,
-   "name": "Slainey"
-  },
-  {
-   "place": 50,
-   "score": 1244,
-   "name": "Larran"
   }
  ]
 }
