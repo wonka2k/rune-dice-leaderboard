@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-10T06:44:46+00:00",
- "players": 47,
+ "updatedUtc": "2026-12-10T18:57:20+00:00",
+ "players": 53,
  "top": [
   {
    "place": 1,
@@ -12,7 +12,7 @@
   },
   {
    "place": 2,
-   "score": 23477,
+   "score": 25349,
    "name": "nknp11092019"
   },
   {
@@ -32,213 +32,228 @@
   },
   {
    "place": 6,
+   "score": 12125,
+   "name": "Герань-5"
+  },
+  {
+   "place": 7,
    "score": 11718,
    "name": "omberzombie"
   },
   {
-   "place": 7,
+   "place": 8,
    "score": 11627,
    "name": "thor"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 11542,
    "name": "romantiqueamour01"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 10250,
    "name": "Thibz"
   },
   {
-   "place": 10,
+   "place": 11,
+   "score": 9919,
+   "name": "MitterMak"
+  },
+  {
+   "place": 12,
    "score": 8821,
    "name": "soulrend"
   },
   {
-   "place": 11,
+   "place": 13,
    "score": 8422,
    "name": "Irathy"
   },
   {
-   "place": 12,
+   "place": 14,
    "score": 8127,
    "name": "pigionwithtophat"
   },
   {
-   "place": 13,
+   "place": 15,
+   "score": 8081,
+   "name": "Brutus"
+  },
+  {
+   "place": 16,
    "score": 8077,
    "name": "TacticalWalrus"
   },
   {
-   "place": 14,
+   "place": 17,
    "score": 7996,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 15,
+   "place": 18,
+   "score": 7928,
+   "name": "Hrumcia"
+  },
+  {
+   "place": 19,
    "score": 7915,
    "name": "dagumym"
   },
   {
-   "place": 16,
+   "place": 20,
    "score": 7783,
    "name": "Undead"
   },
   {
-   "place": 17,
+   "place": 21,
    "score": 7728,
    "name": "zatrite1138"
   },
   {
-   "place": 18,
+   "place": 22,
    "score": 7559,
    "name": "lautinho"
   },
   {
-   "place": 19,
+   "place": 23,
    "score": 7282,
    "name": "巨大持久有力"
   },
   {
-   "place": 20,
+   "place": 24,
    "score": 7228,
    "name": "ronaldpwade"
   },
   {
-   "place": 21,
+   "place": 25,
+   "score": 6991,
+   "name": "pplzu"
+  },
+  {
+   "place": 26,
+   "score": 6985,
+   "name": "effrit"
+  },
+  {
+   "place": 27,
+   "score": 6559,
+   "name": "grichill"
+  },
+  {
+   "place": 28,
    "score": 6291,
    "name": "gegel.hune"
   },
   {
-   "place": 22,
+   "place": 29,
    "score": 6029,
    "name": "Lease"
   },
   {
-   "place": 23,
+   "place": 30,
    "score": 6023,
    "name": "DI-BOONG"
   },
   {
-   "place": 24,
+   "place": 31,
    "score": 6018,
    "name": "Noname"
   },
   {
-   "place": 25,
-   "score": 5607,
-   "name": "effrit"
-  },
-  {
-   "place": 26,
+   "place": 32,
    "score": 5290,
    "name": "riot_pupp1717"
   },
   {
-   "place": 27,
+   "place": 33,
    "score": 5061,
    "name": "YC_Mazi"
   },
   {
-   "place": 28,
+   "place": 34,
    "score": 4950,
    "name": "yttsch610"
   },
   {
-   "place": 29,
-   "score": 4424,
-   "name": "pplzu"
+   "place": 35,
+   "score": 4772,
+   "name": "RabidHampsters"
   },
   {
-   "place": 30,
-   "score": 4363,
-   "name": "Brutus"
-  },
-  {
-   "place": 31,
-   "score": 4201,
-   "name": "MitterMak"
-  },
-  {
-   "place": 32,
+   "place": 36,
    "score": 3668,
    "name": "Dingus"
   },
   {
-   "place": 33,
+   "place": 37,
+   "score": 3661,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 38,
    "score": 3256,
    "name": "greg.saunders"
   },
   {
-   "place": 34,
+   "place": 39,
    "score": 3014,
    "name": "Sova"
   },
   {
-   "place": 35,
+   "place": 40,
    "score": 2841,
    "name": "坑了不吭声"
   },
   {
-   "place": 36,
+   "place": 41,
    "score": 2502,
    "name": "allisonburr92"
   },
   {
-   "place": 37,
+   "place": 42,
    "score": 2489,
    "name": "Unemployed duke"
   },
   {
-   "place": 38,
+   "place": 43,
    "score": 2222,
    "name": "Azula"
   },
   {
-   "place": 39,
+   "place": 44,
    "score": 2063,
    "name": "damaton76"
   },
   {
-   "place": 40,
+   "place": 45,
    "score": 2022,
    "name": "Pata"
   },
   {
-   "place": 41,
+   "place": 46,
    "score": 1904,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 42,
+   "place": 47,
+   "score": 1522,
+   "name": "xd"
+  },
+  {
+   "place": 48,
    "score": 1214,
    "name": "Larran"
   },
   {
-   "place": 43,
+   "place": 49,
    "score": 1024,
    "name": "curtisjhnsn2"
   },
   {
-   "place": 44,
+   "place": 50,
    "score": 916,
    "name": "Theoc"
-  },
-  {
-   "place": 45,
-   "score": 821,
-   "name": "Dragosyt"
-  },
-  {
-   "place": 46,
-   "score": 821,
-   "name": "Perro D. Mantequilla"
-  },
-  {
-   "place": 47,
-   "score": 732,
-   "name": "dustyknees111"
   }
  ]
 }
