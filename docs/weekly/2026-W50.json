@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-10T23:57:33+00:00",
- "players": 60,
+ "updatedUtc": "2026-12-11T14:51:49+00:00",
+ "players": 72,
  "top": [
   {
    "place": 1,
@@ -67,193 +67,193 @@
   },
   {
    "place": 13,
+   "score": 9816,
+   "name": "THE KILLER SHREW"
+  },
+  {
+   "place": 14,
+   "score": 9170,
+   "name": "grichill"
+  },
+  {
+   "place": 15,
    "score": 8821,
    "name": "soulrend"
   },
   {
-   "place": 14,
+   "place": 16,
    "score": 8422,
    "name": "Irathy"
   },
   {
-   "place": 15,
+   "place": 17,
    "score": 8127,
    "name": "pigionwithtophat"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 8081,
    "name": "Brutus"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 8077,
    "name": "TacticalWalrus"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 7996,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 19,
+   "place": 21,
    "score": 7928,
    "name": "Hrumcia"
   },
   {
-   "place": 20,
+   "place": 22,
    "score": 7915,
    "name": "dagumym"
   },
   {
-   "place": 21,
+   "place": 23,
    "score": 7870,
    "name": "Dave"
   },
   {
-   "place": 22,
+   "place": 24,
+   "score": 7853,
+   "name": "mhxy15976932136"
+  },
+  {
+   "place": 25,
+   "score": 7822,
+   "name": "QR7"
+  },
+  {
+   "place": 26,
    "score": 7783,
    "name": "Undead"
   },
   {
-   "place": 23,
+   "place": 27,
+   "score": 7770,
+   "name": "lautinho"
+  },
+  {
+   "place": 28,
    "score": 7728,
    "name": "zatrite1138"
   },
   {
-   "place": 24,
-   "score": 7559,
-   "name": "lautinho"
+   "place": 29,
+   "score": 7666,
+   "name": "Kannon"
   },
   {
-   "place": 25,
+   "place": 30,
    "score": 7537,
    "name": "w i n d u u f m"
   },
   {
-   "place": 26,
+   "place": 31,
+   "score": 7403,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 32,
    "score": 7282,
    "name": "巨大持久有力"
   },
   {
-   "place": 27,
+   "place": 33,
+   "score": 7267,
+   "name": "fishc0p"
+  },
+  {
+   "place": 34,
    "score": 7228,
    "name": "ronaldpwade"
   },
   {
-   "place": 28,
+   "place": 35,
    "score": 6991,
    "name": "pplzu"
   },
   {
-   "place": 29,
+   "place": 36,
    "score": 6985,
    "name": "effrit"
   },
   {
-   "place": 30,
+   "place": 37,
    "score": 6665,
    "name": "bxdfr"
   },
   {
-   "place": 31,
-   "score": 6559,
-   "name": "grichill"
-  },
-  {
-   "place": 32,
+   "place": 38,
    "score": 6291,
    "name": "gegel.hune"
   },
   {
-   "place": 33,
+   "place": 39,
+   "score": 6208,
+   "name": "Pata"
+  },
+  {
+   "place": 40,
    "score": 6080,
    "name": "gingerfar"
   },
   {
-   "place": 34,
+   "place": 41,
    "score": 6029,
    "name": "Lease"
   },
   {
-   "place": 35,
+   "place": 42,
    "score": 6023,
    "name": "DI-BOONG"
   },
   {
-   "place": 36,
+   "place": 43,
    "score": 6018,
    "name": "Noname"
   },
   {
-   "place": 37,
-   "score": 5290,
+   "place": 44,
+   "score": 5949,
+   "name": "RabidHampsters"
+  },
+  {
+   "place": 45,
+   "score": 5410,
    "name": "riot_pupp1717"
   },
   {
-   "place": 38,
+   "place": 46,
+   "score": 5109,
+   "name": "numasan"
+  },
+  {
+   "place": 47,
    "score": 5061,
    "name": "YC_Mazi"
   },
   {
-   "place": 39,
+   "place": 48,
    "score": 4950,
    "name": "yttsch610"
   },
   {
-   "place": 40,
-   "score": 4772,
-   "name": "RabidHampsters"
-  },
-  {
-   "place": 41,
-   "score": 4265,
-   "name": "NightMonkey"
-  },
-  {
-   "place": 42,
-   "score": 3668,
-   "name": "Dingus"
-  },
-  {
-   "place": 43,
-   "score": 3256,
-   "name": "greg.saunders"
-  },
-  {
-   "place": 44,
-   "score": 3014,
-   "name": "Sova"
-  },
-  {
-   "place": 45,
-   "score": 2841,
-   "name": "坑了不吭声"
-  },
-  {
-   "place": 46,
-   "score": 2502,
-   "name": "allisonburr92"
-  },
-  {
-   "place": 47,
-   "score": 2489,
-   "name": "Unemployed duke"
-  },
-  {
-   "place": 48,
-   "score": 2406,
-   "name": "Lola"
-  },
-  {
    "place": 49,
-   "score": 2222,
-   "name": "Azula"
+   "score": 4928,
+   "name": "donutman"
   },
   {
    "place": 50,
-   "score": 2063,
-   "name": "damaton76"
+   "score": 4621,
+   "name": "Goblin"
   }
  ]
 }

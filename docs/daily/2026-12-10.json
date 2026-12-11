@@ -1,9 +1,9 @@
 {
  "kind": "daily",
  "period": "2026-12-10",
- "final": false,
- "updatedUtc": "2026-12-10T23:57:33+00:00",
- "players": 92,
+ "final": true,
+ "updatedUtc": "2026-12-11T14:51:49+00:00",
+ "players": 93,
  "top": [
   {
    "place": 1,
