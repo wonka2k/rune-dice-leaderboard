@@ -2,7 +2,7 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-11T20:32:19+00:00",
+ "updatedUtc": "2026-12-11T22:38:49+00:00",
  "players": 76,
  "top": [
   {
@@ -82,178 +82,178 @@
   },
   {
    "place": 16,
+   "score": 9800,
+   "name": "pigionwithtophat"
+  },
+  {
+   "place": 17,
    "score": 9170,
    "name": "grichill"
   },
   {
-   "place": 17,
+   "place": 18,
+   "score": 9089,
+   "name": "zaechik"
+  },
+  {
+   "place": 19,
    "score": 8821,
    "name": "soulrend"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 8422,
    "name": "Irathy"
   },
   {
-   "place": 19,
-   "score": 8127,
-   "name": "pigionwithtophat"
-  },
-  {
-   "place": 20,
+   "place": 21,
    "score": 8081,
    "name": "Brutus"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 8077,
    "name": "TacticalWalrus"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 7996,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 7928,
    "name": "Hrumcia"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 7915,
    "name": "dagumym"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 7870,
    "name": "Dave"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 7853,
    "name": "mhxy15976932136"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 7822,
    "name": "QR7"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 7783,
    "name": "Undead"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 7770,
    "name": "lautinho"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 7728,
    "name": "zatrite1138"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 7666,
    "name": "Kannon"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 7537,
    "name": "w i n d u u f m"
   },
   {
-   "place": 33,
+   "place": 34,
+   "score": 7473,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 35,
    "score": 7403,
    "name": "greg.saunders"
   },
   {
-   "place": 34,
+   "place": 36,
    "score": 7282,
    "name": "巨大持久有力"
   },
   {
-   "place": 35,
+   "place": 37,
    "score": 7267,
    "name": "fishc0p"
   },
   {
-   "place": 36,
+   "place": 38,
    "score": 7228,
    "name": "ronaldpwade"
   },
   {
-   "place": 37,
+   "place": 39,
    "score": 7011,
    "name": "gegel.hune"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 6991,
    "name": "pplzu"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 6985,
    "name": "effrit"
   },
   {
-   "place": 40,
+   "place": 42,
    "score": 6665,
    "name": "bxdfr"
   },
   {
-   "place": 41,
+   "place": 43,
+   "score": 6559,
+   "name": "gingerfar"
+  },
+  {
+   "place": 44,
    "score": 6208,
    "name": "Pata"
   },
   {
-   "place": 42,
-   "score": 6080,
-   "name": "gingerfar"
-  },
-  {
-   "place": 43,
+   "place": 45,
    "score": 6029,
    "name": "Lease"
   },
   {
-   "place": 44,
+   "place": 46,
    "score": 6023,
    "name": "DI-BOONG"
   },
   {
-   "place": 45,
+   "place": 47,
    "score": 6018,
    "name": "Noname"
   },
   {
-   "place": 46,
+   "place": 48,
    "score": 5949,
    "name": "RabidHampsters"
   },
   {
-   "place": 47,
-   "score": 5410,
-   "name": "riot_pupp1717"
-  },
-  {
-   "place": 48,
-   "score": 5109,
-   "name": "numasan"
-  },
-  {
    "place": 49,
-   "score": 5061,
-   "name": "YC_Mazi"
+   "score": 5456,
+   "name": "Sova"
   },
   {
    "place": 50,
-   "score": 4950,
-   "name": "yttsch610"
+   "score": 5410,
+   "name": "riot_pupp1717"
   }
  ]
 }
