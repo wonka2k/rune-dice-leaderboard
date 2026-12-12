@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-12T07:36:13+00:00",
- "players": 85,
+ "updatedUtc": "2026-12-12T18:34:41+00:00",
+ "players": 89,
  "top": [
   {
    "place": 1,
@@ -132,18 +132,18 @@
   },
   {
    "place": 26,
+   "score": 8036,
+   "name": "Hrumcia"
+  },
+  {
+   "place": 27,
    "score": 7996,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 7965,
    "name": "GodWeasel"
-  },
-  {
-   "place": 28,
-   "score": 7928,
-   "name": "Hrumcia"
   },
   {
    "place": 29,
@@ -187,73 +187,73 @@
   },
   {
    "place": 37,
+   "score": 7540,
+   "name": "ronaldpwade"
+  },
+  {
+   "place": 38,
    "score": 7537,
    "name": "w i n d u u f m"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 7473,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 7403,
    "name": "greg.saunders"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 7282,
    "name": "巨大持久有力"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 7267,
    "name": "fishc0p"
   },
   {
-   "place": 42,
-   "score": 7228,
-   "name": "ronaldpwade"
+   "place": 43,
+   "score": 7103,
+   "name": "dicker84"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 7071,
    "name": "gegel.hune"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 6991,
    "name": "pplzu"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 6985,
    "name": "effrit"
   },
   {
-   "place": 46,
-   "score": 6665,
-   "name": "bxdfr"
-  },
-  {
    "place": 47,
-   "score": 6559,
+   "score": 6726,
    "name": "gingerfar"
   },
   {
    "place": 48,
+   "score": 6665,
+   "name": "bxdfr"
+  },
+  {
+   "place": 49,
    "score": 6208,
    "name": "Pata"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 6029,
    "name": "Lease"
-  },
-  {
-   "place": 50,
-   "score": 6023,
-   "name": "DI-BOONG"
   }
  ]
 }
