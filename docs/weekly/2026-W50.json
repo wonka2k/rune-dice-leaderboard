@@ -2,8 +2,8 @@
  "kind": "weekly",
  "period": "2026-W50",
  "final": false,
- "updatedUtc": "2026-12-11T22:38:49+00:00",
- "players": 76,
+ "updatedUtc": "2026-12-12T07:36:13+00:00",
+ "players": 85,
  "top": [
   {
    "place": 1,
@@ -27,18 +27,18 @@
   },
   {
    "place": 5,
+   "score": 15738,
+   "name": "Neycon"
+  },
+  {
+   "place": 6,
    "score": 15219,
    "name": "GumboVariations"
   },
   {
-   "place": 6,
+   "place": 7,
    "score": 13823,
    "name": "Ascent"
-  },
-  {
-   "place": 7,
-   "score": 13614,
-   "name": "Neycon"
   },
   {
    "place": 8,
@@ -47,13 +47,13 @@
   },
   {
    "place": 9,
-   "score": 11718,
-   "name": "omberzombie"
+   "score": 11771,
+   "name": "thor"
   },
   {
    "place": 10,
-   "score": 11627,
-   "name": "thor"
+   "score": 11718,
+   "name": "omberzombie"
   },
   {
    "place": 11,
@@ -62,198 +62,198 @@
   },
   {
    "place": 12,
+   "score": 11318,
+   "name": "grichill"
+  },
+  {
+   "place": 13,
+   "score": 11306,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 14,
    "score": 10586,
    "name": "a6204422"
   },
   {
-   "place": 13,
+   "place": 15,
    "score": 10250,
    "name": "Thibz"
   },
   {
-   "place": 14,
+   "place": 16,
    "score": 9919,
    "name": "MitterMak"
   },
   {
-   "place": 15,
+   "place": 17,
    "score": 9816,
    "name": "THE KILLER SHREW"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 9800,
    "name": "pigionwithtophat"
   },
   {
-   "place": 17,
-   "score": 9170,
-   "name": "grichill"
+   "place": 19,
+   "score": 9419,
+   "name": "donutman"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 9089,
    "name": "zaechik"
   },
   {
-   "place": 19,
+   "place": 21,
+   "score": 8882,
+   "name": "Tonan"
+  },
+  {
+   "place": 22,
    "score": 8821,
    "name": "soulrend"
   },
   {
-   "place": 20,
+   "place": 23,
    "score": 8422,
    "name": "Irathy"
   },
   {
-   "place": 21,
+   "place": 24,
    "score": 8081,
    "name": "Brutus"
   },
   {
-   "place": 22,
+   "place": 25,
    "score": 8077,
    "name": "TacticalWalrus"
   },
   {
-   "place": 23,
+   "place": 26,
    "score": 7996,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 24,
+   "place": 27,
+   "score": 7965,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 28,
    "score": 7928,
    "name": "Hrumcia"
   },
   {
-   "place": 25,
+   "place": 29,
    "score": 7915,
    "name": "dagumym"
   },
   {
-   "place": 26,
+   "place": 30,
    "score": 7870,
    "name": "Dave"
   },
   {
-   "place": 27,
+   "place": 31,
    "score": 7853,
    "name": "mhxy15976932136"
   },
   {
-   "place": 28,
+   "place": 32,
    "score": 7822,
    "name": "QR7"
   },
   {
-   "place": 29,
+   "place": 33,
    "score": 7783,
    "name": "Undead"
   },
   {
-   "place": 30,
+   "place": 34,
    "score": 7770,
    "name": "lautinho"
   },
   {
-   "place": 31,
-   "score": 7728,
+   "place": 35,
+   "score": 7751,
    "name": "zatrite1138"
   },
   {
-   "place": 32,
+   "place": 36,
    "score": 7666,
    "name": "Kannon"
   },
   {
-   "place": 33,
+   "place": 37,
    "score": 7537,
    "name": "w i n d u u f m"
   },
   {
-   "place": 34,
+   "place": 38,
    "score": 7473,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 35,
+   "place": 39,
    "score": 7403,
    "name": "greg.saunders"
   },
   {
-   "place": 36,
+   "place": 40,
    "score": 7282,
    "name": "巨大持久有力"
   },
   {
-   "place": 37,
+   "place": 41,
    "score": 7267,
    "name": "fishc0p"
   },
   {
-   "place": 38,
+   "place": 42,
    "score": 7228,
    "name": "ronaldpwade"
   },
   {
-   "place": 39,
-   "score": 7011,
+   "place": 43,
+   "score": 7071,
    "name": "gegel.hune"
   },
   {
-   "place": 40,
+   "place": 44,
    "score": 6991,
    "name": "pplzu"
   },
   {
-   "place": 41,
+   "place": 45,
    "score": 6985,
    "name": "effrit"
   },
   {
-   "place": 42,
+   "place": 46,
    "score": 6665,
    "name": "bxdfr"
   },
   {
-   "place": 43,
+   "place": 47,
    "score": 6559,
    "name": "gingerfar"
   },
   {
-   "place": 44,
+   "place": 48,
    "score": 6208,
    "name": "Pata"
   },
   {
-   "place": 45,
+   "place": 49,
    "score": 6029,
    "name": "Lease"
   },
   {
-   "place": 46,
+   "place": 50,
    "score": 6023,
    "name": "DI-BOONG"
-  },
-  {
-   "place": 47,
-   "score": 6018,
-   "name": "Noname"
-  },
-  {
-   "place": 48,
-   "score": 5949,
-   "name": "RabidHampsters"
-  },
-  {
-   "place": 49,
-   "score": 5456,
-   "name": "Sova"
-  },
-  {
-   "place": 50,
-   "score": 5410,
-   "name": "riot_pupp1717"
   }
  ]
 }
