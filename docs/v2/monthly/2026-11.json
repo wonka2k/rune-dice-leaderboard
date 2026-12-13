@@ -1,0 +1,37 @@
+{
+ "kind": "monthly",
+ "period": "2026-11",
+ "final": true,
+ "updatedUtc": "2026-12-13T21:56:22+00:00",
+ "rules": {
+  "points": [
+   25,
+   18,
+   15,
+   12,
+   10,
+   8,
+   6,
+   4,
+   2,
+   1
+  ],
+  "participation": 1,
+  "multipliers": {
+   "adventure": 1,
+   "classic": 2
+  }
+ },
+ "top": [
+  {
+   "place": 1,
+   "name": "smart.raven",
+   "points": 25,
+   "adventurePoints": 25,
+   "classicPoints": 0,
+   "wins": 1,
+   "top10": 1,
+   "played": 1
+  }
+ ]
+}
