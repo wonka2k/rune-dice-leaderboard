@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-13T20:15:16+00:00",
+ "updatedUtc": "2026-12-13T21:45:43+00:00",
  "rules": {
   "points": [
    25,
@@ -17,7 +17,10 @@
    1
   ],
   "participation": 1,
-  "weeklyMultiplier": 5
+  "multipliers": {
+   "daily": 1,
+   "weekly": 5
+  }
  },
  "top": [
   {
@@ -43,8 +46,8 @@
   {
    "place": 3,
    "name": "prostofilat",
-   "points": 386,
-   "dailyPoints": 136,
+   "points": 383,
+   "dailyPoints": 133,
    "weeklyPoints": 250,
    "wins": 1,
    "top10": 13,
@@ -63,8 +66,8 @@
   {
    "place": 5,
    "name": "Stern Howard",
-   "points": 183,
-   "dailyPoints": 48,
+   "points": 186,
+   "dailyPoints": 51,
    "weeklyPoints": 135,
    "wins": 0,
    "top10": 7,
