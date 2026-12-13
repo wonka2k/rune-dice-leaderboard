@@ -3,5 +3,3 @@
 daily<2026-11-12
 weekly<2026-W46
 # 1.4.1 release 2026-12-15: Adventure_/Classic_ boards before it hold only QA test runs.
-adventure<2026-12-15
-classic<2026-12-15
