@@ -1,9 +1,9 @@
 {
  "kind": "daily",
  "period": "2026-12-13",
- "final": false,
- "updatedUtc": "2026-12-13T21:58:51+00:00",
- "players": 100,
+ "final": true,
+ "updatedUtc": "2026-12-14T04:58:02+00:00",
+ "players": 103,
  "top": [
   {
    "place": 1,
@@ -27,7 +27,7 @@
   },
   {
    "place": 5,
-   "score": 7273,
+   "score": 8713,
    "name": "Snafu"
   },
   {
@@ -52,208 +52,208 @@
   },
   {
    "place": 10,
+   "score": 5705,
+   "name": "Bailes"
+  },
+  {
+   "place": 11,
+   "score": 5504,
+   "name": "🤘"
+  },
+  {
+   "place": 12,
+   "score": 4764,
+   "name": "MentalBeast"
+  },
+  {
+   "place": 13,
    "score": 4675,
    "name": "thor"
   },
   {
-   "place": 11,
+   "place": 14,
    "score": 4660,
    "name": "CRAB"
   },
   {
-   "place": 12,
+   "place": 15,
    "score": 4645,
    "name": "NightMonkey"
   },
   {
-   "place": 13,
+   "place": 16,
+   "score": 4619,
+   "name": "harald"
+  },
+  {
+   "place": 17,
    "score": 4576,
    "name": "imsobad"
   },
   {
-   "place": 14,
-   "score": 4544,
-   "name": "🤘"
-  },
-  {
-   "place": 15,
+   "place": 18,
    "score": 4511,
    "name": "HumAn{Kamikaze}"
   },
   {
-   "place": 16,
+   "place": 19,
    "score": 4408,
    "name": "Isralizer"
   },
   {
-   "place": 17,
+   "place": 20,
    "score": 4359,
    "name": "Thurny007"
   },
   {
-   "place": 18,
-   "score": 4161,
-   "name": "Bailes"
-  },
-  {
-   "place": 19,
+   "place": 21,
    "score": 4129,
    "name": "gcillo"
   },
   {
-   "place": 20,
+   "place": 22,
    "score": 3951,
    "name": "dsbdn4"
   },
   {
-   "place": 21,
+   "place": 23,
    "score": 3931,
    "name": "Azula"
   },
   {
-   "place": 22,
+   "place": 24,
    "score": 3881,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 23,
+   "place": 25,
    "score": 3835,
    "name": "ugrozaholod"
   },
   {
-   "place": 24,
+   "place": 26,
    "score": 3755,
    "name": "Goblin"
   },
   {
-   "place": 25,
+   "place": 27,
    "score": 3722,
    "name": "clumzy_riri"
   },
   {
-   "place": 26,
+   "place": 28,
    "score": 3685,
    "name": "taraban neizbezhen"
   },
   {
-   "place": 27,
+   "place": 29,
    "score": 3649,
    "name": "Дед"
   },
   {
-   "place": 28,
+   "place": 30,
    "score": 3644,
    "name": "MovieDude_Eric"
   },
   {
-   "place": 29,
+   "place": 31,
    "score": 3620,
    "name": "CUM-мандир"
   },
   {
-   "place": 30,
+   "place": 32,
    "score": 3477,
    "name": "xd"
   },
   {
-   "place": 31,
+   "place": 33,
    "score": 3435,
    "name": "FAB"
   },
   {
-   "place": 32,
+   "place": 34,
    "score": 3379,
    "name": "Wooster"
   },
   {
-   "place": 33,
+   "place": 35,
    "score": 3372,
    "name": "frnk"
   },
   {
-   "place": 34,
+   "place": 36,
    "score": 3370,
    "name": "NoPast"
   },
   {
-   "place": 35,
+   "place": 37,
    "score": 3358,
    "name": "soulrend"
   },
   {
-   "place": 36,
+   "place": 38,
    "score": 3325,
    "name": "shamash"
   },
   {
-   "place": 37,
+   "place": 39,
    "score": 3288,
    "name": "100kg胡椒鯛"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 3220,
    "name": "bichler70"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 3176,
    "name": "lyduton"
   },
   {
-   "place": 40,
+   "place": 42,
    "score": 3111,
    "name": "Герань-5"
   },
   {
-   "place": 41,
+   "place": 43,
    "score": 2988,
    "name": "kaila.glass2014"
   },
   {
-   "place": 42,
+   "place": 44,
    "score": 2988,
    "name": "Thibz"
   },
   {
-   "place": 43,
+   "place": 45,
    "score": 2982,
    "name": "w i n d u u f m"
   },
   {
-   "place": 44,
+   "place": 46,
    "score": 2974,
    "name": "bevzanhelinaod"
   },
   {
-   "place": 45,
+   "place": 47,
    "score": 2963,
    "name": "Rainbowbat"
   },
   {
-   "place": 46,
+   "place": 48,
    "score": 2956,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 47,
+   "place": 49,
    "score": 2947,
    "name": "Courtney Strike"
   },
   {
-   "place": 48,
+   "place": 50,
    "score": 2945,
    "name": "Koybe"
-  },
-  {
-   "place": 49,
-   "score": 2888,
-   "name": "toaster"
-  },
-  {
-   "place": 50,
-   "score": 2875,
-   "name": "Zoltan"
   }
  ]
 }
