@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-13T21:56:22+00:00",
+ "updatedUtc": "2026-12-15T16:05:13+00:00",
  "rules": {
   "points": [
    25,
@@ -22,26 +22,5 @@
    "classic": 2
   }
  },
- "top": [
-  {
-   "place": 1,
-   "name": "bharath.priya",
-   "points": 225,
-   "adventurePoints": 75,
-   "classicPoints": 150,
-   "wins": 6,
-   "top10": 6,
-   "played": 6
-  },
-  {
-   "place": 2,
-   "name": "smart.raven",
-   "points": 75,
-   "adventurePoints": 25,
-   "classicPoints": 50,
-   "wins": 2,
-   "top10": 2,
-   "played": 2
-  }
- ]
+ "top": []
 }

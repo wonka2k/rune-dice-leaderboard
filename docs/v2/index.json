@@ -1,9 +1,13 @@
 {
- "updatedUtc": "2026-12-13T21:58:51+00:00",
+ "updatedUtc": "2026-12-15T16:05:13+00:00",
  "blacklistHash": "900598da7032",
  "frozen": false,
- "adventure": [],
- "classic": [],
+ "adventure": [
+  "2026-12-15"
+ ],
+ "classic": [
+  "2026-12-15"
+ ],
  "monthly": [
   "2026-12"
  ]
