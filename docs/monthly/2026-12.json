@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-15T16:40:17+00:00",
+ "updatedUtc": "2026-12-15T17:55:36+00:00",
  "rules": {
   "points": [
    25,
@@ -36,20 +36,20 @@
   {
    "place": 2,
    "name": "nknp11092019",
-   "points": 496,
+   "points": 531,
    "dailyPoints": 191,
-   "weeklyPoints": 305,
-   "wins": 1,
+   "weeklyPoints": 340,
+   "wins": 2,
    "top10": 18,
    "played": 18
   },
   {
    "place": 3,
    "name": "prostofilat",
-   "points": 426,
+   "points": 391,
    "dailyPoints": 176,
-   "weeklyPoints": 250,
-   "wins": 2,
+   "weeklyPoints": 215,
+   "wins": 1,
    "top10": 15,
    "played": 15
   },
