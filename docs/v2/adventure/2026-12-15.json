@@ -2,7 +2,33 @@
  "kind": "adventure",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-15T16:05:13+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-15T16:40:17+00:00",
+ "players": 5,
+ "top": [
+  {
+   "place": 1,
+   "score": 9563,
+   "name": "smart.raven"
+  },
+  {
+   "place": 2,
+   "score": 9359,
+   "name": "Chekov"
+  },
+  {
+   "place": 3,
+   "score": 6063,
+   "name": "taraban neizbezhen"
+  },
+  {
+   "place": 4,
+   "score": 1605,
+   "name": "lalotapigu"
+  },
+  {
+   "place": 5,
+   "score": 777,
+   "name": "trefaforever"
+  }
+ ]
 }

@@ -2,8 +2,8 @@
  "kind": "daily",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-15T16:05:13+00:00",
- "players": 73,
+ "updatedUtc": "2026-12-15T16:40:17+00:00",
+ "players": 76,
  "top": [
   {
    "place": 1,
@@ -47,63 +47,63 @@
   },
   {
    "place": 9,
+   "score": 6385,
+   "name": "Дед"
+  },
+  {
+   "place": 10,
    "score": 6370,
    "name": "bichler70"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 6072,
    "name": "GumboVariations"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 5922,
    "name": "thor"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 5854,
    "name": "xd"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 5630,
    "name": "zatrite1138"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 5592,
    "name": "Koybe"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 5542,
    "name": "CRAB"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 5465,
    "name": "深海鱼"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 5418,
    "name": "Thurny007"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 5393,
    "name": "FAB"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 5186,
    "name": "ksjohnson3"
-  },
-  {
-   "place": 20,
-   "score": 4932,
-   "name": "Дед"
   },
   {
    "place": 21,
@@ -142,118 +142,118 @@
   },
   {
    "place": 28,
+   "score": 4617,
+   "name": "Jozzy"
+  },
+  {
+   "place": 29,
    "score": 4543,
    "name": "NoPast"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 4486,
    "name": "Thibz"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 4284,
    "name": "NightMonkey"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 4168,
    "name": "greg.saunders"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 4166,
    "name": "camslo"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 4117,
    "name": "Mr. MondayNight"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 3939,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 3913,
    "name": "damaton76"
   },
   {
-   "place": 36,
+   "place": 37,
+   "score": 3859,
+   "name": "TypeO"
+  },
+  {
+   "place": 38,
    "score": 3836,
    "name": "小钢筋"
   },
   {
-   "place": 37,
+   "place": 39,
    "score": 3836,
    "name": "Slogm'nog"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 3780,
    "name": "Ryuka"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 3757,
    "name": "740700542"
   },
   {
-   "place": 40,
+   "place": 42,
    "score": 3550,
    "name": "taureador85"
   },
   {
-   "place": 41,
+   "place": 43,
    "score": 3423,
    "name": "Slainey"
   },
   {
-   "place": 42,
+   "place": 44,
+   "score": 3367,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 45,
    "score": 3332,
    "name": "korriphila"
   },
   {
-   "place": 43,
+   "place": 46,
    "score": 3221,
    "name": "phyremblem"
   },
   {
-   "place": 44,
+   "place": 47,
    "score": 3183,
    "name": "Merc Yamani"
   },
   {
-   "place": 45,
+   "place": 48,
    "score": 3160,
    "name": "soulrend"
   },
   {
-   "place": 46,
+   "place": 49,
    "score": 3154,
    "name": "juliosisson"
   },
   {
-   "place": 47,
+   "place": 50,
    "score": 3128,
    "name": "DaKoot"
-  },
-  {
-   "place": 48,
-   "score": 3005,
-   "name": "100kg胡椒鯛"
-  },
-  {
-   "place": 49,
-   "score": 2985,
-   "name": "Melancholic_Kun"
-  },
-  {
-   "place": 50,
-   "score": 2936,
-   "name": "effrit"
   }
  ]
 }

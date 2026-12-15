@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-15T16:05:13+00:00",
+ "updatedUtc": "2026-12-15T16:40:17+00:00",
  "rules": {
   "points": [
    25,
@@ -150,7 +150,7 @@
    "dailyPoints": 23,
    "weeklyPoints": 30,
    "wins": 0,
-   "top10": 4,
+   "top10": 3,
    "played": 18
   },
   {
@@ -215,16 +215,6 @@
   },
   {
    "place": 20,
-   "name": "bichler70",
-   "points": 32,
-   "dailyPoints": 32,
-   "weeklyPoints": 0,
-   "wins": 0,
-   "top10": 6,
-   "played": 15
-  },
-  {
-   "place": 21,
    "name": "thor",
    "points": 32,
    "dailyPoints": 17,
@@ -232,6 +222,16 @@
    "wins": 0,
    "top10": 3,
    "played": 17
+  },
+  {
+   "place": 21,
+   "name": "bichler70",
+   "points": 31,
+   "dailyPoints": 31,
+   "weeklyPoints": 0,
+   "wins": 0,
+   "top10": 6,
+   "played": 15
   },
   {
    "place": 22,
@@ -295,6 +295,16 @@
   },
   {
    "place": 28,
+   "name": "romantiqueamour01",
+   "points": 28,
+   "dailyPoints": 13,
+   "weeklyPoints": 15,
+   "wins": 0,
+   "top10": 0,
+   "played": 16
+  },
+  {
+   "place": 29,
    "name": "Kepslok",
    "points": 27,
    "dailyPoints": 12,
@@ -304,7 +314,7 @@
    "played": 10
   },
   {
-   "place": 29,
+   "place": 30,
    "name": "Larran",
    "points": 27,
    "dailyPoints": 12,
@@ -314,7 +324,7 @@
    "played": 15
   },
   {
-   "place": 30,
+   "place": 31,
    "name": "juliosisson",
    "points": 27,
    "dailyPoints": 12,
@@ -324,7 +334,7 @@
    "played": 14
   },
   {
-   "place": 31,
+   "place": 32,
    "name": "QR7",
    "points": 27,
    "dailyPoints": 12,
@@ -334,18 +344,8 @@
    "played": 12
   },
   {
-   "place": 32,
-   "name": "gcillo",
-   "points": 27,
-   "dailyPoints": 12,
-   "weeklyPoints": 15,
-   "wins": 0,
-   "top10": 0,
-   "played": 15
-  },
-  {
    "place": 33,
-   "name": "romantiqueamour01",
+   "name": "gcillo",
    "points": 27,
    "dailyPoints": 12,
    "weeklyPoints": 15,

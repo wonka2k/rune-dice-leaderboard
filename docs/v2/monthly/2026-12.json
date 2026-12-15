@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-15T16:05:13+00:00",
+ "updatedUtc": "2026-12-15T16:40:17+00:00",
  "rules": {
   "points": [
    25,
@@ -22,5 +22,66 @@
    "classic": 2
   }
  },
- "top": []
+ "top": [
+  {
+   "place": 1,
+   "name": "Chili's",
+   "points": 50,
+   "adventurePoints": 0,
+   "classicPoints": 50,
+   "wins": 1,
+   "top10": 1,
+   "played": 1
+  },
+  {
+   "place": 2,
+   "name": "smart.raven",
+   "points": 25,
+   "adventurePoints": 25,
+   "classicPoints": 0,
+   "wins": 1,
+   "top10": 1,
+   "played": 1
+  },
+  {
+   "place": 3,
+   "name": "Chekov",
+   "points": 18,
+   "adventurePoints": 18,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 1,
+   "played": 1
+  },
+  {
+   "place": 4,
+   "name": "taraban neizbezhen",
+   "points": 15,
+   "adventurePoints": 15,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 1,
+   "played": 1
+  },
+  {
+   "place": 5,
+   "name": "lalotapigu",
+   "points": 12,
+   "adventurePoints": 12,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 1,
+   "played": 1
+  },
+  {
+   "place": 6,
+   "name": "trefaforever",
+   "points": 10,
+   "adventurePoints": 10,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 1,
+   "played": 1
+  }
+ ]
 }
