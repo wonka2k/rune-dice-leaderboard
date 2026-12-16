@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-16",
  "final": false,
- "updatedUtc": "2026-12-16T03:29:27+00:00",
- "players": 19,
+ "updatedUtc": "2026-12-16T07:36:51+00:00",
+ "players": 44,
  "top": [
   {
    "place": 1,
@@ -17,86 +17,211 @@
   },
   {
    "place": 3,
+   "score": 6723,
+   "name": "公子小白"
+  },
+  {
+   "place": 4,
    "score": 6218,
    "name": "smart.raven"
   },
   {
-   "place": 4,
+   "place": 5,
+   "score": 5986,
+   "name": "imsobad"
+  },
+  {
+   "place": 6,
+   "score": 5985,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 7,
+   "score": 5982,
+   "name": "shinonome_yui"
+  },
+  {
+   "place": 8,
    "score": 5916,
    "name": "Ascent"
   },
   {
-   "place": 5,
+   "place": 9,
    "score": 5811,
    "name": "404959725"
   },
   {
-   "place": 6,
+   "place": 10,
+   "score": 5574,
+   "name": "Stazz3399"
+  },
+  {
+   "place": 11,
+   "score": 5472,
+   "name": "overkill314"
+  },
+  {
+   "place": 12,
    "score": 5381,
    "name": "MitterMak"
   },
   {
-   "place": 7,
+   "place": 13,
    "score": 4869,
    "name": "Thurny007"
   },
   {
-   "place": 8,
+   "place": 14,
+   "score": 4823,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 15,
+   "score": 4737,
+   "name": "omberzombie"
+  },
+  {
+   "place": 16,
    "score": 4668,
    "name": "FearLesS"
   },
   {
-   "place": 9,
+   "place": 17,
+   "score": 4308,
+   "name": "pezboy50002000"
+  },
+  {
+   "place": 18,
+   "score": 4293,
+   "name": "WigglyOrchid24"
+  },
+  {
+   "place": 19,
+   "score": 4080,
+   "name": "YC_Mazi"
+  },
+  {
+   "place": 20,
+   "score": 3977,
+   "name": "Blissaphex"
+  },
+  {
+   "place": 21,
+   "score": 3846,
+   "name": "DLFReporter"
+  },
+  {
+   "place": 22,
    "score": 3834,
    "name": "harald"
   },
   {
-   "place": 10,
+   "place": 23,
    "score": 3794,
    "name": "ksjohnson3"
   },
   {
-   "place": 11,
+   "place": 24,
+   "score": 3711,
+   "name": "Thibz"
+  },
+  {
+   "place": 25,
    "score": 3695,
    "name": "Redwood_Actual"
   },
   {
-   "place": 12,
+   "place": 26,
+   "score": 3624,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 27,
    "score": 3534,
    "name": "XperimentalSubject"
   },
   {
-   "place": 13,
+   "place": 28,
+   "score": 3474,
+   "name": "740700542"
+  },
+  {
+   "place": 29,
+   "score": 3464,
+   "name": "effrit"
+  },
+  {
+   "place": 30,
+   "score": 3275,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 31,
    "score": 2982,
    "name": "soulrend"
   },
   {
-   "place": 14,
-   "score": 2291,
-   "name": "GumboVariations"
+   "place": 32,
+   "score": 2966,
+   "name": "taraban neizbezhen"
   },
   {
-   "place": 15,
+   "place": 33,
+   "score": 2657,
+   "name": "Oasis"
+  },
+  {
+   "place": 34,
+   "score": 2453,
+   "name": "Создатель"
+  },
+  {
+   "place": 35,
    "score": 1818,
    "name": "JiminyCricket"
   },
   {
-   "place": 16,
+   "place": 36,
    "score": 1732,
    "name": "Ace2789~C.F.D~"
   },
   {
-   "place": 17,
+   "place": 37,
    "score": 1614,
    "name": "greg.saunders"
   },
   {
-   "place": 18,
-   "score": 1308,
-   "name": "Melancholic_Kun"
+   "place": 38,
+   "score": 1602,
+   "name": "Hitori"
   },
   {
-   "place": 19,
+   "place": 39,
+   "score": 1080,
+   "name": "freddiegain"
+  },
+  {
+   "place": 40,
+   "score": 875,
+   "name": "TheSage"
+  },
+  {
+   "place": 41,
+   "score": 846,
+   "name": "HotNugget"
+  },
+  {
+   "place": 42,
+   "score": 731,
+   "name": "rkyllo"
+  },
+  {
+   "place": 43,
+   "score": 600,
+   "name": "bittyb"
+  },
+  {
+   "place": 44,
    "score": 509,
    "name": "Deslomado Gin"
   }
