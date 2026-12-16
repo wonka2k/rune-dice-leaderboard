@@ -2,118 +2,233 @@
  "kind": "classic",
  "period": "2026-12-16",
  "final": false,
- "updatedUtc": "2026-12-16T07:57:47+00:00",
- "players": 22,
+ "updatedUtc": "2026-12-16T18:41:44+00:00",
+ "players": 45,
  "top": [
   {
    "place": 1,
+   "score": 14409,
+   "name": "公子小白"
+  },
+  {
+   "place": 2,
    "score": 11700,
    "name": "Snafu"
   },
   {
-   "place": 2,
+   "place": 3,
+   "score": 9653,
+   "name": "Ascent"
+  },
+  {
+   "place": 4,
+   "score": 7676,
+   "name": "MajorReCoiL"
+  },
+  {
+   "place": 5,
    "score": 6570,
    "name": "thor"
   },
   {
-   "place": 3,
+   "place": 6,
    "score": 6160,
    "name": "GumboVariations"
   },
   {
-   "place": 4,
+   "place": 7,
+   "score": 3565,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 8,
+   "score": 3480,
+   "name": "Jackal"
+  },
+  {
+   "place": 9,
    "score": 3351,
    "name": "smart.raven"
   },
   {
-   "place": 5,
-   "score": 3053,
-   "name": "Melancholic_Kun"
+   "place": 10,
+   "score": 3318,
+   "name": "floremodt"
   },
   {
-   "place": 6,
+   "place": 11,
    "score": 2574,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 7,
+   "place": 12,
    "score": 2531,
    "name": "JaggyBoo"
   },
   {
-   "place": 8,
+   "place": 13,
+   "score": 2523,
+   "name": "R4"
+  },
+  {
+   "place": 14,
+   "score": 2394,
+   "name": "LinusV"
+  },
+  {
+   "place": 15,
    "score": 2343,
    "name": "Neycon"
   },
   {
-   "place": 9,
+   "place": 16,
    "score": 2250,
    "name": "Thibz"
   },
   {
-   "place": 10,
+   "place": 17,
    "score": 2229,
    "name": "BlaZz<3R"
   },
   {
-   "place": 11,
-   "score": 1881,
+   "place": 18,
+   "score": 2227,
+   "name": "prostofilat"
+  },
+  {
+   "place": 19,
+   "score": 2066,
+   "name": "Lisa"
+  },
+  {
+   "place": 20,
+   "score": 1937,
    "name": "lautinho"
   },
   {
-   "place": 12,
-   "score": 1670,
-   "name": "Ascent"
+   "place": 21,
+   "score": 1872,
+   "name": "esinel"
   },
   {
-   "place": 13,
+   "place": 22,
+   "score": 1839,
+   "name": "penguin_panguin"
+  },
+  {
+   "place": 23,
+   "score": 1824,
+   "name": "aleister.c"
+  },
+  {
+   "place": 24,
+   "score": 1788,
+   "name": "effrit"
+  },
+  {
+   "place": 25,
+   "score": 1682,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 26,
    "score": 1655,
    "name": "Merlochi"
   },
   {
-   "place": 14,
-   "score": 1538,
-   "name": "effrit"
+   "place": 27,
+   "score": 1556,
+   "name": "ksjohnson3"
   },
   {
-   "place": 15,
+   "place": 28,
+   "score": 1524,
+   "name": "forvard05"
+  },
+  {
+   "place": 29,
+   "score": 1472,
+   "name": "FearLesS"
+  },
+  {
+   "place": 30,
+   "score": 1458,
+   "name": "Aclira"
+  },
+  {
+   "place": 31,
    "score": 1442,
    "name": "Leviadon"
   },
   {
-   "place": 16,
+   "place": 32,
    "score": 1436,
    "name": "shinonome_yui"
   },
   {
-   "place": 17,
+   "place": 33,
    "score": 1371,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 18,
+   "place": 34,
+   "score": 1361,
+   "name": "yuk"
+  },
+  {
+   "place": 35,
    "score": 1361,
    "name": "Thurny007"
   },
   {
-   "place": 19,
+   "place": 36,
    "score": 1358,
    "name": "Hitori"
   },
   {
-   "place": 20,
+   "place": 37,
    "score": 1352,
    "name": "Lease"
   },
   {
-   "place": 21,
+   "place": 38,
+   "score": 1322,
+   "name": "mariuszgladosz44"
+  },
+  {
+   "place": 39,
+   "score": 1241,
+   "name": "soulrend"
+  },
+  {
+   "place": 40,
+   "score": 1149,
+   "name": "vaulin.84.84"
+  },
+  {
+   "place": 41,
    "score": 1139,
    "name": "MitterMak"
   },
   {
-   "place": 22,
+   "place": 42,
+   "score": 1079,
+   "name": "Lola"
+  },
+  {
+   "place": 43,
    "score": 1074,
    "name": "greg.saunders"
+  },
+  {
+   "place": 44,
+   "score": 977,
+   "name": "jlb.bourdeau"
+  },
+  {
+   "place": 45,
+   "score": 894,
+   "name": "Silf_id"
   }
  ]
 }
