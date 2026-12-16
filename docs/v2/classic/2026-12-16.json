@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-16",
  "final": false,
- "updatedUtc": "2026-12-16T07:36:51+00:00",
- "players": 20,
+ "updatedUtc": "2026-12-16T07:57:47+00:00",
+ "players": 22,
  "top": [
   {
    "place": 1,
@@ -77,31 +77,41 @@
   },
   {
    "place": 15,
+   "score": 1442,
+   "name": "Leviadon"
+  },
+  {
+   "place": 16,
    "score": 1436,
    "name": "shinonome_yui"
   },
   {
-   "place": 16,
+   "place": 17,
+   "score": 1371,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 18,
    "score": 1361,
    "name": "Thurny007"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 1358,
    "name": "Hitori"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 1352,
    "name": "Lease"
   },
   {
-   "place": 19,
+   "place": 21,
    "score": 1139,
    "name": "MitterMak"
   },
   {
-   "place": 20,
+   "place": 22,
    "score": 1074,
    "name": "greg.saunders"
   }
