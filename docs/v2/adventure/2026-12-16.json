@@ -2,7 +2,103 @@
  "kind": "adventure",
  "period": "2026-12-16",
  "final": false,
- "updatedUtc": "2026-12-16T00:05:31+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-16T03:29:27+00:00",
+ "players": 19,
+ "top": [
+  {
+   "place": 1,
+   "score": 9342,
+   "name": "Snafu"
+  },
+  {
+   "place": 2,
+   "score": 8036,
+   "name": "thor"
+  },
+  {
+   "place": 3,
+   "score": 6218,
+   "name": "smart.raven"
+  },
+  {
+   "place": 4,
+   "score": 5916,
+   "name": "Ascent"
+  },
+  {
+   "place": 5,
+   "score": 5811,
+   "name": "404959725"
+  },
+  {
+   "place": 6,
+   "score": 5381,
+   "name": "MitterMak"
+  },
+  {
+   "place": 7,
+   "score": 4869,
+   "name": "Thurny007"
+  },
+  {
+   "place": 8,
+   "score": 4668,
+   "name": "FearLesS"
+  },
+  {
+   "place": 9,
+   "score": 3834,
+   "name": "harald"
+  },
+  {
+   "place": 10,
+   "score": 3794,
+   "name": "ksjohnson3"
+  },
+  {
+   "place": 11,
+   "score": 3695,
+   "name": "Redwood_Actual"
+  },
+  {
+   "place": 12,
+   "score": 3534,
+   "name": "XperimentalSubject"
+  },
+  {
+   "place": 13,
+   "score": 2982,
+   "name": "soulrend"
+  },
+  {
+   "place": 14,
+   "score": 2291,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 15,
+   "score": 1818,
+   "name": "JiminyCricket"
+  },
+  {
+   "place": 16,
+   "score": 1732,
+   "name": "Ace2789~C.F.D~"
+  },
+  {
+   "place": 17,
+   "score": 1614,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 18,
+   "score": 1308,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 19,
+   "score": 509,
+   "name": "Deslomado Gin"
+  }
+ ]
 }

@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-16T00:05:31+00:00",
- "players": 33,
+ "updatedUtc": "2026-12-16T03:29:27+00:00",
+ "players": 34,
  "top": [
   {
    "place": 1,
@@ -72,101 +72,106 @@
   },
   {
    "place": 14,
+   "score": 12096,
+   "name": "gcillo"
+  },
+  {
+   "place": 15,
    "score": 12062,
    "name": "lautinho"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 11718,
    "name": "numasan"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 11273,
    "name": "๖ۣۣۜRev"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 10794,
    "name": "Smom"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 10107,
    "name": "loyolag"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 9311,
    "name": "sabertoothfly"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 8840,
    "name": "The Haunted"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 7757,
    "name": "Mr_Skitls"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 7596,
    "name": "Bailes"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 6584,
    "name": "smart.raven"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 6551,
    "name": "stillio33"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 6041,
    "name": "zatrite1138"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 5223,
    "name": "Dave"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 4757,
    "name": "Nomiandum"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 3843,
    "name": "greg.saunders"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 2328,
    "name": "Korageesh"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 2147,
    "name": "Jorgealbores4"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 2117,
    "name": "Yotaro"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 1644,
    "name": "Rahnic"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 1077,
    "name": "phyremblem"
   }

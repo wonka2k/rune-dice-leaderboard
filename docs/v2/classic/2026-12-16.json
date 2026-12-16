@@ -2,7 +2,48 @@
  "kind": "classic",
  "period": "2026-12-16",
  "final": false,
- "updatedUtc": "2026-12-16T00:05:31+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-16T03:29:27+00:00",
+ "players": 8,
+ "top": [
+  {
+   "place": 1,
+   "score": 6570,
+   "name": "thor"
+  },
+  {
+   "place": 2,
+   "score": 3351,
+   "name": "smart.raven"
+  },
+  {
+   "place": 3,
+   "score": 2574,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 4,
+   "score": 2531,
+   "name": "JaggyBoo"
+  },
+  {
+   "place": 5,
+   "score": 1670,
+   "name": "Ascent"
+  },
+  {
+   "place": 6,
+   "score": 1352,
+   "name": "Lease"
+  },
+  {
+   "place": 7,
+   "score": 1074,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 8,
+   "score": 969,
+   "name": "Thurny007"
+  }
+ ]
 }
