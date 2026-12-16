@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-16T18:50:40+00:00",
- "players": 58,
+ "updatedUtc": "2026-12-16T23:56:00+00:00",
+ "players": 60,
  "top": [
   {
    "place": 1,
@@ -112,148 +112,148 @@
   },
   {
    "place": 22,
+   "score": 6367,
+   "name": "OmegaDL"
+  },
+  {
+   "place": 23,
    "score": 6182,
    "name": "comtessetataire"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 6063,
    "name": "taraban neizbezhen"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 5930,
    "name": "JimmeN"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 5619,
    "name": "sabertoothfly"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 5502,
    "name": "HumAn{Kamikaze}"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 5279,
    "name": "greg.saunders"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 5259,
    "name": "toaster"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 5237,
    "name": "wakkorotti"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 5024,
    "name": "bxdfr"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 4851,
    "name": "harmlessmostly"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 4755,
    "name": "DaKoot"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 4623,
    "name": "dragonroj13"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 4469,
    "name": "jmalino1"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 4417,
    "name": "Asurmir"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 4349,
    "name": "Courtney Strike"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 3926,
    "name": "trefaforever"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 3594,
    "name": "lalotapigu"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 3135,
    "name": "mitchbankert"
   },
   {
-   "place": 40,
+   "place": 41,
+   "score": 2419,
+   "name": "Wren"
+  },
+  {
+   "place": 42,
    "score": 1778,
    "name": "Thibz"
   },
   {
-   "place": 41,
+   "place": 43,
    "score": 1733,
    "name": "Omayor"
   },
   {
-   "place": 42,
+   "place": 44,
    "score": 1502,
    "name": "Dave"
   },
   {
-   "place": 43,
+   "place": 45,
    "score": 1167,
    "name": "Xanatos"
   },
   {
-   "place": 44,
+   "place": 46,
    "score": 1055,
    "name": "Eltix"
   },
   {
-   "place": 45,
+   "place": 47,
    "score": 1028,
    "name": "๖ۣۣۜRev"
   },
   {
-   "place": 46,
+   "place": 48,
    "score": 986,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 47,
+   "place": 49,
    "score": 957,
    "name": "ElRetoCinefilo"
   },
   {
-   "place": 48,
+   "place": 50,
    "score": 921,
    "name": "Reunion"
-  },
-  {
-   "place": 49,
-   "score": 906,
-   "name": "punty2h"
-  },
-  {
-   "place": 50,
-   "score": 795,
-   "name": "au01_y"
   }
  ]
 }
