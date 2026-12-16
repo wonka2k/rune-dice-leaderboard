@@ -2,58 +2,173 @@
  "kind": "classic",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-15T17:55:36+00:00",
- "players": 10,
+ "updatedUtc": "2026-12-16T00:05:31+00:00",
+ "players": 33,
  "top": [
   {
    "place": 1,
+   "score": 23817,
+   "name": "prostofilat"
+  },
+  {
+   "place": 2,
    "score": 18678,
    "name": "Snafu"
   },
   {
-   "place": 2,
+   "place": 3,
    "score": 18465,
    "name": "Thibz"
   },
   {
-   "place": 3,
+   "place": 4,
+   "score": 16917,
+   "name": "harald"
+  },
+  {
+   "place": 5,
+   "score": 16535,
+   "name": "tobiasriebel"
+  },
+  {
+   "place": 6,
+   "score": 16413,
+   "name": "Goblin"
+  },
+  {
+   "place": 7,
+   "score": 16242,
+   "name": "DgM"
+  },
+  {
+   "place": 8,
    "score": 15384,
    "name": "Chili's"
   },
   {
-   "place": 4,
+   "place": 9,
+   "score": 14967,
+   "name": "Guilhão"
+  },
+  {
+   "place": 10,
    "score": 14579,
    "name": "taikaapina"
   },
   {
-   "place": 5,
+   "place": 11,
    "score": 14489,
    "name": "floremodt"
   },
   {
-   "place": 6,
+   "place": 12,
+   "score": 14241,
+   "name": "Anoderguan"
+  },
+  {
+   "place": 13,
+   "score": 12299,
+   "name": "wakkorotti"
+  },
+  {
+   "place": 14,
+   "score": 12062,
+   "name": "lautinho"
+  },
+  {
+   "place": 15,
+   "score": 11718,
+   "name": "numasan"
+  },
+  {
+   "place": 16,
    "score": 11273,
    "name": "๖ۣۣۜRev"
   },
   {
-   "place": 7,
+   "place": 17,
    "score": 10794,
    "name": "Smom"
   },
   {
-   "place": 8,
+   "place": 18,
+   "score": 10107,
+   "name": "loyolag"
+  },
+  {
+   "place": 19,
+   "score": 9311,
+   "name": "sabertoothfly"
+  },
+  {
+   "place": 20,
+   "score": 8840,
+   "name": "The Haunted"
+  },
+  {
+   "place": 21,
    "score": 7757,
    "name": "Mr_Skitls"
   },
   {
-   "place": 9,
+   "place": 22,
+   "score": 7596,
+   "name": "Bailes"
+  },
+  {
+   "place": 23,
    "score": 6584,
    "name": "smart.raven"
   },
   {
-   "place": 10,
+   "place": 24,
+   "score": 6551,
+   "name": "stillio33"
+  },
+  {
+   "place": 25,
+   "score": 6041,
+   "name": "zatrite1138"
+  },
+  {
+   "place": 26,
+   "score": 5223,
+   "name": "Dave"
+  },
+  {
+   "place": 27,
+   "score": 4757,
+   "name": "Nomiandum"
+  },
+  {
+   "place": 28,
    "score": 3843,
    "name": "greg.saunders"
+  },
+  {
+   "place": 29,
+   "score": 2328,
+   "name": "Korageesh"
+  },
+  {
+   "place": 30,
+   "score": 2147,
+   "name": "Jorgealbores4"
+  },
+  {
+   "place": 31,
+   "score": 2117,
+   "name": "Yotaro"
+  },
+  {
+   "place": 32,
+   "score": 1644,
+   "name": "Rahnic"
+  },
+  {
+   "place": 33,
+   "score": 1077,
+   "name": "phyremblem"
   }
  ]
 }

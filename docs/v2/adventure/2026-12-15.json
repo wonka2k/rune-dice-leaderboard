@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-15",
  "final": false,
- "updatedUtc": "2026-12-15T17:55:36+00:00",
- "players": 14,
+ "updatedUtc": "2026-12-16T00:05:31+00:00",
+ "players": 57,
  "top": [
   {
    "place": 1,
@@ -12,68 +12,248 @@
   },
   {
    "place": 2,
+   "score": 15665,
+   "name": "Guilhão"
+  },
+  {
+   "place": 3,
+   "score": 13266,
+   "name": "prostofilat"
+  },
+  {
+   "place": 4,
+   "score": 12236,
+   "name": "Chekov"
+  },
+  {
+   "place": 5,
+   "score": 11536,
+   "name": "Draghmar 🐲"
+  },
+  {
+   "place": 6,
+   "score": 10259,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 7,
+   "score": 9914,
+   "name": "numasan"
+  },
+  {
+   "place": 8,
    "score": 9563,
    "name": "smart.raven"
   },
   {
-   "place": 3,
-   "score": 9359,
-   "name": "Chekov"
+   "place": 9,
+   "score": 9305,
+   "name": "bichler70"
   },
   {
-   "place": 4,
+   "place": 10,
+   "score": 8741,
+   "name": "harald"
+  },
+  {
+   "place": 11,
+   "score": 8549,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 12,
+   "score": 8295,
+   "name": "Master Fry"
+  },
+  {
+   "place": 13,
+   "score": 8114,
+   "name": "Goblin"
+  },
+  {
+   "place": 14,
+   "score": 7983,
+   "name": "Koybe"
+  },
+  {
+   "place": 15,
+   "score": 7676,
+   "name": "onspeed022"
+  },
+  {
+   "place": 16,
+   "score": 7547,
+   "name": "Chestercheater"
+  },
+  {
+   "place": 17,
+   "score": 7445,
+   "name": "Potato Soup"
+  },
+  {
+   "place": 18,
+   "score": 7346,
+   "name": "soulrend"
+  },
+  {
+   "place": 19,
+   "score": 7151,
+   "name": "ℳê†ã¢ã†"
+  },
+  {
+   "place": 20,
+   "score": 6591,
+   "name": "blindboy"
+  },
+  {
+   "place": 21,
+   "score": 6182,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 22,
    "score": 6063,
    "name": "taraban neizbezhen"
   },
   {
-   "place": 5,
+   "place": 23,
+   "score": 5930,
+   "name": "JimmeN"
+  },
+  {
+   "place": 24,
+   "score": 5619,
+   "name": "sabertoothfly"
+  },
+  {
+   "place": 25,
+   "score": 5502,
+   "name": "HumAn{Kamikaze}"
+  },
+  {
+   "place": 26,
    "score": 5279,
    "name": "greg.saunders"
   },
   {
-   "place": 6,
+   "place": 27,
+   "score": 5259,
+   "name": "toaster"
+  },
+  {
+   "place": 28,
+   "score": 5237,
+   "name": "wakkorotti"
+  },
+  {
+   "place": 29,
+   "score": 5024,
+   "name": "bxdfr"
+  },
+  {
+   "place": 30,
+   "score": 4851,
+   "name": "harmlessmostly"
+  },
+  {
+   "place": 31,
+   "score": 4755,
+   "name": "DaKoot"
+  },
+  {
+   "place": 32,
    "score": 4623,
    "name": "dragonroj13"
   },
   {
-   "place": 7,
+   "place": 33,
+   "score": 4469,
+   "name": "jmalino1"
+  },
+  {
+   "place": 34,
+   "score": 4417,
+   "name": "Asurmir"
+  },
+  {
+   "place": 35,
+   "score": 4349,
+   "name": "Courtney Strike"
+  },
+  {
+   "place": 36,
    "score": 3926,
    "name": "trefaforever"
   },
   {
-   "place": 8,
+   "place": 37,
    "score": 3594,
    "name": "lalotapigu"
   },
   {
-   "place": 9,
+   "place": 38,
+   "score": 3135,
+   "name": "mitchbankert"
+  },
+  {
+   "place": 39,
+   "score": 1778,
+   "name": "Thibz"
+  },
+  {
+   "place": 40,
+   "score": 1733,
+   "name": "Omayor"
+  },
+  {
+   "place": 41,
+   "score": 1502,
+   "name": "Dave"
+  },
+  {
+   "place": 42,
+   "score": 1167,
+   "name": "Xanatos"
+  },
+  {
+   "place": 43,
    "score": 1055,
    "name": "Eltix"
   },
   {
-   "place": 10,
+   "place": 44,
    "score": 1028,
    "name": "๖ۣۣۜRev"
   },
   {
-   "place": 11,
+   "place": 45,
+   "score": 986,
+   "name": "Brightstorm Rising"
+  },
+  {
+   "place": 46,
    "score": 957,
    "name": "ElRetoCinefilo"
   },
   {
-   "place": 12,
-   "score": 893,
-   "name": "ℳê†ã¢ã†"
+   "place": 47,
+   "score": 921,
+   "name": "Reunion"
   },
   {
-   "place": 13,
+   "place": 48,
+   "score": 906,
+   "name": "punty2h"
+  },
+  {
+   "place": 49,
    "score": 795,
    "name": "au01_y"
   },
   {
-   "place": 14,
-   "score": 678,
-   "name": "Wolfgang"
+   "place": 50,
+   "score": 770,
+   "name": "Rahnic"
   }
  ]
 }

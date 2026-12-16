@@ -1,7 +1,7 @@
 {
- "updatedUtc": "2026-12-15T17:55:36+00:00",
+ "updatedUtc": "2026-12-16T00:05:31+00:00",
  "blacklistHash": "15abdaf9e716",
- "frozen": false,
+ "frozen": true,
  "daily": [
   "2026-11-12",
   "2026-11-13",
