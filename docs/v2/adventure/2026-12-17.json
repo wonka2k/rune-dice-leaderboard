@@ -1,0 +1,34 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-17",
+ "final": false,
+ "updatedUtc": "2026-12-17T00:52:33+00:00",
+ "players": 5,
+ "top": [
+  {
+   "place": 1,
+   "score": 3255,
+   "name": "Brightstorm Rising"
+  },
+  {
+   "place": 2,
+   "score": 1749,
+   "name": "Tonan"
+  },
+  {
+   "place": 3,
+   "score": 878,
+   "name": "adsfcampos"
+  },
+  {
+   "place": 4,
+   "score": 554,
+   "name": "pezboy50002000"
+  },
+  {
+   "place": 5,
+   "score": 540,
+   "name": "loyolag"
+  }
+ ]
+}
