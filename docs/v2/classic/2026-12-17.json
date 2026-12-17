@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-17",
  "final": false,
- "updatedUtc": "2026-12-17T19:13:13+00:00",
+ "updatedUtc": "2026-12-17T19:39:44+00:00",
  "players": 53,
  "top": [
   {
@@ -182,78 +182,78 @@
   },
   {
    "place": 36,
+   "score": 16937,
+   "name": "haggis"
+  },
+  {
+   "place": 37,
    "score": 16793,
    "name": "romantiqueamour01"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 16697,
    "name": "Lola"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 16622,
    "name": "坑了不吭声"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 16584,
    "name": "tetsuo007"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 16161,
    "name": "乌鲁斯拉格纳"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 15983,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 15908,
    "name": "lautinho"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 15442,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 15375,
    "name": "harmlessmostly"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 15348,
    "name": "micdu65"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 15222,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 14765,
    "name": "pezboy50002000"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 14390,
    "name": "effrit"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 14360,
    "name": "DI-BOONG"
-  },
-  {
-   "place": 50,
-   "score": 14253,
-   "name": "eldave2001"
   }
  ]
 }
