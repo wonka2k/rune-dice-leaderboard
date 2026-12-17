@@ -2,7 +2,123 @@
  "kind": "classic",
  "period": "2026-12-17",
  "final": false,
- "updatedUtc": "2026-12-17T00:52:33+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-17T07:04:37+00:00",
+ "players": 23,
+ "top": [
+  {
+   "place": 1,
+   "score": 25116,
+   "name": "Snafu"
+  },
+  {
+   "place": 2,
+   "score": 23342,
+   "name": "Tonan"
+  },
+  {
+   "place": 3,
+   "score": 20885,
+   "name": "thor"
+  },
+  {
+   "place": 4,
+   "score": 19806,
+   "name": "Rhombuspiano"
+  },
+  {
+   "place": 5,
+   "score": 19803,
+   "name": "Lease"
+  },
+  {
+   "place": 6,
+   "score": 19769,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 7,
+   "score": 19611,
+   "name": "gcillo"
+  },
+  {
+   "place": 8,
+   "score": 19493,
+   "name": "false_incarnate"
+  },
+  {
+   "place": 9,
+   "score": 19241,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 10,
+   "score": 19028,
+   "name": "clumzy_riri"
+  },
+  {
+   "place": 11,
+   "score": 19017,
+   "name": "bestindawork"
+  },
+  {
+   "place": 12,
+   "score": 18782,
+   "name": "Dr Kittens"
+  },
+  {
+   "place": 13,
+   "score": 18753,
+   "name": "Yotaro"
+  },
+  {
+   "place": 14,
+   "score": 17369,
+   "name": "CRAB"
+  },
+  {
+   "place": 15,
+   "score": 16622,
+   "name": "坑了不吭声"
+  },
+  {
+   "place": 16,
+   "score": 15983,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 17,
+   "score": 15908,
+   "name": "lautinho"
+  },
+  {
+   "place": 18,
+   "score": 15442,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 19,
+   "score": 15222,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 20,
+   "score": 14765,
+   "name": "pezboy50002000"
+  },
+  {
+   "place": 21,
+   "score": 14390,
+   "name": "effrit"
+  },
+  {
+   "place": 22,
+   "score": 13784,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 23,
+   "score": 5106,
+   "name": "Goh"
+  }
+ ]
 }
