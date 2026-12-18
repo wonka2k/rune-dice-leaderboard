@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-18",
  "final": false,
- "updatedUtc": "2026-12-18T04:18:37+00:00",
- "players": 32,
+ "updatedUtc": "2026-12-18T05:01:56+00:00",
+ "players": 33,
  "top": [
   {
    "place": 1,
@@ -52,116 +52,121 @@
   },
   {
    "place": 10,
+   "score": 3900,
+   "name": "dobermad"
+  },
+  {
+   "place": 11,
    "score": 3888,
    "name": "BlaZz<3R"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 3801,
    "name": "greg.saunders"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 3668,
    "name": "Anoderguan"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 3624,
    "name": "overkill314"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 3615,
    "name": "RabidHampsters"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 3566,
    "name": "juanorrego34"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 3542,
    "name": "harmlessmostly"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 3420,
    "name": "clumzy_riri"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 3353,
    "name": "soulrend"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 3234,
    "name": "PsychoticDreamer1"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 3207,
    "name": "lyduton"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 3170,
    "name": "Tonan"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 3120,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 3113,
    "name": "CRAB"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 3107,
    "name": "harald"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 2994,
    "name": "cwbear2"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 2951,
    "name": "false_21"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 2942,
    "name": "JaggyBoo"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 2904,
    "name": "VastionCread"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 2894,
    "name": "juancho"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 2760,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 2520,
    "name": "snekar313"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 2046,
    "name": "BranzMans"
   }

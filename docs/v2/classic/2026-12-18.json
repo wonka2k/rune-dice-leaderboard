@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-18",
  "final": false,
- "updatedUtc": "2026-12-18T04:18:37+00:00",
- "players": 18,
+ "updatedUtc": "2026-12-18T05:01:56+00:00",
+ "players": 20,
  "top": [
   {
    "place": 1,
@@ -27,38 +27,38 @@
   },
   {
    "place": 5,
+   "score": 3218,
+   "name": "effrit"
+  },
+  {
+   "place": 6,
    "score": 3164,
    "name": "sabertoothfly"
   },
   {
-   "place": 6,
+   "place": 7,
+   "score": 2996,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 8,
    "score": 2838,
    "name": "harmlessmostly"
   },
   {
-   "place": 7,
+   "place": 9,
    "score": 2685,
    "name": "Tonan"
   },
   {
-   "place": 8,
+   "place": 10,
    "score": 2426,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 9,
+   "place": 11,
    "score": 2225,
    "name": "The Haunted"
-  },
-  {
-   "place": 10,
-   "score": 2072,
-   "name": "effrit"
-  },
-  {
-   "place": 11,
-   "score": 2028,
-   "name": "BlaZz<3R"
   },
   {
    "place": 12,
@@ -67,31 +67,41 @@
   },
   {
    "place": 13,
+   "score": 1695,
+   "name": "Goh"
+  },
+  {
+   "place": 14,
    "score": 1598,
    "name": "clumzy_riri"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 1425,
    "name": "RabidHampsters"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 1381,
    "name": "polão da penha zona leste"
   },
   {
-   "place": 16,
+   "place": 17,
+   "score": 1325,
+   "name": "dobermad"
+  },
+  {
+   "place": 18,
    "score": 1289,
    "name": "WoodyYNWA"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 1266,
    "name": "Дед"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 927,
    "name": "gcillo"
   }
