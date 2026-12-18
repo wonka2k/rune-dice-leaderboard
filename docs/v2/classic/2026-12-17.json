@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-17",
  "final": false,
- "updatedUtc": "2026-12-17T23:30:54+00:00",
- "players": 60,
+ "updatedUtc": "2026-12-18T04:18:37+00:00",
+ "players": 64,
  "top": [
   {
    "place": 1,
@@ -87,173 +87,173 @@
   },
   {
    "place": 17,
+   "score": 20464,
+   "name": "clumzy_riri"
+  },
+  {
+   "place": 18,
    "score": 20406,
    "name": "grichill"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 19806,
    "name": "Rhombuspiano"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 19769,
    "name": "BlaZz<3R"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 19611,
    "name": "gcillo"
   },
   {
-   "place": 21,
+   "place": 22,
+   "score": 19584,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 23,
+   "score": 19509,
+   "name": "onspeed022"
+  },
+  {
+   "place": 24,
    "score": 19493,
    "name": "false_incarnate"
   },
   {
-   "place": 22,
+   "place": 25,
    "score": 19241,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 23,
-   "score": 19028,
-   "name": "clumzy_riri"
-  },
-  {
-   "place": 24,
+   "place": 26,
    "score": 19017,
    "name": "bestindawork"
   },
   {
-   "place": 25,
+   "place": 27,
    "score": 18906,
    "name": "RymdensRegent"
   },
   {
-   "place": 26,
+   "place": 28,
    "score": 18782,
    "name": "Dr Kittens"
   },
   {
-   "place": 27,
+   "place": 29,
    "score": 18753,
    "name": "Yotaro"
   },
   {
-   "place": 28,
+   "place": 30,
    "score": 18681,
    "name": "QR7"
   },
   {
-   "place": 29,
+   "place": 31,
    "score": 18418,
    "name": "nknp11092019"
   },
   {
-   "place": 30,
+   "place": 32,
    "score": 18218,
    "name": "yuk"
   },
   {
-   "place": 31,
+   "place": 33,
    "score": 18090,
    "name": "Leviadon"
   },
   {
-   "place": 32,
+   "place": 34,
    "score": 18036,
    "name": "bxdfr"
   },
   {
-   "place": 33,
+   "place": 35,
    "score": 18029,
    "name": "frnk"
   },
   {
-   "place": 34,
+   "place": 36,
    "score": 18005,
    "name": "WoodyYNWA"
   },
   {
-   "place": 35,
+   "place": 37,
    "score": 17777,
    "name": "SG | Grey Fox"
   },
   {
-   "place": 36,
+   "place": 38,
    "score": 17580,
    "name": "MajorReCoiL"
   },
   {
-   "place": 37,
+   "place": 39,
    "score": 17406,
    "name": "Concrete_Pete"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 17369,
    "name": "CRAB"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 17187,
    "name": "majsst"
   },
   {
-   "place": 40,
+   "place": 42,
    "score": 16937,
    "name": "haggis"
   },
   {
-   "place": 41,
+   "place": 43,
    "score": 16793,
    "name": "romantiqueamour01"
   },
   {
-   "place": 42,
+   "place": 44,
+   "score": 16745,
+   "name": "Anoderguan"
+  },
+  {
+   "place": 45,
    "score": 16733,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 43,
+   "place": 46,
    "score": 16697,
    "name": "Lola"
   },
   {
-   "place": 44,
+   "place": 47,
    "score": 16622,
    "name": "坑了不吭声"
   },
   {
-   "place": 45,
+   "place": 48,
    "score": 16584,
    "name": "tetsuo007"
   },
   {
-   "place": 46,
+   "place": 49,
    "score": 16469,
    "name": "ksjohnson3"
   },
   {
-   "place": 47,
+   "place": 50,
    "score": 16161,
    "name": "乌鲁斯拉格纳"
-  },
-  {
-   "place": 48,
-   "score": 15983,
-   "name": "QIMXIN(yososexykim)"
-  },
-  {
-   "place": 49,
-   "score": 15908,
-   "name": "lautinho"
-  },
-  {
-   "place": 50,
-   "score": 15442,
-   "name": "polão da penha zona leste"
   }
  ]
 }
