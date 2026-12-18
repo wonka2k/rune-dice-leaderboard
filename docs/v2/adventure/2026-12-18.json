@@ -2,173 +2,258 @@
  "kind": "adventure",
  "period": "2026-12-18",
  "final": false,
- "updatedUtc": "2026-12-18T05:01:56+00:00",
- "players": 33,
+ "updatedUtc": "2026-12-18T11:08:12+00:00",
+ "players": 58,
  "top": [
   {
    "place": 1,
+   "score": 5610,
+   "name": "Chekov"
+  },
+  {
+   "place": 2,
+   "score": 5597,
+   "name": "公子小白"
+  },
+  {
+   "place": 3,
    "score": 5162,
    "name": "NightMonkey"
   },
   {
-   "place": 2,
+   "place": 4,
    "score": 5100,
    "name": "Ascent"
   },
   {
-   "place": 3,
+   "place": 5,
    "score": 4997,
    "name": "thor"
   },
   {
-   "place": 4,
-   "score": 4619,
-   "name": "onspeed022"
-  },
-  {
-   "place": 5,
-   "score": 4535,
-   "name": "Snafu"
-  },
-  {
    "place": 6,
-   "score": 4280,
-   "name": "Дед"
+   "score": 4796,
+   "name": "Isralizer"
   },
   {
    "place": 7,
-   "score": 4070,
+   "score": 4733,
    "name": "Thurny007"
   },
   {
    "place": 8,
+   "score": 4721,
+   "name": "Azula"
+  },
+  {
+   "place": 9,
+   "score": 4711,
+   "name": "Bailes"
+  },
+  {
+   "place": 10,
+   "score": 4619,
+   "name": "onspeed022"
+  },
+  {
+   "place": 11,
+   "score": 4586,
+   "name": "Brutus"
+  },
+  {
+   "place": 12,
+   "score": 4535,
+   "name": "Snafu"
+  },
+  {
+   "place": 13,
+   "score": 4295,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 14,
+   "score": 4280,
+   "name": "Дед"
+  },
+  {
+   "place": 15,
+   "score": 4205,
+   "name": "TheSage"
+  },
+  {
+   "place": 16,
+   "score": 4086,
+   "name": "imsobad"
+  },
+  {
+   "place": 17,
+   "score": 4083,
+   "name": "Fireburst ^.-"
+  },
+  {
+   "place": 18,
    "score": 4049,
    "name": "omberzombie"
   },
   {
-   "place": 9,
+   "place": 19,
    "score": 3920,
    "name": "gcillo"
   },
   {
-   "place": 10,
+   "place": 20,
    "score": 3900,
    "name": "dobermad"
   },
   {
-   "place": 11,
+   "place": 21,
    "score": 3888,
    "name": "BlaZz<3R"
   },
   {
-   "place": 12,
+   "place": 22,
    "score": 3801,
    "name": "greg.saunders"
   },
   {
-   "place": 13,
+   "place": 23,
+   "score": 3752,
+   "name": "Undead"
+  },
+  {
+   "place": 24,
    "score": 3668,
    "name": "Anoderguan"
   },
   {
-   "place": 14,
+   "place": 25,
    "score": 3624,
    "name": "overkill314"
   },
   {
-   "place": 15,
+   "place": 26,
    "score": 3615,
    "name": "RabidHampsters"
   },
   {
-   "place": 16,
+   "place": 27,
    "score": 3566,
    "name": "juanorrego34"
   },
   {
-   "place": 17,
+   "place": 28,
    "score": 3542,
    "name": "harmlessmostly"
   },
   {
-   "place": 18,
+   "place": 29,
+   "score": 3498,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 30,
+   "score": 3447,
+   "name": "Snascher"
+  },
+  {
+   "place": 31,
+   "score": 3438,
+   "name": "MitterMak"
+  },
+  {
+   "place": 32,
    "score": 3420,
    "name": "clumzy_riri"
   },
   {
-   "place": 19,
+   "place": 33,
    "score": 3353,
    "name": "soulrend"
   },
   {
-   "place": 20,
+   "place": 34,
+   "score": 3297,
+   "name": "Anna"
+  },
+  {
+   "place": 35,
+   "score": 3258,
+   "name": "yuk"
+  },
+  {
+   "place": 36,
    "score": 3234,
    "name": "PsychoticDreamer1"
   },
   {
-   "place": 21,
+   "place": 37,
    "score": 3207,
    "name": "lyduton"
   },
   {
-   "place": 22,
+   "place": 38,
    "score": 3170,
    "name": "Tonan"
   },
   {
-   "place": 23,
+   "place": 39,
+   "score": 3164,
+   "name": "effrit"
+  },
+  {
+   "place": 40,
    "score": 3120,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 24,
+   "place": 41,
    "score": 3113,
    "name": "CRAB"
   },
   {
-   "place": 25,
+   "place": 42,
    "score": 3107,
    "name": "harald"
   },
   {
-   "place": 26,
+   "place": 43,
+   "score": 3024,
+   "name": "Slogm'nog"
+  },
+  {
+   "place": 44,
    "score": 2994,
    "name": "cwbear2"
   },
   {
-   "place": 27,
+   "place": 45,
+   "score": 2967,
+   "name": "bichler70"
+  },
+  {
+   "place": 46,
+   "score": 2954,
+   "name": "qqqa1018"
+  },
+  {
+   "place": 47,
    "score": 2951,
    "name": "false_21"
   },
   {
-   "place": 28,
+   "place": 48,
    "score": 2942,
    "name": "JaggyBoo"
   },
   {
-   "place": 29,
+   "place": 49,
    "score": 2904,
    "name": "VastionCread"
   },
   {
-   "place": 30,
+   "place": 50,
    "score": 2894,
    "name": "juancho"
-  },
-  {
-   "place": 31,
-   "score": 2760,
-   "name": "QIMXIN(yososexykim)"
-  },
-  {
-   "place": 32,
-   "score": 2520,
-   "name": "snekar313"
-  },
-  {
-   "place": 33,
-   "score": 2046,
-   "name": "BranzMans"
   }
  ]
 }
