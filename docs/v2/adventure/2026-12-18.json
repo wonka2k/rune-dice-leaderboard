@@ -2,248 +2,248 @@
  "kind": "adventure",
  "period": "2026-12-18",
  "final": false,
- "updatedUtc": "2026-12-18T21:13:57+00:00",
- "players": 123,
+ "updatedUtc": "2026-12-18T21:36:57+00:00",
+ "players": 122,
  "top": [
   {
    "place": 1,
-   "score": 10772,
-   "name": "Hero"
-  },
-  {
-   "place": 2,
    "score": 7031,
    "name": "Chekov"
   },
   {
-   "place": 3,
+   "place": 2,
    "score": 6654,
    "name": "Larran"
   },
   {
-   "place": 4,
+   "place": 3,
    "score": 6516,
    "name": "bichler70"
   },
   {
-   "place": 5,
+   "place": 4,
    "score": 6373,
    "name": "prostofilat"
   },
   {
-   "place": 6,
+   "place": 5,
    "score": 6269,
    "name": "Guilhão"
   },
   {
-   "place": 7,
+   "place": 6,
    "score": 6173,
    "name": "GodWeasel"
   },
   {
-   "place": 8,
+   "place": 7,
    "score": 5810,
    "name": "Thibz"
   },
   {
-   "place": 9,
+   "place": 8,
    "score": 5660,
    "name": "Jozzy"
   },
   {
-   "place": 10,
+   "place": 9,
    "score": 5597,
    "name": "公子小白"
   },
   {
-   "place": 11,
+   "place": 10,
    "score": 5367,
    "name": "🤘"
   },
   {
-   "place": 12,
+   "place": 11,
    "score": 5226,
    "name": "Bailes"
   },
   {
-   "place": 13,
+   "place": 12,
    "score": 5183,
    "name": "w i n d u u f m"
   },
   {
-   "place": 14,
+   "place": 13,
    "score": 5180,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 15,
+   "place": 14,
    "score": 5162,
    "name": "NightMonkey"
   },
   {
-   "place": 16,
+   "place": 15,
    "score": 5144,
    "name": "Libra89x"
   },
   {
-   "place": 17,
+   "place": 16,
    "score": 5100,
    "name": "Ascent"
   },
   {
-   "place": 18,
+   "place": 17,
    "score": 5097,
    "name": "NutriaHirsch"
   },
   {
-   "place": 19,
+   "place": 18,
    "score": 4997,
    "name": "thor"
   },
   {
-   "place": 20,
+   "place": 19,
    "score": 4913,
    "name": "Snascher"
   },
   {
-   "place": 21,
+   "place": 20,
    "score": 4796,
    "name": "Isralizer"
   },
   {
-   "place": 22,
+   "place": 21,
    "score": 4742,
    "name": "numasan"
   },
   {
-   "place": 23,
+   "place": 22,
    "score": 4733,
    "name": "Thurny007"
   },
   {
-   "place": 24,
+   "place": 23,
    "score": 4721,
    "name": "Azula"
   },
   {
-   "place": 25,
+   "place": 24,
    "score": 4625,
    "name": "dobermad"
   },
   {
-   "place": 26,
+   "place": 25,
    "score": 4619,
    "name": "onspeed022"
   },
   {
-   "place": 27,
+   "place": 26,
    "score": 4586,
    "name": "Brutus"
   },
   {
-   "place": 28,
+   "place": 27,
    "score": 4572,
    "name": "Concrete_Pete"
   },
   {
-   "place": 29,
+   "place": 28,
    "score": 4535,
    "name": "Snafu"
   },
   {
-   "place": 30,
+   "place": 29,
    "score": 4461,
    "name": "mitchbankert"
   },
   {
-   "place": 31,
+   "place": 30,
    "score": 4295,
    "name": "romantiqueamour01"
   },
   {
-   "place": 32,
+   "place": 31,
    "score": 4293,
    "name": "genieasd"
   },
   {
-   "place": 33,
+   "place": 32,
    "score": 4280,
    "name": "Дед"
   },
   {
-   "place": 34,
+   "place": 33,
    "score": 4263,
    "name": "yuk"
   },
   {
-   "place": 35,
+   "place": 34,
    "score": 4259,
    "name": "BlaZz<3R"
   },
   {
-   "place": 36,
+   "place": 35,
    "score": 4205,
    "name": "TheSage"
   },
   {
-   "place": 37,
+   "place": 36,
    "score": 4196,
    "name": "cyomec"
   },
   {
-   "place": 38,
+   "place": 37,
    "score": 4161,
    "name": "Goblin"
   },
   {
-   "place": 39,
+   "place": 38,
    "score": 4086,
    "name": "imsobad"
   },
   {
-   "place": 40,
+   "place": 39,
    "score": 4083,
    "name": "Fireburst ^.-"
   },
   {
-   "place": 41,
+   "place": 40,
    "score": 4052,
    "name": "Arwelle"
   },
   {
-   "place": 42,
+   "place": 41,
    "score": 4049,
    "name": "omberzombie"
   },
   {
-   "place": 43,
+   "place": 42,
    "score": 3920,
    "name": "gcillo"
   },
   {
-   "place": 44,
+   "place": 43,
    "score": 3842,
    "name": "juliosisson"
   },
   {
-   "place": 45,
+   "place": 44,
    "score": 3801,
    "name": "greg.saunders"
   },
   {
-   "place": 46,
+   "place": 45,
    "score": 3752,
    "name": "Undead"
   },
   {
-   "place": 47,
+   "place": 46,
    "score": 3686,
    "name": "Tumba"
   },
   {
-   "place": 48,
+   "place": 47,
    "score": 3668,
    "name": "Anoderguan"
+  },
+  {
+   "place": 48,
+   "score": 3638,
+   "name": "doubre dowrn"
   },
   {
    "place": 49,
