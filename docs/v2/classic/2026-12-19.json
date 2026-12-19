@@ -2,23 +2,138 @@
  "kind": "classic",
  "period": "2026-12-19",
  "final": false,
- "updatedUtc": "2026-12-19T01:10:28+00:00",
- "players": 3,
+ "updatedUtc": "2026-12-19T07:43:55+00:00",
+ "players": 26,
  "top": [
   {
    "place": 1,
+   "score": 22317,
+   "name": "公子小白"
+  },
+  {
+   "place": 2,
+   "score": 17711,
+   "name": "TacticalWalrus"
+  },
+  {
+   "place": 3,
+   "score": 15255,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 4,
+   "score": 14858,
+   "name": "thor"
+  },
+  {
+   "place": 5,
+   "score": 14333,
+   "name": "soulrend"
+  },
+  {
+   "place": 6,
+   "score": 14175,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 7,
+   "score": 13598,
+   "name": "yuk"
+  },
+  {
+   "place": 8,
+   "score": 13293,
+   "name": "dobermad"
+  },
+  {
+   "place": 9,
+   "score": 13034,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 10,
+   "score": 13026,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 11,
+   "score": 12360,
+   "name": "Unemployed duke"
+  },
+  {
+   "place": 12,
+   "score": 12332,
+   "name": "Rhombuspiano"
+  },
+  {
+   "place": 13,
+   "score": 11049,
+   "name": "DI-BOONG"
+  },
+  {
+   "place": 14,
    "score": 10996,
    "name": "Concrete_Pete"
   },
   {
-   "place": 2,
+   "place": 15,
+   "score": 9896,
+   "name": "effrit"
+  },
+  {
+   "place": 16,
+   "score": 9662,
+   "name": "Lease"
+  },
+  {
+   "place": 17,
+   "score": 9530,
+   "name": "stillio33"
+  },
+  {
+   "place": 18,
+   "score": 8841,
+   "name": "chrisd"
+  },
+  {
+   "place": 19,
    "score": 8526,
    "name": "FearLesS"
   },
   {
-   "place": 3,
+   "place": 20,
+   "score": 7775,
+   "name": "shinonome_yui"
+  },
+  {
+   "place": 21,
+   "score": 7277,
+   "name": "sabertoothfly"
+  },
+  {
+   "place": 22,
+   "score": 6561,
+   "name": "Occultist"
+  },
+  {
+   "place": 23,
    "score": 5720,
    "name": "Дед"
+  },
+  {
+   "place": 24,
+   "score": 4854,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 25,
+   "score": 2894,
+   "name": "gcillo"
+  },
+  {
+   "place": 26,
+   "score": 1395,
+   "name": "john_heitzler"
   }
  ]
 }
