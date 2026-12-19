@@ -2,38 +2,38 @@
  "kind": "classic",
  "period": "2026-12-19",
  "final": false,
- "updatedUtc": "2026-12-19T19:01:54+00:00",
+ "updatedUtc": "2026-12-19T19:14:57+00:00",
  "players": 57,
  "top": [
   {
    "place": 1,
-   "score": 87641,
-   "name": "tnqls3958"
-  },
-  {
-   "place": 2,
    "score": 22508,
    "name": "prostofilat"
   },
   {
-   "place": 3,
+   "place": 2,
    "score": 22317,
    "name": "公子小白"
   },
   {
-   "place": 4,
+   "place": 3,
    "score": 20066,
    "name": "Guilhão"
   },
   {
-   "place": 5,
+   "place": 4,
    "score": 17852,
    "name": "grichill"
   },
   {
-   "place": 6,
+   "place": 5,
    "score": 17711,
    "name": "TacticalWalrus"
+  },
+  {
+   "place": 6,
+   "score": 17337,
+   "name": "WoodyYNWA"
   },
   {
    "place": 7,
