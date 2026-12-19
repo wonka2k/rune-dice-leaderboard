@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-19T18:14:32+00:00",
+ "updatedUtc": "2026-12-19T19:01:54+00:00",
  "rules": {
   "points": [
    25,
@@ -46,8 +46,8 @@
   {
    "place": 3,
    "name": "Snafu",
-   "points": 150,
-   "adventurePoints": 74,
+   "points": 148,
+   "adventurePoints": 72,
    "classicPoints": 76,
    "wins": 2,
    "top10": 8,
@@ -55,22 +55,22 @@
   },
   {
    "place": 4,
-   "name": "公子小白",
-   "points": 85,
-   "adventurePoints": 17,
-   "classicPoints": 68,
+   "name": "Ascent",
+   "points": 90,
+   "adventurePoints": 14,
+   "classicPoints": 76,
    "wins": 0,
    "top10": 4,
    "played": 6
   },
   {
    "place": 5,
-   "name": "Ascent",
-   "points": 79,
-   "adventurePoints": 3,
-   "classicPoints": 76,
+   "name": "公子小白",
+   "points": 85,
+   "adventurePoints": 17,
+   "classicPoints": 68,
    "wins": 0,
-   "top10": 3,
+   "top10": 4,
    "played": 6
   },
   {
@@ -106,8 +106,8 @@
   {
    "place": 9,
    "name": "Thibz",
-   "points": 43,
-   "adventurePoints": 11,
+   "points": 42,
+   "adventurePoints": 10,
    "classicPoints": 32,
    "wins": 0,
    "top10": 3,
@@ -115,26 +115,6 @@
   },
   {
    "place": 10,
-   "name": "w i n d u u f m",
-   "points": 43,
-   "adventurePoints": 11,
-   "classicPoints": 32,
-   "wins": 0,
-   "top10": 3,
-   "played": 4
-  },
-  {
-   "place": 11,
-   "name": "bichler70",
-   "points": 39,
-   "adventurePoints": 39,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 4,
-   "played": 5
-  },
-  {
-   "place": 12,
    "name": "Stern Howard",
    "points": 38,
    "adventurePoints": 0,
@@ -142,6 +122,26 @@
    "wins": 0,
    "top10": 1,
    "played": 2
+  },
+  {
+   "place": 11,
+   "name": "bichler70",
+   "points": 37,
+   "adventurePoints": 37,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 4,
+   "played": 5
+  },
+  {
+   "place": 12,
+   "name": "w i n d u u f m",
+   "points": 37,
+   "adventurePoints": 9,
+   "classicPoints": 28,
+   "wins": 0,
+   "top10": 3,
+   "played": 4
   },
   {
    "place": 13,
@@ -190,7 +190,7 @@
    "adventurePoints": 7,
    "classicPoints": 20,
    "wins": 0,
-   "top10": 4,
+   "top10": 3,
    "played": 8
   },
   {
@@ -265,16 +265,6 @@
   },
   {
    "place": 25,
-   "name": "polão da penha zona leste",
-   "points": 21,
-   "adventurePoints": 1,
-   "classicPoints": 20,
-   "wins": 0,
-   "top10": 2,
-   "played": 5
-  },
-  {
-   "place": 26,
    "name": "GumboVariations",
    "points": 20,
    "adventurePoints": 10,
@@ -284,17 +274,7 @@
    "played": 9
   },
   {
-   "place": 27,
-   "name": "TacticalWalrus",
-   "points": 20,
-   "adventurePoints": 4,
-   "classicPoints": 16,
-   "wins": 0,
-   "top10": 2,
-   "played": 2
-  },
-  {
-   "place": 28,
+   "place": 26,
    "name": "Lease",
    "points": 20,
    "adventurePoints": 2,
@@ -304,7 +284,7 @@
    "played": 6
   },
   {
-   "place": 29,
+   "place": 27,
    "name": "Libra89x",
    "points": 20,
    "adventurePoints": 20,
@@ -314,13 +294,33 @@
    "played": 3
   },
   {
-   "place": 30,
+   "place": 28,
+   "name": "polão da penha zona leste",
+   "points": 19,
+   "adventurePoints": 1,
+   "classicPoints": 18,
+   "wins": 0,
+   "top10": 2,
+   "played": 5
+  },
+  {
+   "place": 29,
    "name": "Larran",
    "points": 19,
    "adventurePoints": 19,
    "classicPoints": 0,
    "wins": 0,
    "top10": 1,
+   "played": 2
+  },
+  {
+   "place": 30,
+   "name": "TacticalWalrus",
+   "points": 18,
+   "adventurePoints": 2,
+   "classicPoints": 16,
+   "wins": 0,
+   "top10": 2,
    "played": 2
   },
   {
