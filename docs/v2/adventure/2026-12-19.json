@@ -1,0 +1,44 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-19",
+ "final": false,
+ "updatedUtc": "2026-12-19T01:10:28+00:00",
+ "players": 7,
+ "top": [
+  {
+   "place": 1,
+   "score": 18470,
+   "name": "prostofilat"
+  },
+  {
+   "place": 2,
+   "score": 14581,
+   "name": "Snafu"
+  },
+  {
+   "place": 3,
+   "score": 8771,
+   "name": "yuk"
+  },
+  {
+   "place": 4,
+   "score": 7619,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 5,
+   "score": 6657,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 6,
+   "score": 5552,
+   "name": "numasan"
+  },
+  {
+   "place": 7,
+   "score": 1721,
+   "name": "Concrete_Pete"
+  }
+ ]
+}

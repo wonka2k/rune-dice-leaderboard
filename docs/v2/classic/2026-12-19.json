@@ -1,0 +1,24 @@
+{
+ "kind": "classic",
+ "period": "2026-12-19",
+ "final": false,
+ "updatedUtc": "2026-12-19T01:10:28+00:00",
+ "players": 3,
+ "top": [
+  {
+   "place": 1,
+   "score": 10996,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 2,
+   "score": 8526,
+   "name": "FearLesS"
+  },
+  {
+   "place": 3,
+   "score": 5720,
+   "name": "Дед"
+  }
+ ]
+}
