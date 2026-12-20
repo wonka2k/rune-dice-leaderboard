@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-20T17:10:27+00:00",
+ "updatedUtc": "2026-12-20T21:26:09+00:00",
  "rules": {
   "points": [
    25,
@@ -36,8 +36,8 @@
   {
    "place": 2,
    "name": "Guilhão",
-   "points": 222,
-   "adventurePoints": 88,
+   "points": 217,
+   "adventurePoints": 83,
    "classicPoints": 134,
    "wins": 3,
    "top10": 11,
@@ -46,15 +46,25 @@
   {
    "place": 3,
    "name": "Snafu",
-   "points": 159,
-   "adventurePoints": 83,
-   "classicPoints": 76,
+   "points": 202,
+   "adventurePoints": 96,
+   "classicPoints": 106,
    "wins": 2,
-   "top10": 9,
-   "played": 9
+   "top10": 10,
+   "played": 10
   },
   {
    "place": 4,
+   "name": "Ascent",
+   "points": 115,
+   "adventurePoints": 37,
+   "classicPoints": 78,
+   "wins": 1,
+   "top10": 5,
+   "played": 8
+  },
+  {
+   "place": 5,
    "name": "公子小白",
    "points": 91,
    "adventurePoints": 17,
@@ -64,47 +74,27 @@
    "played": 6
   },
   {
-   "place": 5,
-   "name": "Ascent",
-   "points": 90,
-   "adventurePoints": 12,
-   "classicPoints": 78,
-   "wins": 0,
-   "top10": 4,
-   "played": 7
-  },
-  {
    "place": 6,
-   "name": "Дед",
-   "points": 63,
-   "adventurePoints": 5,
-   "classicPoints": 58,
-   "wins": 1,
-   "top10": 1,
-   "played": 10
-  },
-  {
-   "place": 7,
-   "name": "TacticalWalrus",
-   "points": 50,
-   "adventurePoints": 26,
-   "classicPoints": 24,
-   "wins": 1,
-   "top10": 3,
-   "played": 3
-  },
-  {
-   "place": 8,
    "name": "Zasekamoz",
-   "points": 49,
+   "points": 79,
    "adventurePoints": 3,
-   "classicPoints": 46,
-   "wins": 0,
+   "classicPoints": 76,
+   "wins": 1,
    "top10": 2,
    "played": 6
   },
   {
-   "place": 9,
+   "place": 7,
+   "name": "Дед",
+   "points": 49,
+   "adventurePoints": 5,
+   "classicPoints": 44,
+   "wins": 0,
+   "top10": 1,
+   "played": 10
+  },
+  {
+   "place": 8,
    "name": "Chekov",
    "points": 48,
    "adventurePoints": 46,
@@ -114,7 +104,7 @@
    "played": 5
   },
   {
-   "place": 10,
+   "place": 9,
    "name": "Thibz",
    "points": 45,
    "adventurePoints": 11,
@@ -124,7 +114,7 @@
    "played": 12
   },
   {
-   "place": 11,
+   "place": 10,
    "name": "harmlessmostly",
    "points": 44,
    "adventurePoints": 4,
@@ -134,67 +124,27 @@
    "played": 7
   },
   {
-   "place": 12,
-   "name": "FearLesS",
-   "points": 44,
-   "adventurePoints": 2,
-   "classicPoints": 42,
-   "wins": 0,
-   "top10": 1,
-   "played": 6
-  },
-  {
-   "place": 13,
-   "name": "romantiqueamour01",
+   "place": 11,
+   "name": "TacticalWalrus",
    "points": 43,
-   "adventurePoints": 5,
-   "classicPoints": 38,
+   "adventurePoints": 19,
+   "classicPoints": 24,
    "wins": 0,
-   "top10": 1,
-   "played": 10
+   "top10": 3,
+   "played": 3
   },
   {
-   "place": 14,
+   "place": 12,
    "name": "🤘",
-   "points": 42,
-   "adventurePoints": 38,
+   "points": 38,
+   "adventurePoints": 34,
    "classicPoints": 4,
    "wins": 0,
    "top10": 3,
    "played": 8
   },
   {
-   "place": 15,
-   "name": "bichler70",
-   "points": 41,
-   "adventurePoints": 41,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 5,
-   "played": 6
-  },
-  {
-   "place": 16,
-   "name": "harald",
-   "points": 41,
-   "adventurePoints": 13,
-   "classicPoints": 28,
-   "wins": 0,
-   "top10": 2,
-   "played": 11
-  },
-  {
-   "place": 17,
-   "name": "Libra89x",
-   "points": 38,
-   "adventurePoints": 38,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 2,
-   "played": 4
-  },
-  {
-   "place": 18,
+   "place": 13,
    "name": "WoodyYNWA",
    "points": 38,
    "adventurePoints": 0,
@@ -204,7 +154,7 @@
    "played": 5
   },
   {
-   "place": 19,
+   "place": 14,
    "name": "Stern Howard",
    "points": 38,
    "adventurePoints": 0,
@@ -214,7 +164,27 @@
    "played": 2
   },
   {
-   "place": 20,
+   "place": 15,
+   "name": "bichler70",
+   "points": 37,
+   "adventurePoints": 37,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 5,
+   "played": 6
+  },
+  {
+   "place": 16,
+   "name": "harald",
+   "points": 37,
+   "adventurePoints": 9,
+   "classicPoints": 28,
+   "wins": 0,
+   "top10": 2,
+   "played": 11
+  },
+  {
+   "place": 17,
    "name": "Tonan",
    "points": 37,
    "adventurePoints": 3,
@@ -224,7 +194,7 @@
    "played": 6
   },
   {
-   "place": 21,
+   "place": 18,
    "name": "w i n d u u f m",
    "points": 36,
    "adventurePoints": 8,
@@ -234,7 +204,7 @@
    "played": 6
   },
   {
-   "place": 22,
+   "place": 19,
    "name": "thor",
    "points": 33,
    "adventurePoints": 11,
@@ -244,17 +214,17 @@
    "played": 10
   },
   {
-   "place": 23,
-   "name": "Jozzy",
+   "place": 20,
+   "name": "Libra89x",
    "points": 32,
-   "adventurePoints": 26,
-   "classicPoints": 6,
+   "adventurePoints": 32,
+   "classicPoints": 0,
    "wins": 0,
-   "top10": 4,
-   "played": 7
+   "top10": 2,
+   "played": 4
   },
   {
-   "place": 24,
+   "place": 21,
    "name": "sabertoothfly",
    "points": 32,
    "adventurePoints": 4,
@@ -264,7 +234,27 @@
    "played": 9
   },
   {
-   "place": 25,
+   "place": 22,
+   "name": "Jozzy",
+   "points": 29,
+   "adventurePoints": 23,
+   "classicPoints": 6,
+   "wins": 0,
+   "top10": 4,
+   "played": 7
+  },
+  {
+   "place": 23,
+   "name": "romantiqueamour01",
+   "points": 29,
+   "adventurePoints": 5,
+   "classicPoints": 24,
+   "wins": 0,
+   "top10": 1,
+   "played": 10
+  },
+  {
+   "place": 24,
    "name": "zatrite1138",
    "points": 29,
    "adventurePoints": 3,
@@ -274,7 +264,7 @@
    "played": 7
   },
   {
-   "place": 26,
+   "place": 25,
    "name": "lautinho",
    "points": 28,
    "adventurePoints": 0,
@@ -284,14 +274,24 @@
    "played": 6
   },
   {
-   "place": 27,
-   "name": "sealink66",
-   "points": 26,
-   "adventurePoints": 0,
+   "place": 26,
+   "name": "FearLesS",
+   "points": 28,
+   "adventurePoints": 2,
    "classicPoints": 26,
    "wins": 0,
    "top10": 1,
-   "played": 2
+   "played": 6
+  },
+  {
+   "place": 27,
+   "name": "NutriaHirsch",
+   "points": 27,
+   "adventurePoints": 3,
+   "classicPoints": 24,
+   "wins": 0,
+   "top10": 1,
+   "played": 4
   },
   {
    "place": 28,
@@ -315,16 +315,6 @@
   },
   {
    "place": 30,
-   "name": "Tehkjel",
-   "points": 23,
-   "adventurePoints": 3,
-   "classicPoints": 20,
-   "wins": 0,
-   "top10": 2,
-   "played": 6
-  },
-  {
-   "place": 31,
    "name": "2354760434",
    "points": 23,
    "adventurePoints": 1,
@@ -334,7 +324,7 @@
    "played": 3
   },
   {
-   "place": 32,
+   "place": 31,
    "name": "Lease",
    "points": 22,
    "adventurePoints": 2,
@@ -344,17 +334,7 @@
    "played": 7
   },
   {
-   "place": 33,
-   "name": "yuk",
-   "points": 21,
-   "adventurePoints": 5,
-   "classicPoints": 16,
-   "wins": 0,
-   "top10": 2,
-   "played": 10
-  },
-  {
-   "place": 34,
+   "place": 32,
    "name": "polão da penha zona leste",
    "points": 21,
    "adventurePoints": 1,
@@ -364,17 +344,7 @@
    "played": 6
   },
   {
-   "place": 35,
-   "name": "dobermad",
-   "points": 20,
-   "adventurePoints": 4,
-   "classicPoints": 16,
-   "wins": 0,
-   "top10": 1,
-   "played": 7
-  },
-  {
-   "place": 36,
+   "place": 33,
    "name": "grichill",
    "points": 20,
    "adventurePoints": 0,
@@ -384,7 +354,17 @@
    "played": 3
   },
   {
-   "place": 37,
+   "place": 34,
+   "name": "Goblin",
+   "points": 19,
+   "adventurePoints": 3,
+   "classicPoints": 16,
+   "wins": 0,
+   "top10": 2,
+   "played": 6
+  },
+  {
+   "place": 35,
    "name": "Larran",
    "points": 19,
    "adventurePoints": 19,
@@ -394,7 +374,7 @@
    "played": 2
   },
   {
-   "place": 38,
+   "place": 36,
    "name": "imsobad",
    "points": 18,
    "adventurePoints": 18,
@@ -404,7 +384,7 @@
    "played": 4
   },
   {
-   "place": 39,
+   "place": 37,
    "name": "greg.saunders",
    "points": 18,
    "adventurePoints": 6,
@@ -414,17 +394,7 @@
    "played": 12
   },
   {
-   "place": 40,
-   "name": "numasan",
-   "points": 17,
-   "adventurePoints": 9,
-   "classicPoints": 8,
-   "wins": 0,
-   "top10": 2,
-   "played": 9
-  },
-  {
-   "place": 41,
+   "place": 38,
    "name": "tobiasriebel",
    "points": 17,
    "adventurePoints": 1,
@@ -434,17 +404,27 @@
    "played": 2
   },
   {
-   "place": 42,
-   "name": "Goblin",
-   "points": 16,
-   "adventurePoints": 2,
-   "classicPoints": 14,
+   "place": 39,
+   "name": "Draghmar 🐲",
+   "points": 15,
+   "adventurePoints": 15,
+   "classicPoints": 0,
    "wins": 0,
-   "top10": 2,
-   "played": 4
+   "top10": 1,
+   "played": 6
   },
   {
-   "place": 43,
+   "place": 40,
+   "name": "numasan",
+   "points": 15,
+   "adventurePoints": 9,
+   "classicPoints": 6,
+   "wins": 0,
+   "top10": 1,
+   "played": 9
+  },
+  {
+   "place": 41,
    "name": "QIMXIN(yososexykim)",
    "points": 15,
    "adventurePoints": 5,
@@ -454,7 +434,7 @@
    "played": 10
   },
   {
-   "place": 44,
+   "place": 42,
    "name": "effrit",
    "points": 15,
    "adventurePoints": 5,
@@ -464,7 +444,17 @@
    "played": 10
   },
   {
-   "place": 45,
+   "place": 43,
+   "name": "yuk",
+   "points": 15,
+   "adventurePoints": 5,
+   "classicPoints": 10,
+   "wins": 0,
+   "top10": 0,
+   "played": 10
+  },
+  {
+   "place": 44,
    "name": "The Haunted",
    "points": 14,
    "adventurePoints": 0,
@@ -474,18 +464,28 @@
    "played": 4
   },
   {
-   "place": 46,
-   "name": "Draghmar 🐲",
+   "place": 45,
+   "name": "GodWeasel",
    "points": 14,
-   "adventurePoints": 14,
-   "classicPoints": 0,
+   "adventurePoints": 12,
+   "classicPoints": 2,
    "wins": 0,
    "top10": 1,
-   "played": 5
+   "played": 6
+  },
+  {
+   "place": 46,
+   "name": "MajorReCoiL",
+   "points": 14,
+   "adventurePoints": 0,
+   "classicPoints": 14,
+   "wins": 0,
+   "top10": 1,
+   "played": 2
   },
   {
    "place": 47,
-   "name": "MajorReCoiL",
+   "name": "sealink66",
    "points": 14,
    "adventurePoints": 0,
    "classicPoints": 14,
