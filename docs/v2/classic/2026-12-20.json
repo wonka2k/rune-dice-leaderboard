@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-20",
  "final": false,
- "updatedUtc": "2026-12-20T11:58:51+00:00",
- "players": 36,
+ "updatedUtc": "2026-12-20T17:10:27+00:00",
+ "players": 51,
  "top": [
   {
    "place": 1,
@@ -27,163 +27,233 @@
   },
   {
    "place": 5,
+   "score": 18785,
+   "name": "Zasekamoz"
+  },
+  {
+   "place": 6,
    "score": 18075,
    "name": "Tehkjel"
   },
   {
-   "place": 6,
+   "place": 7,
+   "score": 17928,
+   "name": "dobermad"
+  },
+  {
+   "place": 8,
    "score": 15359,
    "name": "yuk"
   },
   {
-   "place": 7,
+   "place": 9,
    "score": 14070,
    "name": "numasan"
   },
   {
-   "place": 8,
-   "score": 9222,
-   "name": "polão da penha zona leste"
-  },
-  {
-   "place": 9,
-   "score": 8672,
-   "name": "effrit"
-  },
-  {
    "place": 10,
-   "score": 8564,
-   "name": "MitterMak"
+   "score": 13982,
+   "name": "=7Cav=SPC.Otter.D"
   },
   {
    "place": 11,
-   "score": 7770,
-   "name": "funahky0072"
+   "score": 13616,
+   "name": "QR7"
   },
   {
    "place": 12,
-   "score": 7328,
+   "score": 10943,
    "name": "Thibz"
   },
   {
    "place": 13,
+   "score": 10328,
+   "name": "dsbdn4"
+  },
+  {
+   "place": 14,
+   "score": 9222,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 15,
+   "score": 9011,
+   "name": "NinjaCoon"
+  },
+  {
+   "place": 16,
+   "score": 8672,
+   "name": "effrit"
+  },
+  {
+   "place": 17,
+   "score": 8564,
+   "name": "MitterMak"
+  },
+  {
+   "place": 18,
+   "score": 8486,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 19,
+   "score": 7770,
+   "name": "funahky0072"
+  },
+  {
+   "place": 20,
    "score": 6710,
    "name": "Mosimj"
   },
   {
-   "place": 14,
+   "place": 21,
+   "score": 6542,
+   "name": "lautinho"
+  },
+  {
+   "place": 22,
    "score": 6201,
    "name": "thor"
   },
   {
-   "place": 15,
+   "place": 23,
    "score": 6108,
    "name": "Lease"
   },
   {
-   "place": 16,
+   "place": 24,
    "score": 3579,
    "name": "floremodt"
   },
   {
-   "place": 17,
+   "place": 25,
+   "score": 2526,
+   "name": "WoodyYNWA"
+  },
+  {
+   "place": 26,
    "score": 2331,
    "name": "Vashna62"
   },
   {
-   "place": 18,
+   "place": 27,
    "score": 2312,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 19,
+   "place": 28,
    "score": 2280,
    "name": "JiminyCricket"
   },
   {
-   "place": 20,
+   "place": 29,
    "score": 2166,
    "name": "dexastrous"
   },
   {
-   "place": 21,
+   "place": 30,
    "score": 2147,
    "name": "Sempiturtle"
   },
   {
-   "place": 22,
+   "place": 31,
+   "score": 2069,
+   "name": "🤘"
+  },
+  {
+   "place": 32,
    "score": 2063,
    "name": "Raz O'Xane"
   },
   {
-   "place": 23,
+   "place": 33,
+   "score": 2027,
+   "name": "pjhkh9191"
+  },
+  {
+   "place": 34,
+   "score": 1970,
+   "name": "frnk"
+  },
+  {
+   "place": 35,
    "score": 1956,
    "name": "NightMonkey"
   },
   {
-   "place": 24,
-   "score": 1917,
-   "name": "w i n d u u f m"
-  },
-  {
-   "place": 25,
+   "place": 36,
    "score": 1817,
    "name": "donutman"
   },
   {
-   "place": 26,
+   "place": 37,
    "score": 1802,
    "name": "Kate_ch"
   },
   {
-   "place": 27,
-   "score": 1718,
-   "name": "=7Cav=SPC.Otter.D"
+   "place": 38,
+   "score": 1796,
+   "name": "Leviadon"
   },
   {
-   "place": 28,
+   "place": 39,
+   "score": 1758,
+   "name": "Brave"
+  },
+  {
+   "place": 40,
    "score": 1623,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 29,
+   "place": 41,
    "score": 1599,
    "name": "Occultist"
   },
   {
-   "place": 30,
+   "place": 42,
    "score": 1571,
    "name": "stillio33"
   },
   {
-   "place": 31,
-   "score": 1421,
-   "name": "Zasekamoz"
+   "place": 43,
+   "score": 1488,
+   "name": "dJ"
   },
   {
-   "place": 32,
+   "place": 44,
    "score": 1329,
    "name": "greg.saunders"
   },
   {
-   "place": 33,
+   "place": 45,
    "score": 1304,
    "name": "GumboVariations"
   },
   {
-   "place": 34,
+   "place": 46,
    "score": 1295,
    "name": "sabertoothfly"
   },
   {
-   "place": 35,
+   "place": 47,
    "score": 1284,
    "name": "cwbear2"
   },
   {
-   "place": 36,
+   "place": 48,
    "score": 1224,
    "name": "jlb.bourdeau"
+  },
+  {
+   "place": 49,
+   "score": 1097,
+   "name": "gcillo"
+  },
+  {
+   "place": 50,
+   "score": 594,
+   "name": "harald"
   }
  ]
 }
