@@ -2,7 +2,28 @@
  "kind": "adventure",
  "period": "2026-12-20",
  "final": false,
- "updatedUtc": "2026-12-20T00:12:10+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-20T00:44:38+00:00",
+ "players": 4,
+ "top": [
+  {
+   "place": 1,
+   "score": 7226,
+   "name": "yuk"
+  },
+  {
+   "place": 2,
+   "score": 3930,
+   "name": "🤘"
+  },
+  {
+   "place": 3,
+   "score": 3386,
+   "name": "FearLesS"
+  },
+  {
+   "place": 4,
+   "score": 3362,
+   "name": "cwbear2"
+  }
+ ]
 }

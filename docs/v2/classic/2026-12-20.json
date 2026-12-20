@@ -2,7 +2,23 @@
  "kind": "classic",
  "period": "2026-12-20",
  "final": false,
- "updatedUtc": "2026-12-20T00:12:10+00:00",
- "players": 0,
- "top": []
+ "updatedUtc": "2026-12-20T00:44:38+00:00",
+ "players": 3,
+ "top": [
+  {
+   "place": 1,
+   "score": 1284,
+   "name": "cwbear2"
+  },
+  {
+   "place": 2,
+   "score": 1251,
+   "name": "FearLesS"
+  },
+  {
+   "place": 3,
+   "score": 927,
+   "name": "polão da penha zona leste"
+  }
+ ]
 }
