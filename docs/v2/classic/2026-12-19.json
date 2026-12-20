@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-19",
  "final": false,
- "updatedUtc": "2026-12-20T00:44:38+00:00",
+ "updatedUtc": "2026-12-20T06:04:38+00:00",
  "players": 68,
  "top": [
   {
@@ -167,93 +167,93 @@
   },
   {
    "place": 33,
+   "score": 12594,
+   "name": "gcillo"
+  },
+  {
+   "place": 34,
    "score": 12360,
    "name": "Unemployed duke"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 12345,
    "name": "Concrete_Pete"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 12332,
    "name": "Rhombuspiano"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 12287,
    "name": "RymdensRegent"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 12092,
    "name": "Undead"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 12024,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 11352,
    "name": "Chestercheater"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 11195,
    "name": "gegel.hune"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 11150,
    "name": "Leviadon"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 11144,
    "name": "Tonan"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 11057,
    "name": "haggis"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 11049,
    "name": "DI-BOONG"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 10797,
    "name": "Lola"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 9896,
    "name": "effrit"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 9662,
    "name": "Lease"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 9530,
    "name": "stillio33"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 8958,
    "name": "sealink66"
-  },
-  {
-   "place": 50,
-   "score": 8841,
-   "name": "chrisd"
   }
  ]
 }

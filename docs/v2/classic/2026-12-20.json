@@ -2,23 +2,143 @@
  "kind": "classic",
  "period": "2026-12-20",
  "final": false,
- "updatedUtc": "2026-12-20T00:44:38+00:00",
- "players": 3,
+ "updatedUtc": "2026-12-20T06:04:38+00:00",
+ "players": 27,
  "top": [
   {
    "place": 1,
+   "score": 26919,
+   "name": "Дед"
+  },
+  {
+   "place": 2,
+   "score": 20195,
+   "name": "sealink66"
+  },
+  {
+   "place": 3,
+   "score": 15359,
+   "name": "yuk"
+  },
+  {
+   "place": 4,
+   "score": 14070,
+   "name": "numasan"
+  },
+  {
+   "place": 5,
+   "score": 9222,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 6,
+   "score": 8564,
+   "name": "MitterMak"
+  },
+  {
+   "place": 7,
+   "score": 7770,
+   "name": "funahky0072"
+  },
+  {
+   "place": 8,
+   "score": 6710,
+   "name": "Mosimj"
+  },
+  {
+   "place": 9,
+   "score": 6201,
+   "name": "thor"
+  },
+  {
+   "place": 10,
+   "score": 6108,
+   "name": "Lease"
+  },
+  {
+   "place": 11,
+   "score": 2312,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 12,
+   "score": 2280,
+   "name": "JiminyCricket"
+  },
+  {
+   "place": 13,
+   "score": 2166,
+   "name": "dexastrous"
+  },
+  {
+   "place": 14,
+   "score": 2147,
+   "name": "Sempiturtle"
+  },
+  {
+   "place": 15,
+   "score": 1956,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 16,
+   "score": 1917,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 17,
+   "score": 1817,
+   "name": "donutman"
+  },
+  {
+   "place": 18,
+   "score": 1718,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 19,
+   "score": 1623,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 20,
+   "score": 1613,
+   "name": "effrit"
+  },
+  {
+   "place": 21,
+   "score": 1599,
+   "name": "Occultist"
+  },
+  {
+   "place": 22,
+   "score": 1571,
+   "name": "stillio33"
+  },
+  {
+   "place": 23,
+   "score": 1329,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 24,
+   "score": 1304,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 25,
+   "score": 1295,
+   "name": "sabertoothfly"
+  },
+  {
+   "place": 26,
    "score": 1284,
    "name": "cwbear2"
   },
   {
-   "place": 2,
+   "place": 27,
    "score": 1251,
    "name": "FearLesS"
-  },
-  {
-   "place": 3,
-   "score": 927,
-   "name": "polão da penha zona leste"
   }
  ]
 }
