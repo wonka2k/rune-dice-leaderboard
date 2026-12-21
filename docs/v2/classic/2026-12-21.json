@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-21",
  "final": false,
- "updatedUtc": "2026-12-21T18:50:28+00:00",
- "players": 54,
+ "updatedUtc": "2026-12-21T19:17:00+00:00",
+ "players": 55,
  "top": [
   {
    "place": 1,
@@ -192,68 +192,68 @@
   },
   {
    "place": 38,
+   "score": 7733,
+   "name": "Kepslok"
+  },
+  {
+   "place": 39,
    "score": 7620,
    "name": "Lease"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 7148,
    "name": "Leviadon"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 6930,
    "name": "lalotapigu"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 6473,
    "name": "sabertoothfly"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 6032,
    "name": "Aclira"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 5661,
    "name": "Tonan"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 5307,
    "name": "fixit"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 5283,
    "name": "The Haunted"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 5135,
    "name": "sealink66"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 4934,
    "name": "Hitori"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 4311,
    "name": "QR7"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 3797,
    "name": "jlb.bourdeau"
-  },
-  {
-   "place": 50,
-   "score": 3545,
-   "name": "Mo"
   }
  ]
 }

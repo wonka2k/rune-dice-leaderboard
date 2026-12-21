@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-21T18:50:28+00:00",
+ "updatedUtc": "2026-12-21T19:17:00+00:00",
  "rules": {
   "points": [
    25,
@@ -486,12 +486,12 @@
   {
    "place": 47,
    "name": "floremodt",
-   "points": 16,
-   "adventurePoints": 2,
+   "points": 17,
+   "adventurePoints": 3,
    "classicPoints": 14,
    "wins": 0,
    "top10": 1,
-   "played": 9
+   "played": 10
   },
   {
    "place": 48,
