@@ -2,21 +2,111 @@
  "kind": "classic",
  "period": "2026-12-21",
  "final": false,
- "updatedUtc": "2026-12-21T01:07:32+00:00",
- "players": 3,
+ "updatedUtc": "2026-12-21T08:43:54+00:00",
+ "players": 21,
  "top": [
   {
    "place": 1,
+   "score": 23244,
+   "name": "Snafu"
+  },
+  {
+   "place": 2,
+   "score": 22640,
+   "name": "MitterMak"
+  },
+  {
+   "place": 3,
+   "score": 21870,
+   "name": "thor"
+  },
+  {
+   "place": 4,
+   "score": 21758,
+   "name": "Ascent"
+  },
+  {
+   "place": 5,
+   "score": 21050,
+   "name": "soulrend"
+  },
+  {
+   "place": 6,
+   "score": 20471,
+   "name": "Jozzy"
+  },
+  {
+   "place": 7,
    "score": 17992,
    "name": "dJ"
   },
   {
-   "place": 2,
+   "place": 8,
+   "score": 17957,
+   "name": "zx3"
+  },
+  {
+   "place": 9,
+   "score": 17249,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 10,
+   "score": 16764,
+   "name": "dai19kura75"
+  },
+  {
+   "place": 11,
    "score": 15720,
    "name": "Дед"
   },
   {
-   "place": 3,
+   "place": 12,
+   "score": 14897,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 13,
+   "score": 14864,
+   "name": "TotalAnarchy"
+  },
+  {
+   "place": 14,
+   "score": 14454,
+   "name": "FearLesS"
+  },
+  {
+   "place": 15,
+   "score": 13808,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 16,
+   "score": 12869,
+   "name": "polão da penha zona leste"
+  },
+  {
+   "place": 17,
+   "score": 11751,
+   "name": "clumzy_riri"
+  },
+  {
+   "place": 18,
+   "score": 11696,
+   "name": "effrit"
+  },
+  {
+   "place": 19,
+   "score": 7620,
+   "name": "Lease"
+  },
+  {
+   "place": 20,
+   "score": 5661,
+   "name": "Tonan"
+  },
+  {
+   "place": 21,
    "score": 5283,
    "name": "The Haunted"
   }
