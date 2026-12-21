@@ -1,0 +1,24 @@
+{
+ "kind": "classic",
+ "period": "2026-12-21",
+ "final": false,
+ "updatedUtc": "2026-12-21T01:07:32+00:00",
+ "players": 3,
+ "top": [
+  {
+   "place": 1,
+   "score": 17992,
+   "name": "dJ"
+  },
+  {
+   "place": 2,
+   "score": 15720,
+   "name": "Дед"
+  },
+  {
+   "place": 3,
+   "score": 5283,
+   "name": "The Haunted"
+  }
+ ]
+}

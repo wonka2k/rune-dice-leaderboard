@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-20",
  "final": false,
- "updatedUtc": "2026-12-20T21:28:16+00:00",
- "players": 134,
+ "updatedUtc": "2026-12-21T01:07:32+00:00",
+ "players": 142,
  "top": [
   {
    "place": 1,
@@ -22,238 +22,238 @@
   },
   {
    "place": 4,
+   "score": 10290,
+   "name": "prostofilat"
+  },
+  {
+   "place": 5,
    "score": 10055,
    "name": "Libra89x"
   },
   {
-   "place": 5,
+   "place": 6,
    "score": 9911,
    "name": "Guilhão"
   },
   {
-   "place": 6,
+   "place": 7,
    "score": 9897,
    "name": "🤘"
   },
   {
-   "place": 7,
+   "place": 8,
    "score": 8174,
    "name": "Brutus"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 8156,
    "name": "harald"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 8060,
    "name": "bichler70"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 7830,
    "name": "Jozzy"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 7550,
    "name": "NutriaHirsch"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 7416,
    "name": "GodWeasel"
   },
   {
-   "place": 13,
-   "score": 7226,
-   "name": "yuk"
-  },
-  {
    "place": 14,
-   "score": 7152,
+   "score": 7376,
    "name": "JimmeN"
   },
   {
    "place": 15,
-   "score": 6909,
-   "name": "soulrend"
+   "score": 7226,
+   "name": "yuk"
   },
   {
    "place": 16,
+   "score": 7157,
+   "name": "soulrend"
+  },
+  {
+   "place": 17,
    "score": 6806,
    "name": "Isralizer"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 6678,
    "name": "Courtney Strike"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 6626,
    "name": "numasan"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 6620,
    "name": "Tehkjel"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 6500,
    "name": "gcillo"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 6474,
    "name": "Fireburst ^.-"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 6348,
    "name": "Bailes"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 6345,
    "name": "马王—马枪帝"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 6318,
    "name": "Goblin"
   },
   {
-   "place": 25,
+   "place": 26,
+   "score": 6275,
+   "name": "bxdfr"
+  },
+  {
+   "place": 27,
    "score": 6197,
    "name": "levente"
   },
   {
-   "place": 26,
+   "place": 28,
    "score": 6161,
    "name": "pigionwithtophat"
   },
   {
-   "place": 27,
+   "place": 29,
    "score": 6129,
    "name": "Shadymattloz"
   },
   {
-   "place": 28,
+   "place": 30,
+   "score": 6092,
+   "name": "SieteeX"
+  },
+  {
+   "place": 31,
    "score": 6058,
    "name": "mhxy15976932136"
   },
   {
-   "place": 29,
+   "place": 32,
    "score": 6056,
    "name": "Anna"
   },
   {
-   "place": 30,
+   "place": 33,
    "score": 6053,
    "name": "omberzombie"
   },
   {
-   "place": 31,
+   "place": 34,
    "score": 6011,
    "name": "ksjohnson3"
   },
   {
-   "place": 32,
+   "place": 35,
+   "score": 5999,
+   "name": "Lord Cas"
+  },
+  {
+   "place": 36,
    "score": 5913,
    "name": "thor"
   },
   {
-   "place": 33,
+   "place": 37,
    "score": 5906,
    "name": "Finbey"
   },
   {
-   "place": 34,
+   "place": 38,
    "score": 5895,
    "name": "mEx"
   },
   {
-   "place": 35,
+   "place": 39,
    "score": 5873,
    "name": "imsobad"
   },
   {
-   "place": 36,
+   "place": 40,
    "score": 5823,
    "name": "Vashna62"
   },
   {
-   "place": 37,
+   "place": 41,
    "score": 5808,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 38,
+   "place": 42,
    "score": 5807,
    "name": "TheSage"
   },
   {
-   "place": 39,
+   "place": 43,
+   "score": 5777,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 44,
    "score": 5712,
    "name": "juliosisson"
   },
   {
-   "place": 40,
-   "score": 5475,
-   "name": "w i n d u u f m"
-  },
-  {
-   "place": 41,
+   "place": 45,
    "score": 5465,
    "name": "SaZzON  メギ"
   },
   {
-   "place": 42,
+   "place": 46,
    "score": 5421,
    "name": "romantiqueamour01"
   },
   {
-   "place": 43,
+   "place": 47,
    "score": 5351,
    "name": "GumboVariations"
   },
   {
-   "place": 44,
+   "place": 48,
    "score": 5160,
    "name": "Raz O'Xane"
   },
   {
-   "place": 45,
+   "place": 49,
    "score": 5009,
    "name": "NightMonkey"
   },
   {
-   "place": 46,
+   "place": 50,
    "score": 4923,
    "name": "Thibz"
-  },
-  {
-   "place": 47,
-   "score": 4920,
-   "name": "donutman"
-  },
-  {
-   "place": 48,
-   "score": 4908,
-   "name": "476210"
-  },
-  {
-   "place": 49,
-   "score": 4811,
-   "name": "comtessetataire"
-  },
-  {
-   "place": 50,
-   "score": 4782,
-   "name": "Zasekamoz"
   }
  ]
 }

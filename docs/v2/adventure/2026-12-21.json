@@ -1,0 +1,49 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-21",
+ "final": false,
+ "updatedUtc": "2026-12-21T01:07:32+00:00",
+ "players": 8,
+ "top": [
+  {
+   "place": 1,
+   "score": 12362,
+   "name": "prostofilat"
+  },
+  {
+   "place": 2,
+   "score": 11676,
+   "name": "thor"
+  },
+  {
+   "place": 3,
+   "score": 1682,
+   "name": "onspeed022"
+  },
+  {
+   "place": 4,
+   "score": 1617,
+   "name": "Ascent"
+  },
+  {
+   "place": 5,
+   "score": 1476,
+   "name": "Silver"
+  },
+  {
+   "place": 6,
+   "score": 1124,
+   "name": "SieteeX"
+  },
+  {
+   "place": 7,
+   "score": 1083,
+   "name": "clumzy_riri"
+  },
+  {
+   "place": 8,
+   "score": 582,
+   "name": "NightMonkey"
+  }
+ ]
+}
