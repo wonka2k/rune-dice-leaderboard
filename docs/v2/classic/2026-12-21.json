@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-21",
  "final": false,
- "updatedUtc": "2026-12-22T01:17:39+00:00",
- "players": 72,
+ "updatedUtc": "2026-12-22T08:43:15+00:00",
+ "players": 73,
  "top": [
   {
    "place": 1,
@@ -217,43 +217,43 @@
   },
   {
    "place": 43,
+   "score": 11870,
+   "name": "Lease"
+  },
+  {
+   "place": 44,
    "score": 11751,
    "name": "clumzy_riri"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 11696,
    "name": "effrit"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 10413,
    "name": "KoniBobriK"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 9482,
    "name": "Landalf"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 9398,
    "name": "MiWho"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 8924,
    "name": "Enarius"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 8432,
    "name": "RymdensRegent"
-  },
-  {
-   "place": 50,
-   "score": 7910,
-   "name": "Rahnic"
   }
  ]
 }
