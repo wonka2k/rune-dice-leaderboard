@@ -1,0 +1,39 @@
+{
+ "kind": "classic",
+ "period": "2026-12-22",
+ "final": false,
+ "updatedUtc": "2026-12-22T01:17:39+00:00",
+ "players": 6,
+ "top": [
+  {
+   "place": 1,
+   "score": 3848,
+   "name": "smart.raven"
+  },
+  {
+   "place": 2,
+   "score": 2387,
+   "name": "FearLesS"
+  },
+  {
+   "place": 3,
+   "score": 2387,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 4,
+   "score": 2079,
+   "name": "Дед"
+  },
+  {
+   "place": 5,
+   "score": 1718,
+   "name": "Optimus"
+  },
+  {
+   "place": 6,
+   "score": 1488,
+   "name": "Sova"
+  }
+ ]
+}
