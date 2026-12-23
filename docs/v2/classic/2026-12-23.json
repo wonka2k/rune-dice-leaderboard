@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-23",
  "final": false,
- "updatedUtc": "2026-12-23T08:42:15+00:00",
- "players": 30,
+ "updatedUtc": "2026-12-23T16:28:56+00:00",
+ "players": 51,
  "top": [
   {
    "place": 1,
@@ -17,141 +17,241 @@
   },
   {
    "place": 3,
+   "score": 27402,
+   "name": "prostofilat"
+  },
+  {
+   "place": 4,
+   "score": 25182,
+   "name": "🤘"
+  },
+  {
+   "place": 5,
+   "score": 23061,
+   "name": "h0ppet0ssE"
+  },
+  {
+   "place": 6,
    "score": 22544,
    "name": "teo.8989"
   },
   {
-   "place": 4,
+   "place": 7,
    "score": 22289,
    "name": "thor"
   },
   {
-   "place": 5,
+   "place": 8,
+   "score": 22241,
+   "name": "Noname"
+  },
+  {
+   "place": 9,
+   "score": 20859,
+   "name": "dJ"
+  },
+  {
+   "place": 10,
+   "score": 20276,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 11,
+   "score": 20226,
+   "name": "Brutus"
+  },
+  {
+   "place": 12,
    "score": 20205,
    "name": "numasan"
   },
   {
-   "place": 6,
+   "place": 13,
    "score": 20007,
    "name": "Ascent"
   },
   {
-   "place": 7,
+   "place": 14,
    "score": 17708,
    "name": "yuk"
   },
   {
-   "place": 8,
+   "place": 15,
    "score": 17135,
    "name": "BlaZz<3R"
   },
   {
-   "place": 9,
+   "place": 16,
+   "score": 17036,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 17,
+   "score": 15297,
+   "name": "grichill"
+  },
+  {
+   "place": 18,
    "score": 14692,
    "name": "smart.raven"
   },
   {
-   "place": 10,
+   "place": 19,
    "score": 14285,
    "name": "Ahapi"
   },
   {
-   "place": 11,
+   "place": 20,
+   "score": 13095,
+   "name": "bxdfr"
+  },
+  {
+   "place": 21,
    "score": 12834,
    "name": "dagumym"
   },
   {
-   "place": 12,
+   "place": 22,
    "score": 10685,
    "name": "effrit"
   },
   {
-   "place": 13,
+   "place": 23,
+   "score": 10386,
+   "name": "xilk"
+  },
+  {
+   "place": 24,
+   "score": 9966,
+   "name": "sealink66"
+  },
+  {
+   "place": 25,
+   "score": 8167,
+   "name": "Bailes"
+  },
+  {
+   "place": 26,
    "score": 6827,
    "name": "HumAn{Kamikaze}"
   },
   {
-   "place": 14,
+   "place": 27,
    "score": 3966,
    "name": "gcillo"
   },
   {
-   "place": 15,
+   "place": 28,
    "score": 3540,
    "name": "The Haunted"
   },
   {
-   "place": 16,
+   "place": 29,
    "score": 3399,
    "name": "Дед"
   },
   {
-   "place": 17,
+   "place": 30,
    "score": 2867,
    "name": "GumboVariations"
   },
   {
-   "place": 18,
+   "place": 31,
+   "score": 2826,
+   "name": "plumirk"
+  },
+  {
+   "place": 32,
    "score": 2775,
    "name": "Yotaro"
   },
   {
-   "place": 19,
+   "place": 33,
+   "score": 2729,
+   "name": "Larran"
+  },
+  {
+   "place": 34,
    "score": 2520,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 20,
+   "place": 35,
    "score": 2504,
    "name": "Thibz"
   },
   {
-   "place": 21,
+   "place": 36,
+   "score": 2450,
+   "name": "floremodt"
+  },
+  {
+   "place": 37,
    "score": 2387,
    "name": "MitterMak"
   },
   {
-   "place": 22,
-   "score": 2261,
-   "name": "🤘"
+   "place": 38,
+   "score": 2288,
+   "name": "dobermad"
   },
   {
-   "place": 23,
+   "place": 39,
+   "score": 2193,
+   "name": "kaede5244"
+  },
+  {
+   "place": 40,
    "score": 2136,
    "name": "FearLesS"
   },
   {
-   "place": 24,
+   "place": 41,
    "score": 2036,
    "name": "zx3"
   },
   {
-   "place": 25,
+   "place": 42,
    "score": 1935,
    "name": "soulrend"
   },
   {
-   "place": 26,
+   "place": 43,
+   "score": 1899,
+   "name": "jlb.bourdeau"
+  },
+  {
+   "place": 44,
    "score": 1841,
    "name": "stillio33"
   },
   {
-   "place": 27,
+   "place": 45,
+   "score": 1742,
+   "name": "Floppa"
+  },
+  {
+   "place": 46,
+   "score": 1647,
+   "name": "Fezzuk"
+  },
+  {
+   "place": 47,
    "score": 1563,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 28,
+   "place": 48,
    "score": 1427,
    "name": "KingRebus"
   },
   {
-   "place": 29,
+   "place": 49,
    "score": 1425,
    "name": "Ryuka"
   },
   {
-   "place": 30,
+   "place": 50,
    "score": 1403,
    "name": "sinnergonetohell"
   }
