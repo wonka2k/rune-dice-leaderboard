@@ -22,7 +22,9 @@ period still on Steam is recalculated, and blacklisted nicknames are removed fro
 Anti-cheat cap: scores above the board cap are dropped (same limits as the game).
 Adventure/Classic accept a run up to 24 h after its day ends, so a day board (and the last day of a month) stays
 LIVE one extra day.
+Every Adventure/Classic file carries "modifier" - the challenge name of the day, read from the run details on the board.
 """
+import collections
 import datetime as dt
 import hashlib
 import json
@@ -49,6 +51,12 @@ if os.environ.get("FAKE_TODAY"):  # local tests only
 LEGACY_END = os.environ.get("LEGACY_END", "2026-12-15")
 LEGACY_END_WEEK = os.environ.get("LEGACY_END_WEEK", "2026-W50")  # Wed 09.12 - Tue 15.12
 WEEK_SHIFT_DAYS = 2  # 1.4.0 weekly reset on Wednesday 00:00 UTC (Monday + 2 days)
+
+# challenge modifiers: run details store effect * 100000 + value; names = in-game names (codex-challenges)
+MODIFIERS = {0: "No modifier", 1: "Rich Baron", 2: "Tough Enemies", 3: "Weak Field", 4: "Fragile Hero", 5: "Brutal Enemies",
+             6: "Small Hand", 7: "No Bonus Dice", 8: "No Runes", 10: "Rookie", 11: "Mighty Bosses"}
+# effect 9 = start relic; the relic itself is not stored, so it is the one nearly every run carries (upgrades included)
+START_RELICS = {"Dabble Run": {97, 135, 136}, "Mirror Run": {138}, "Trickster Run": {50, 119}}
 
 SETS = [
     {   # 1.4.1+
@@ -86,6 +94,33 @@ def list_boards():
     return r.get("response", {}).get("leaderboards", []) or []
 
 
+def run_modifier(details):
+    # details v1: 24 little-endian int32 (0 = version, 7 = modifier), then relic IDs as bytes (id + 1)
+    try:
+        b = bytes.fromhex(details)
+    except (TypeError, ValueError):
+        return None
+    if len(b) < 96 or int.from_bytes(b[:4], "little") != 1:
+        return None
+    return int.from_bytes(b[28:32], "little") // 100000, {x - 1 for x in b[96:] if x}
+
+
+def modifier_name(entries):
+    # majority of the board, so one odd entry cannot change it; "" = unknown, the page then shows nothing
+    runs = [r for r in (run_modifier(e.get("detailData")) for e in entries) if r]
+    if not runs:
+        return ""
+    effect = collections.Counter(r[0] for r in runs).most_common(1)[0][0]
+    if effect != 9:
+        return MODIFIERS.get(effect, "")
+    relics = [r[1] for r in runs if r[0] == 9]
+    top = collections.Counter({n: sum(bool(ids & r) for r in relics) for n, ids in START_RELICS.items()}).most_common(2)
+    return top[0][0] if top[0][1] > max(top[1][1], 0.6 * len(relics)) else ""
+
+
+_modifiers = {}  # board name -> modifier name
+
+
 def board_entries(board, cap):
     total = max(int(board.get("entries", 0)), 0)
     out, start = [], 0
@@ -95,6 +130,7 @@ def board_entries(board, cap):
                 {"appid": APP_ID, "leaderboardid": board["id"], "rangestart": start, "rangeend": end, "datarequest": 0})
         out += r.get("leaderboardEntryInformation", {}).get("leaderboardEntries", []) or []
         start = end + 1
+    _modifiers[board["name"]] = modifier_name(out)
     seen, clean = set(), []
     for e in sorted(out, key=lambda e: -int(e["score"])):  # re-rank after filtering
         sid = str(e["steamID"])
@@ -231,13 +267,16 @@ def run_set(cfg, boards, bl_lines, prune_lines, banned_names, stamp):
             mult = kinds[k[0]]["mult"]
             for place, (sid, score) in enumerate(fetched[k], 1):
                 r = rows.setdefault(sid, {"points": 0, **{f"{kind}Points": 0 for kind in kinds},
-                                          "wins": 0, "top10": 0, "played": 0})
+                                          "wins": 0, "top10": 0, "played": 0,
+                                          **{f"{kind}{x}": 0 for kind in kinds for x in ("Wins", "Top10")}})
                 pts = (POINTS[place - 1] if place <= 10 else PARTICIPATION) * mult
                 r["points"] += pts
                 r[f"{k[0]}Points"] += pts
                 r["played"] += 1
                 r["top10"] += place <= 10
                 r["wins"] += place == 1
+                r[f"{k[0]}Top10"] += place <= 10
+                r[f"{k[0]}Wins"] += place == 1
         month_rows[mo] = sorted(rows.items(), key=lambda kv: (-kv[1]["points"], -kv[1]["wins"], -kv[1]["top10"]))[:TOP_N]
 
     resolve({sid for k in board_keys for sid, _ in fetched[k][:TOP_N]} |
@@ -246,8 +285,16 @@ def run_set(cfg, boards, bl_lines, prune_lines, banned_names, stamp):
     for k in board_keys:
         p = periods[k]
         write(path(*k), {"kind": k[0], "period": k[1], "final": p["final"], "updatedUtc": stamp,
-                         "players": len(fetched[k]),
+                         "players": len(fetched[k]), "modifier": _modifiers.get(p["board"]["name"], ""),
                          "top": [dict(place=i, score=s, **person(sid)) for i, (sid, s) in enumerate(fetched[k][:TOP_N], 1)]})
+    for k in fetched:  # closed boards written before the modifier existed: add only the name, results stay as they are
+        name = _modifiers.get(periods[k]["board"]["name"], "")
+        if k not in board_keys and name:
+            with open(path(*k), encoding="utf-8") as f:
+                data = json.load(f)
+            if "modifier" not in data:
+                top = data.pop("top", [])
+                write(path(*k), {**data, "modifier": name, "top": top})
     rules = {"points": POINTS, "participation": PARTICIPATION, "multipliers": {kind: k["mult"] for kind, k in kinds.items()}}
     for mo, ranked in month_rows.items():
         write(path("monthly", mo), {"kind": "monthly", "period": mo, "final": month_final(mo), "updatedUtc": stamp,
