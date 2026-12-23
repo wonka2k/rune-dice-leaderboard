@@ -1,0 +1,64 @@
+{
+ "kind": "classic",
+ "period": "2026-12-23",
+ "final": false,
+ "updatedUtc": "2026-12-23T02:06:40+00:00",
+ "players": 11,
+ "top": [
+  {
+   "place": 1,
+   "score": 27687,
+   "name": "Kepslok"
+  },
+  {
+   "place": 2,
+   "score": 20007,
+   "name": "Ascent"
+  },
+  {
+   "place": 3,
+   "score": 6827,
+   "name": "HumAn{Kamikaze}"
+  },
+  {
+   "place": 4,
+   "score": 3966,
+   "name": "gcillo"
+  },
+  {
+   "place": 5,
+   "score": 3540,
+   "name": "The Haunted"
+  },
+  {
+   "place": 6,
+   "score": 2261,
+   "name": "🤘"
+  },
+  {
+   "place": 7,
+   "score": 2136,
+   "name": "FearLesS"
+  },
+  {
+   "place": 8,
+   "score": 2036,
+   "name": "zx3"
+  },
+  {
+   "place": 9,
+   "score": 1997,
+   "name": "smart.raven"
+  },
+  {
+   "place": 10,
+   "score": 1935,
+   "name": "soulrend"
+  },
+  {
+   "place": 11,
+   "score": 1734,
+   "name": "Ahapi"
+  }
+ ]
+}
