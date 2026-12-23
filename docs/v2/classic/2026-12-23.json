@@ -2,8 +2,9 @@
  "kind": "classic",
  "period": "2026-12-23",
  "final": false,
- "updatedUtc": "2026-12-23T17:41:22+00:00",
+ "updatedUtc": "2026-12-23T17:46:22+00:00",
  "players": 55,
+ "modifier": "Fragile Hero",
  "top": [
   {
    "place": 1,

@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-23T17:41:22+00:00",
+ "updatedUtc": "2026-12-23T17:46:22+00:00",
  "rules": {
   "points": [
    25,
@@ -26,42 +26,58 @@
   {
    "place": 1,
    "name": "prostofilat",
-   "points": 401,
-   "adventurePoints": 115,
+   "points": 397,
+   "adventurePoints": 111,
    "classicPoints": 286,
    "wins": 5,
    "top10": 15,
-   "played": 16
+   "played": 16,
+   "adventureWins": 1,
+   "adventureTop10": 8,
+   "classicWins": 4,
+   "classicTop10": 7
   },
   {
    "place": 2,
-   "name": "Snafu",
-   "points": 333,
-   "adventurePoints": 157,
-   "classicPoints": 176,
-   "wins": 3,
-   "top10": 16,
-   "played": 16
+   "name": "Guilhão",
+   "points": 344,
+   "adventurePoints": 108,
+   "classicPoints": 236,
+   "wins": 6,
+   "top10": 15,
+   "played": 17,
+   "adventureWins": 2,
+   "adventureTop10": 8,
+   "classicWins": 4,
+   "classicTop10": 7
   },
   {
    "place": 3,
-   "name": "Guilhão",
-   "points": 320,
-   "adventurePoints": 84,
-   "classicPoints": 236,
-   "wins": 5,
-   "top10": 14,
-   "played": 17
+   "name": "Snafu",
+   "points": 330,
+   "adventurePoints": 154,
+   "classicPoints": 176,
+   "wins": 3,
+   "top10": 16,
+   "played": 16,
+   "adventureWins": 3,
+   "adventureTop10": 9,
+   "classicWins": 0,
+   "classicTop10": 7
   },
   {
    "place": 4,
    "name": "Ascent",
-   "points": 164,
-   "adventurePoints": 72,
+   "points": 157,
+   "adventurePoints": 65,
    "classicPoints": 92,
-   "wins": 2,
+   "wins": 1,
    "top10": 8,
-   "played": 12
+   "played": 12,
+   "adventureWins": 1,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 4
   },
   {
    "place": 5,
@@ -71,7 +87,11 @@
    "classicPoints": 42,
    "wins": 0,
    "top10": 7,
-   "played": 12
+   "played": 12,
+   "adventureWins": 0,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 3
   },
   {
    "place": 6,
@@ -81,17 +101,25 @@
    "classicPoints": 74,
    "wins": 0,
    "top10": 4,
-   "played": 6
+   "played": 6,
+   "adventureWins": 0,
+   "adventureTop10": 2,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 7,
    "name": "thor",
-   "points": 84,
-   "adventurePoints": 34,
+   "points": 82,
+   "adventurePoints": 32,
    "classicPoints": 50,
    "wins": 0,
    "top10": 9,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 5
   },
   {
    "place": 8,
@@ -101,7 +129,11 @@
    "classicPoints": 76,
    "wins": 0,
    "top10": 3,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 3
   },
   {
    "place": 9,
@@ -111,7 +143,11 @@
    "classicPoints": 66,
    "wins": 0,
    "top10": 3,
-   "played": 9
+   "played": 9,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 10,
@@ -121,7 +157,11 @@
    "classicPoints": 40,
    "wins": 0,
    "top10": 4,
-   "played": 10
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 3,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 11,
@@ -131,7 +171,11 @@
    "classicPoints": 60,
    "wins": 1,
    "top10": 1,
-   "played": 9
+   "played": 9,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 1,
+   "classicTop10": 1
   },
   {
    "place": 12,
@@ -141,57 +185,81 @@
    "classicPoints": 50,
    "wins": 0,
    "top10": 3,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 13,
-   "name": "Chekov",
-   "points": 57,
-   "adventurePoints": 55,
-   "classicPoints": 2,
-   "wins": 1,
-   "top10": 4,
-   "played": 7
-  },
-  {
-   "place": 14,
    "name": "Jozzy",
    "points": 54,
    "adventurePoints": 44,
    "classicPoints": 10,
    "wins": 0,
-   "top10": 6,
-   "played": 12
+   "top10": 5,
+   "played": 12,
+   "adventureWins": 0,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
-   "place": 15,
+   "place": 14,
    "name": "romantiqueamour01",
    "points": 54,
    "adventurePoints": 6,
    "classicPoints": 48,
    "wins": 0,
    "top10": 2,
-   "played": 13
+   "played": 13,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 2
+  },
+  {
+   "place": 15,
+   "name": "Chekov",
+   "points": 53,
+   "adventurePoints": 51,
+   "classicPoints": 2,
+   "wins": 1,
+   "top10": 4,
+   "played": 7,
+   "adventureWins": 1,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 16,
-   "name": "bichler70",
-   "points": 53,
-   "adventurePoints": 53,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 6,
-   "played": 9
-  },
-  {
-   "place": 17,
    "name": "polão da penha zona leste",
    "points": 53,
    "adventurePoints": 1,
    "classicPoints": 52,
    "wins": 0,
    "top10": 3,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 3
+  },
+  {
+   "place": 17,
+   "name": "bichler70",
+   "points": 50,
+   "adventurePoints": 50,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 6,
+   "played": 9,
+   "adventureWins": 0,
+   "adventureTop10": 6,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 18,
@@ -201,27 +269,39 @@
    "classicPoints": 44,
    "wins": 0,
    "top10": 1,
-   "played": 14
+   "played": 14,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 19,
-   "name": "Libra89x",
-   "points": 45,
-   "adventurePoints": 45,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 4,
-   "played": 7
-  },
-  {
-   "place": 20,
    "name": "harmlessmostly",
    "points": 44,
    "adventurePoints": 4,
    "classicPoints": 40,
    "wins": 0,
    "top10": 1,
-   "played": 7
+   "played": 7,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
+  },
+  {
+   "place": 20,
+   "name": "Libra89x",
+   "points": 43,
+   "adventurePoints": 43,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 4,
+   "played": 7,
+   "adventureWins": 0,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 21,
@@ -231,7 +311,11 @@
    "classicPoints": 24,
    "wins": 0,
    "top10": 3,
-   "played": 3
+   "played": 3,
+   "adventureWins": 0,
+   "adventureTop10": 2,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 22,
@@ -241,7 +325,11 @@
    "classicPoints": 32,
    "wins": 0,
    "top10": 2,
-   "played": 10
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 23,
@@ -251,7 +339,11 @@
    "classicPoints": 40,
    "wins": 0,
    "top10": 2,
-   "played": 6
+   "played": 6,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 24,
@@ -261,7 +353,11 @@
    "classicPoints": 36,
    "wins": 0,
    "top10": 1,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 25,
@@ -271,7 +367,11 @@
    "classicPoints": 40,
    "wins": 0,
    "top10": 1,
-   "played": 3
+   "played": 3,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 26,
@@ -281,7 +381,11 @@
    "classicPoints": 36,
    "wins": 0,
    "top10": 1,
-   "played": 7
+   "played": 7,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 27,
@@ -291,7 +395,11 @@
    "classicPoints": 28,
    "wins": 0,
    "top10": 2,
-   "played": 13
+   "played": 13,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 28,
@@ -301,7 +409,11 @@
    "classicPoints": 32,
    "wins": 0,
    "top10": 1,
-   "played": 11
+   "played": 11,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 29,
@@ -311,7 +423,11 @@
    "classicPoints": 30,
    "wins": 0,
    "top10": 1,
-   "played": 10
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 30,
@@ -321,7 +437,11 @@
    "classicPoints": 18,
    "wins": 0,
    "top10": 2,
-   "played": 17
+   "played": 17,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 31,
@@ -331,7 +451,11 @@
    "classicPoints": 26,
    "wins": 0,
    "top10": 1,
-   "played": 10
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 32,
@@ -341,7 +465,11 @@
    "classicPoints": 30,
    "wins": 0,
    "top10": 2,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 33,
@@ -351,7 +479,11 @@
    "classicPoints": 24,
    "wins": 0,
    "top10": 1,
-   "played": 11
+   "played": 11,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 34,
@@ -361,7 +493,11 @@
    "classicPoints": 22,
    "wins": 0,
    "top10": 1,
-   "played": 10
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 35,
@@ -371,7 +507,11 @@
    "classicPoints": 0,
    "wins": 1,
    "top10": 1,
-   "played": 1
+   "played": 1,
+   "adventureWins": 1,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 36,
@@ -381,7 +521,11 @@
    "classicPoints": 24,
    "wins": 0,
    "top10": 1,
-   "played": 5
+   "played": 5,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 37,
@@ -391,7 +535,11 @@
    "classicPoints": 16,
    "wins": 0,
    "top10": 0,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 38,
@@ -401,7 +549,11 @@
    "classicPoints": 16,
    "wins": 0,
    "top10": 0,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 39,
@@ -411,7 +563,11 @@
    "classicPoints": 16,
    "wins": 0,
    "top10": 0,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 40,
@@ -421,7 +577,11 @@
    "classicPoints": 14,
    "wins": 0,
    "top10": 1,
-   "played": 16
+   "played": 16,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 41,
@@ -431,7 +591,11 @@
    "classicPoints": 22,
    "wins": 0,
    "top10": 1,
-   "played": 3
+   "played": 3,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 42,
@@ -441,7 +605,11 @@
    "classicPoints": 0,
    "wins": 0,
    "top10": 2,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 2,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 43,
@@ -451,7 +619,11 @@
    "classicPoints": 18,
    "wins": 0,
    "top10": 2,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 44,
@@ -461,7 +633,11 @@
    "classicPoints": 22,
    "wins": 0,
    "top10": 2,
-   "played": 8
+   "played": 8,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 2
   },
   {
    "place": 45,
@@ -471,7 +647,11 @@
    "classicPoints": 20,
    "wins": 0,
    "top10": 1,
-   "played": 5
+   "played": 5,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
   },
   {
    "place": 46,
@@ -481,7 +661,11 @@
    "classicPoints": 18,
    "wins": 0,
    "top10": 0,
-   "played": 13
+   "played": 13,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 47,
@@ -491,7 +675,11 @@
    "classicPoints": 0,
    "wins": 0,
    "top10": 2,
-   "played": 7
+   "played": 7,
+   "adventureWins": 0,
+   "adventureTop10": 2,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 48,
@@ -501,7 +689,11 @@
    "classicPoints": 2,
    "wins": 0,
    "top10": 1,
-   "played": 3
+   "played": 3,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 49,
@@ -511,7 +703,11 @@
    "classicPoints": 8,
    "wins": 0,
    "top10": 1,
-   "played": 13
+   "played": 13,
+   "adventureWins": 0,
+   "adventureTop10": 1,
+   "classicWins": 0,
+   "classicTop10": 0
   },
   {
    "place": 50,
@@ -521,7 +717,11 @@
    "classicPoints": 12,
    "wins": 0,
    "top10": 0,
-   "played": 14
+   "played": 14,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 0
   }
  ]
 }
