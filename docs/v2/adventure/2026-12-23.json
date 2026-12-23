@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-23",
  "final": false,
- "updatedUtc": "2026-12-23T02:06:40+00:00",
- "players": 8,
+ "updatedUtc": "2026-12-23T05:03:17+00:00",
+ "players": 21,
  "top": [
   {
    "place": 1,
@@ -22,28 +22,93 @@
   },
   {
    "place": 4,
+   "score": 11988,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 5,
+   "score": 10760,
+   "name": "teo.8989"
+  },
+  {
+   "place": 6,
+   "score": 10487,
+   "name": "imsobad"
+  },
+  {
+   "place": 7,
+   "score": 9776,
+   "name": "soulrend"
+  },
+  {
+   "place": 8,
+   "score": 9275,
+   "name": "omberzombie"
+  },
+  {
+   "place": 9,
+   "score": 8745,
+   "name": "Ryuka"
+  },
+  {
+   "place": 10,
    "score": 8684,
    "name": "numasan"
   },
   {
-   "place": 5,
+   "place": 11,
    "score": 8120,
    "name": "peckr52"
   },
   {
-   "place": 6,
+   "place": 12,
+   "score": 7647,
+   "name": "Nugget"
+  },
+  {
+   "place": 13,
    "score": 7493,
    "name": "gcillo"
   },
   {
-   "place": 7,
-   "score": 7178,
-   "name": "imsobad"
+   "place": 14,
+   "score": 6812,
+   "name": "darkmailman"
   },
   {
-   "place": 8,
+   "place": 15,
    "score": 6753,
    "name": "FearLesS"
+  },
+  {
+   "place": 16,
+   "score": 6630,
+   "name": "Theoc"
+  },
+  {
+   "place": 17,
+   "score": 6413,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 18,
+   "score": 6297,
+   "name": "zx3"
+  },
+  {
+   "place": 19,
+   "score": 5762,
+   "name": "OttoBot"
+  },
+  {
+   "place": 20,
+   "score": 4388,
+   "name": "Beavis"
+  },
+  {
+   "place": 21,
+   "score": 1923,
+   "name": "KingRebus"
   }
  ]
 }
