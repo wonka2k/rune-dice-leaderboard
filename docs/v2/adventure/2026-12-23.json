@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-23",
  "final": false,
- "updatedUtc": "2026-12-23T17:46:22+00:00",
- "players": 80,
+ "updatedUtc": "2026-12-23T21:53:08+00:00",
+ "players": 97,
  "modifier": "Dabble Run",
  "top": [
   {
@@ -38,18 +38,18 @@
   },
   {
    "place": 7,
+   "score": 15530,
+   "name": "prostofilat"
+  },
+  {
+   "place": 8,
    "score": 14483,
    "name": "Dabble"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 14192,
    "name": "Chekov"
-  },
-  {
-   "place": 9,
-   "score": 13676,
-   "name": "prostofilat"
   },
   {
    "place": 10,
@@ -58,203 +58,203 @@
   },
   {
    "place": 11,
+   "score": 13650,
+   "name": "🤘"
+  },
+  {
+   "place": 12,
    "score": 12734,
    "name": "comtessetataire"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 12092,
    "name": "Jozzy"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 12068,
    "name": "GodWeasel"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 12024,
    "name": "Isralizer"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 11988,
    "name": "GumboVariations"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 11843,
    "name": "Bailes"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 11166,
    "name": "BlaZz<3R"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 10967,
    "name": "Snascher"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 10760,
    "name": "teo.8989"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 10635,
    "name": "Glaser"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 10487,
    "name": "imsobad"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 10460,
    "name": "Matya♿"
   },
   {
-   "place": 23,
+   "place": 24,
+   "score": 10086,
+   "name": "numasan"
+  },
+  {
+   "place": 25,
    "score": 9978,
    "name": "Thurny007"
   },
   {
-   "place": 24,
+   "place": 26,
    "score": 9776,
    "name": "soulrend"
   },
   {
-   "place": 25,
+   "place": 27,
    "score": 9563,
    "name": "马王—马枪帝"
   },
   {
-   "place": 26,
+   "place": 28,
    "score": 9554,
    "name": "taraban neizbezhen"
   },
   {
-   "place": 27,
+   "place": 29,
    "score": 9506,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 28,
+   "place": 30,
    "score": 9461,
    "name": "Lease"
   },
   {
-   "place": 29,
+   "place": 31,
+   "score": 9380,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 32,
    "score": 9275,
    "name": "omberzombie"
   },
   {
-   "place": 30,
+   "place": 33,
    "score": 9003,
    "name": "frnk"
   },
   {
-   "place": 31,
+   "place": 34,
+   "score": 8993,
+   "name": "bxdfr"
+  },
+  {
+   "place": 35,
    "score": 8825,
    "name": "juliosisson"
   },
   {
-   "place": 32,
+   "place": 36,
    "score": 8745,
    "name": "Ryuka"
   },
   {
-   "place": 33,
-   "score": 8684,
-   "name": "numasan"
-  },
-  {
-   "place": 34,
+   "place": 37,
    "score": 8636,
    "name": "yuk"
   },
   {
-   "place": 35,
+   "place": 38,
    "score": 8555,
    "name": "Courtney Strike"
   },
   {
-   "place": 36,
+   "place": 39,
    "score": 8174,
    "name": "香蕉部長"
   },
   {
-   "place": 37,
+   "place": 40,
    "score": 8129,
    "name": "Seyven"
   },
   {
-   "place": 38,
+   "place": 41,
    "score": 8120,
    "name": "peckr52"
   },
   {
-   "place": 39,
+   "place": 42,
+   "score": 8118,
+   "name": "harald"
+  },
+  {
+   "place": 43,
+   "score": 8106,
+   "name": "xilk"
+  },
+  {
+   "place": 44,
    "score": 8054,
    "name": "mitchbankert"
   },
   {
-   "place": 40,
+   "place": 45,
+   "score": 8048,
+   "name": "Florek"
+  },
+  {
+   "place": 46,
    "score": 7784,
    "name": "JimmeN"
   },
   {
-   "place": 41,
+   "place": 47,
    "score": 7778,
    "name": "Fireburst ^.-"
   },
   {
-   "place": 42,
+   "place": 48,
    "score": 7647,
    "name": "Nugget"
   },
   {
-   "place": 43,
+   "place": 49,
    "score": 7493,
    "name": "gcillo"
   },
   {
-   "place": 44,
+   "place": 50,
    "score": 7317,
    "name": "ShadowOfTheMoon"
-  },
-  {
-   "place": 45,
-   "score": 7268,
-   "name": "Undead"
-  },
-  {
-   "place": 46,
-   "score": 7202,
-   "name": "sinnergonetohell"
-  },
-  {
-   "place": 47,
-   "score": 7143,
-   "name": "Blackrovert"
-  },
-  {
-   "place": 48,
-   "score": 7071,
-   "name": "626639721"
-  },
-  {
-   "place": 49,
-   "score": 7047,
-   "name": "Master Fry"
-  },
-  {
-   "place": 50,
-   "score": 6936,
-   "name": "SleepySoprano"
   }
  ]
 }
