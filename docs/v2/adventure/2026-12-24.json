@@ -1,0 +1,85 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-24",
+ "final": false,
+ "updatedUtc": "2026-12-24T02:23:51+00:00",
+ "players": 15,
+ "modifier": "No modifier",
+ "top": [
+  {
+   "place": 1,
+   "score": 15699,
+   "name": "Lucyans"
+  },
+  {
+   "place": 2,
+   "score": 8220,
+   "name": "Bailes"
+  },
+  {
+   "place": 3,
+   "score": 5841,
+   "name": "omberzombie"
+  },
+  {
+   "place": 4,
+   "score": 5256,
+   "name": "samsara6923"
+  },
+  {
+   "place": 5,
+   "score": 5060,
+   "name": "imsobad"
+  },
+  {
+   "place": 6,
+   "score": 4704,
+   "name": "OvO"
+  },
+  {
+   "place": 7,
+   "score": 4349,
+   "name": "Nugget"
+  },
+  {
+   "place": 8,
+   "score": 4287,
+   "name": "steveo69685"
+  },
+  {
+   "place": 9,
+   "score": 4259,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 10,
+   "score": 4175,
+   "name": "plotkoal"
+  },
+  {
+   "place": 11,
+   "score": 3894,
+   "name": "Adelwulf"
+  },
+  {
+   "place": 12,
+   "score": 3728,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 13,
+   "score": 3468,
+   "name": "6caveira"
+  },
+  {
+   "place": 14,
+   "score": 3446,
+   "name": "SleepySoprano"
+  },
+  {
+   "place": 15,
+   "score": 2979,
+   "name": "Antemonia"
+  }
+ ]
+}

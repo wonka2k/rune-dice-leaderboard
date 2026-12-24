@@ -1,0 +1,35 @@
+{
+ "kind": "classic",
+ "period": "2026-12-24",
+ "final": false,
+ "updatedUtc": "2026-12-24T02:23:51+00:00",
+ "players": 5,
+ "modifier": "Trickster Run",
+ "top": [
+  {
+   "place": 1,
+   "score": 15719,
+   "name": "Дед"
+  },
+  {
+   "place": 2,
+   "score": 12258,
+   "name": "MitterMak"
+  },
+  {
+   "place": 3,
+   "score": 9896,
+   "name": "Xanatos"
+  },
+  {
+   "place": 4,
+   "score": 2948,
+   "name": "false_incarnate"
+  },
+  {
+   "place": 5,
+   "score": 1182,
+   "name": "Omi"
+  }
+ ]
+}
