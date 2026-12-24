@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-24T19:52:39+00:00",
+ "updatedUtc": "2026-12-24T22:44:13+00:00",
  "rules": {
   "points": [
    25,
@@ -26,8 +26,8 @@
   {
    "place": 1,
    "name": "prostofilat",
-   "points": 405,
-   "adventurePoints": 117,
+   "points": 403,
+   "adventurePoints": 115,
    "classicPoints": 288,
    "wins": 5,
    "top10": 16,
@@ -40,9 +40,9 @@
   {
    "place": 2,
    "name": "Guilhão",
-   "points": 404,
+   "points": 398,
    "adventurePoints": 116,
-   "classicPoints": 288,
+   "classicPoints": 282,
    "wins": 5,
    "top10": 18,
    "played": 20,
@@ -151,20 +151,6 @@
   },
   {
    "place": 10,
-   "name": "Jozzy",
-   "points": 79,
-   "adventurePoints": 45,
-   "classicPoints": 34,
-   "wins": 0,
-   "top10": 6,
-   "played": 14,
-   "adventureWins": 0,
-   "adventureTop10": 4,
-   "classicWins": 0,
-   "classicTop10": 2
-  },
-  {
-   "place": 11,
    "name": "Zasekamoz",
    "points": 79,
    "adventurePoints": 11,
@@ -178,7 +164,7 @@
    "classicTop10": 2
   },
   {
-   "place": 12,
+   "place": 11,
    "name": "thor",
    "points": 77,
    "adventurePoints": 31,
@@ -192,11 +178,39 @@
    "classicTop10": 5
   },
   {
+   "place": 12,
+   "name": "Lucyans",
+   "points": 76,
+   "adventurePoints": 40,
+   "classicPoints": 36,
+   "wins": 1,
+   "top10": 3,
+   "played": 3,
+   "adventureWins": 1,
+   "adventureTop10": 2,
+   "classicWins": 0,
+   "classicTop10": 1
+  },
+  {
    "place": 13,
+   "name": "Jozzy",
+   "points": 75,
+   "adventurePoints": 45,
+   "classicPoints": 30,
+   "wins": 0,
+   "top10": 6,
+   "played": 14,
+   "adventureWins": 0,
+   "adventureTop10": 4,
+   "classicWins": 0,
+   "classicTop10": 2
+  },
+  {
+   "place": 14,
    "name": "Дед",
-   "points": 71,
+   "points": 67,
    "adventurePoints": 7,
-   "classicPoints": 64,
+   "classicPoints": 60,
    "wins": 0,
    "top10": 2,
    "played": 16,
@@ -206,11 +220,11 @@
    "classicTop10": 2
   },
   {
-   "place": 14,
+   "place": 15,
    "name": "WoodyYNWA",
-   "points": 70,
+   "points": 64,
    "adventurePoints": 0,
-   "classicPoints": 70,
+   "classicPoints": 64,
    "wins": 0,
    "top10": 3,
    "played": 7,
@@ -220,7 +234,7 @@
    "classicTop10": 3
   },
   {
-   "place": 15,
+   "place": 16,
    "name": "Concrete_Pete",
    "points": 63,
    "adventurePoints": 3,
@@ -234,7 +248,7 @@
    "classicTop10": 1
   },
   {
-   "place": 16,
+   "place": 17,
    "name": "Thibz",
    "points": 63,
    "adventurePoints": 13,
@@ -248,7 +262,7 @@
    "classicTop10": 2
   },
   {
-   "place": 17,
+   "place": 18,
    "name": "Libra89x",
    "points": 59,
    "adventurePoints": 59,
@@ -260,20 +274,6 @@
    "adventureTop10": 5,
    "classicWins": 0,
    "classicTop10": 0
-  },
-  {
-   "place": 18,
-   "name": "Lucyans",
-   "points": 56,
-   "adventurePoints": 40,
-   "classicPoints": 16,
-   "wins": 1,
-   "top10": 3,
-   "played": 3,
-   "adventureWins": 1,
-   "adventureTop10": 2,
-   "classicWins": 0,
-   "classicTop10": 1
   },
   {
    "place": 19,
@@ -334,14 +334,14 @@
   {
    "place": 23,
    "name": "bichler70",
-   "points": 50,
-   "adventurePoints": 50,
+   "points": 49,
+   "adventurePoints": 49,
    "classicPoints": 0,
    "wins": 0,
-   "top10": 7,
+   "top10": 6,
    "played": 10,
    "adventureWins": 0,
-   "adventureTop10": 7,
+   "adventureTop10": 6,
    "classicWins": 0,
    "classicTop10": 0
   },
@@ -627,6 +627,20 @@
   },
   {
    "place": 44,
+   "name": "Draghmar 🐲",
+   "points": 24,
+   "adventurePoints": 24,
+   "classicPoints": 0,
+   "wins": 0,
+   "top10": 3,
+   "played": 10,
+   "adventureWins": 0,
+   "adventureTop10": 3,
+   "classicWins": 0,
+   "classicTop10": 0
+  },
+  {
+   "place": 45,
    "name": "The Haunted",
    "points": 24,
    "adventurePoints": 0,
@@ -640,7 +654,7 @@
    "classicTop10": 2
   },
   {
-   "place": 45,
+   "place": 46,
    "name": "grichill",
    "points": 24,
    "adventurePoints": 0,
@@ -652,20 +666,6 @@
    "adventureTop10": 0,
    "classicWins": 0,
    "classicTop10": 1
-  },
-  {
-   "place": 46,
-   "name": "Draghmar 🐲",
-   "points": 23,
-   "adventurePoints": 23,
-   "classicPoints": 0,
-   "wins": 0,
-   "top10": 2,
-   "played": 9,
-   "adventureWins": 0,
-   "adventureTop10": 2,
-   "classicWins": 0,
-   "classicTop10": 0
   },
   {
    "place": 47,

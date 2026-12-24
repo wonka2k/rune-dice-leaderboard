@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-24",
  "final": false,
- "updatedUtc": "2026-12-24T19:52:39+00:00",
- "players": 47,
+ "updatedUtc": "2026-12-24T22:44:13+00:00",
+ "players": 52,
  "modifier": "Trickster Run",
  "top": [
   {
@@ -13,28 +13,28 @@
   },
   {
    "place": 2,
+   "score": 18308,
+   "name": "Lucyans"
+  },
+  {
+   "place": 3,
    "score": 17885,
    "name": "Guilhão"
   },
   {
-   "place": 3,
+   "place": 4,
    "score": 16592,
    "name": "WoodyYNWA"
   },
   {
-   "place": 4,
+   "place": 5,
    "score": 16086,
    "name": "Jozzy"
   },
   {
-   "place": 5,
+   "place": 6,
    "score": 15719,
    "name": "Дед"
-  },
-  {
-   "place": 6,
-   "score": 15417,
-   "name": "Lucyans"
   },
   {
    "place": 7,
@@ -173,73 +173,88 @@
   },
   {
    "place": 34,
+   "score": 2213,
+   "name": "Brutus"
+  },
+  {
+   "place": 35,
    "score": 2075,
    "name": "Fusefire Lesvest"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 1824,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 1812,
    "name": "The Haunted"
   },
   {
-   "place": 37,
+   "place": 38,
+   "score": 1554,
+   "name": "Undead"
+  },
+  {
+   "place": 39,
    "score": 1550,
    "name": "NightMonkey"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 1508,
    "name": "dJ"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 1463,
    "name": "stillio33"
   },
   {
-   "place": 40,
+   "place": 42,
+   "score": 1441,
+   "name": "6caveira"
+  },
+  {
+   "place": 43,
    "score": 1439,
    "name": "clumzy_riri"
   },
   {
-   "place": 41,
+   "place": 44,
    "score": 1410,
    "name": "DI-BOONG"
   },
   {
-   "place": 42,
+   "place": 45,
    "score": 1374,
    "name": "jonchristensen30"
   },
   {
-   "place": 43,
+   "place": 46,
    "score": 1352,
    "name": "sinnergonetohell"
   },
   {
-   "place": 44,
+   "place": 47,
+   "score": 1217,
+   "name": "trece666"
+  },
+  {
+   "place": 48,
    "score": 1182,
    "name": "Omi"
   },
   {
-   "place": 45,
+   "place": 49,
    "score": 1170,
    "name": "antonixx1519"
   },
   {
-   "place": 46,
+   "place": 50,
    "score": 1128,
    "name": "BlaZz<3R"
-  },
-  {
-   "place": 47,
-   "score": 1100,
-   "name": "Leviadon"
   }
  ]
 }
