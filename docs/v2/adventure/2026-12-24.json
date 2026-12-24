@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-24",
  "final": false,
- "updatedUtc": "2026-12-24T17:12:23+00:00",
- "players": 74,
+ "updatedUtc": "2026-12-24T19:52:39+00:00",
+ "players": 86,
  "modifier": "No modifier",
  "top": [
   {
@@ -38,223 +38,223 @@
   },
   {
    "place": 7,
+   "score": 8150,
+   "name": "🤘"
+  },
+  {
+   "place": 8,
    "score": 7917,
    "name": "prostofilat"
   },
   {
-   "place": 8,
-   "score": 7878,
+   "place": 9,
+   "score": 7881,
    "name": "bichler70"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 7844,
    "name": "mitchbankert"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 7637,
    "name": "Anna"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 7524,
    "name": "Jozzy"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 7347,
    "name": "thor"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 7227,
    "name": "Thibz"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 6639,
    "name": "85203941"
   },
   {
-   "place": 15,
+   "place": 16,
+   "score": 6462,
+   "name": "Ascent"
+  },
+  {
+   "place": 17,
    "score": 6426,
    "name": "frnk"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 6365,
    "name": "plotkoal"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 6336,
    "name": "马王—马枪帝"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 6224,
    "name": "Sajita184"
   },
   {
-   "place": 19,
+   "place": 21,
+   "score": 6078,
+   "name": "Snascher"
+  },
+  {
+   "place": 22,
    "score": 6069,
    "name": "Isralizer"
   },
   {
-   "place": 20,
+   "place": 23,
    "score": 5982,
    "name": "yuk"
   },
   {
-   "place": 21,
+   "place": 24,
    "score": 5841,
    "name": "omberzombie"
   },
   {
-   "place": 22,
+   "place": 25,
    "score": 5810,
    "name": "MovieDude_Eric"
   },
   {
-   "place": 23,
+   "place": 26,
+   "score": 5646,
+   "name": "harald"
+  },
+  {
+   "place": 27,
+   "score": 5454,
+   "name": "donutman"
+  },
+  {
+   "place": 28,
    "score": 5454,
    "name": "effrit"
   },
   {
-   "place": 24,
+   "place": 29,
    "score": 5294,
    "name": "kindair"
   },
   {
-   "place": 25,
+   "place": 30,
    "score": 5277,
    "name": "Thurny007"
   },
   {
-   "place": 26,
+   "place": 31,
    "score": 5276,
    "name": "calladan"
   },
   {
-   "place": 27,
+   "place": 32,
    "score": 5256,
    "name": "samsara6923"
   },
   {
-   "place": 28,
+   "place": 33,
    "score": 5226,
    "name": "geodragon"
   },
   {
-   "place": 29,
+   "place": 34,
    "score": 5201,
    "name": "comtessetataire"
   },
   {
-   "place": 30,
+   "place": 35,
    "score": 5199,
    "name": "Undead"
   },
   {
-   "place": 31,
+   "place": 36,
    "score": 5187,
    "name": "gcillo"
   },
   {
-   "place": 32,
+   "place": 37,
    "score": 5150,
    "name": "Дед"
   },
   {
-   "place": 33,
+   "place": 38,
+   "score": 5123,
+   "name": "PaDiLLa"
+  },
+  {
+   "place": 39,
    "score": 5121,
    "name": "ReLive"
   },
   {
-   "place": 34,
+   "place": 40,
    "score": 5060,
    "name": "imsobad"
   },
   {
-   "place": 35,
+   "place": 41,
    "score": 5039,
    "name": "MitterMak"
   },
   {
-   "place": 36,
+   "place": 42,
+   "score": 5028,
+   "name": "NoPast"
+  },
+  {
+   "place": 43,
+   "score": 5024,
+   "name": "floremodt"
+  },
+  {
+   "place": 44,
    "score": 4985,
    "name": "Leviadon"
   },
   {
-   "place": 37,
+   "place": 45,
+   "score": 4943,
+   "name": "Jorgealbores4"
+  },
+  {
+   "place": 46,
    "score": 4893,
    "name": "JimmeN"
   },
   {
-   "place": 38,
+   "place": 47,
    "score": 4782,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 39,
+   "place": 48,
    "score": 4755,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 40,
+   "place": 49,
    "score": 4704,
    "name": "OvO"
   },
   {
-   "place": 41,
+   "place": 50,
    "score": 4674,
    "name": "MiWho"
-  },
-  {
-   "place": 42,
-   "score": 4575,
-   "name": "hk840228"
-  },
-  {
-   "place": 43,
-   "score": 4554,
-   "name": "Matya♿"
-  },
-  {
-   "place": 44,
-   "score": 4533,
-   "name": "oleksandr.siryk"
-  },
-  {
-   "place": 45,
-   "score": 4517,
-   "name": "Dansen"
-  },
-  {
-   "place": 46,
-   "score": 4503,
-   "name": "Titan-dorg"
-  },
-  {
-   "place": 47,
-   "score": 4485,
-   "name": "QIMXIN(yososexykim)"
-  },
-  {
-   "place": 48,
-   "score": 4458,
-   "name": "clumzy_riri"
-  },
-  {
-   "place": 49,
-   "score": 4364,
-   "name": "Bluekiwi"
-  },
-  {
-   "place": 50,
-   "score": 4349,
-   "name": "Nugget"
   }
  ]
 }
