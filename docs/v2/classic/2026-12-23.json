@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-23",
  "final": false,
- "updatedUtc": "2026-12-24T02:23:51+00:00",
+ "updatedUtc": "2026-12-24T10:05:09+00:00",
  "players": 70,
  "modifier": "Fragile Hero",
  "top": [
@@ -148,33 +148,33 @@
   },
   {
    "place": 29,
+   "score": 14361,
+   "name": "sealink66"
+  },
+  {
+   "place": 30,
    "score": 14285,
    "name": "Ahapi"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 13095,
    "name": "bxdfr"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 12834,
    "name": "dagumym"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 10685,
    "name": "effrit"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 10386,
    "name": "xilk"
-  },
-  {
-   "place": 34,
-   "score": 9966,
-   "name": "sealink66"
   },
   {
    "place": 35,
