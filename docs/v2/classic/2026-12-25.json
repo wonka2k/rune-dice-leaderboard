@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-25T17:52:51+00:00",
- "players": 46,
+ "updatedUtc": "2026-12-25T22:44:08+00:00",
+ "players": 60,
  "modifier": "No modifier",
  "top": [
   {
@@ -43,198 +43,218 @@
   },
   {
    "place": 8,
+   "score": 21620,
+   "name": "Jozzy"
+  },
+  {
+   "place": 9,
    "score": 19407,
    "name": "dagumym"
   },
   {
-   "place": 9,
+   "place": 10,
+   "score": 19325,
+   "name": "romantiqueamour01"
+  },
+  {
+   "place": 11,
    "score": 18630,
    "name": "yuk"
   },
   {
-   "place": 10,
+   "place": 12,
    "score": 17115,
    "name": "Undead"
   },
   {
-   "place": 11,
+   "place": 13,
+   "score": 17091,
+   "name": "Zasekamoz"
+  },
+  {
+   "place": 14,
+   "score": 17019,
+   "name": "Brightstorm Rising"
+  },
+  {
+   "place": 15,
+   "score": 17004,
+   "name": "Brutus"
+  },
+  {
+   "place": 16,
    "score": 16743,
    "name": "Дед"
   },
   {
-   "place": 12,
+   "place": 17,
    "score": 16632,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 13,
+   "place": 18,
    "score": 16521,
    "name": "Matya♿"
   },
   {
-   "place": 14,
+   "place": 19,
    "score": 15663,
    "name": "frnk"
   },
   {
-   "place": 15,
+   "place": 20,
    "score": 15366,
    "name": "fixit"
   },
   {
-   "place": 16,
+   "place": 21,
    "score": 15354,
    "name": "dsbdn4"
   },
   {
-   "place": 17,
+   "place": 22,
    "score": 14292,
    "name": "Azula"
   },
   {
-   "place": 18,
+   "place": 23,
    "score": 13142,
    "name": "effrit"
   },
   {
-   "place": 19,
+   "place": 24,
+   "score": 13027,
+   "name": "Snafu"
+  },
+  {
+   "place": 25,
    "score": 11709,
    "name": "sealink66"
   },
   {
-   "place": 20,
+   "place": 26,
    "score": 10627,
    "name": "Sova"
   },
   {
-   "place": 21,
+   "place": 27,
+   "score": 10451,
+   "name": "P69B"
+  },
+  {
+   "place": 28,
    "score": 8867,
    "name": "comtessetataire"
   },
   {
-   "place": 22,
+   "place": 29,
+   "score": 8319,
+   "name": "gcillo"
+  },
+  {
+   "place": 30,
    "score": 7988,
    "name": "bxdfr"
   },
   {
-   "place": 23,
+   "place": 31,
    "score": 7929,
    "name": "WoodyYNWA"
   },
   {
-   "place": 24,
+   "place": 32,
    "score": 7524,
    "name": "Kepslok"
   },
   {
-   "place": 25,
+   "place": 33,
    "score": 7250,
    "name": "NoOdl3oo"
   },
   {
-   "place": 26,
+   "place": 34,
+   "score": 7226,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 35,
    "score": 7035,
    "name": "numasan"
   },
   {
-   "place": 27,
+   "place": 36,
    "score": 6675,
    "name": "Lease"
   },
   {
-   "place": 28,
+   "place": 37,
+   "score": 6267,
+   "name": "KoniBobriK"
+  },
+  {
+   "place": 38,
    "score": 6126,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 29,
+   "place": 39,
+   "score": 5777,
+   "name": "Lucyans"
+  },
+  {
+   "place": 40,
    "score": 4622,
    "name": "Leviadon"
   },
   {
-   "place": 30,
+   "place": 41,
    "score": 4454,
    "name": "DaKoot"
   },
   {
-   "place": 31,
+   "place": 42,
    "score": 4160,
    "name": "Aclira"
   },
   {
-   "place": 32,
+   "place": 43,
    "score": 3776,
    "name": "FearLesS"
   },
   {
-   "place": 33,
+   "place": 44,
+   "score": 3563,
+   "name": "kindair"
+  },
+  {
+   "place": 45,
    "score": 3201,
    "name": "Dingus"
   },
   {
-   "place": 34,
+   "place": 46,
    "score": 3039,
    "name": "Lankywanky"
   },
   {
-   "place": 35,
+   "place": 47,
    "score": 2783,
    "name": "dai19kura75"
   },
   {
-   "place": 36,
+   "place": 48,
    "score": 2577,
    "name": "soulrend"
   },
   {
-   "place": 37,
+   "place": 49,
+   "score": 2531,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 50,
    "score": 2268,
    "name": "jlb.bourdeau"
-  },
-  {
-   "place": 38,
-   "score": 2229,
-   "name": "grichill"
-  },
-  {
-   "place": 39,
-   "score": 2085,
-   "name": "Unemployed duke"
-  },
-  {
-   "place": 40,
-   "score": 2040,
-   "name": "Fusefire Lesvest"
-  },
-  {
-   "place": 41,
-   "score": 1707,
-   "name": "Hitori"
-  },
-  {
-   "place": 42,
-   "score": 1647,
-   "name": "Yotaro"
-  },
-  {
-   "place": 43,
-   "score": 1415,
-   "name": "RedDevil"
-  },
-  {
-   "place": 44,
-   "score": 1284,
-   "name": "allisonburr92"
-  },
-  {
-   "place": 45,
-   "score": 1190,
-   "name": "MrsOtter"
-  },
-  {
-   "place": 46,
-   "score": 1143,
-   "name": "MiWho"
   }
  ]
 }
