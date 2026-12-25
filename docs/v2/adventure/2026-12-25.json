@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-25T17:37:11+00:00",
- "players": 88,
+ "updatedUtc": "2026-12-25T17:52:51+00:00",
+ "players": 89,
  "modifier": "Rookie",
  "top": [
   {
@@ -233,28 +233,28 @@
   },
   {
    "place": 46,
+   "score": 2690,
+   "name": "NoPast"
+  },
+  {
+   "place": 47,
    "score": 2594,
    "name": "DaKoot"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 2577,
    "name": "XRIDER"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 2558,
    "name": "Libra89x"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 2553,
    "name": "Thunderscrub"
-  },
-  {
-   "place": 50,
-   "score": 2549,
-   "name": "comtessetataire"
   }
  ]
 }
