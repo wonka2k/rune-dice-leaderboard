@@ -2,52 +2,147 @@
  "kind": "classic",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-25T02:58:44+00:00",
- "players": 9,
+ "updatedUtc": "2026-12-25T10:13:08+00:00",
+ "players": 28,
  "modifier": "No modifier",
  "top": [
   {
    "place": 1,
+   "score": 27321,
+   "name": "teo.8989"
+  },
+  {
+   "place": 2,
+   "score": 25344,
+   "name": "GoodOldPeet"
+  },
+  {
+   "place": 3,
    "score": 22146,
    "name": "thor"
   },
   {
-   "place": 2,
+   "place": 4,
+   "score": 21629,
+   "name": "Slightly Toasted"
+  },
+  {
+   "place": 5,
+   "score": 19407,
+   "name": "dagumym"
+  },
+  {
+   "place": 6,
+   "score": 16743,
+   "name": "Дед"
+  },
+  {
+   "place": 7,
+   "score": 16632,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 8,
+   "score": 15354,
+   "name": "dsbdn4"
+  },
+  {
+   "place": 9,
+   "score": 13142,
+   "name": "effrit"
+  },
+  {
+   "place": 10,
+   "score": 11709,
+   "name": "sealink66"
+  },
+  {
+   "place": 11,
+   "score": 10627,
+   "name": "Sova"
+  },
+  {
+   "place": 12,
+   "score": 8867,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 13,
    "score": 7929,
    "name": "WoodyYNWA"
   },
   {
-   "place": 3,
+   "place": 14,
+   "score": 7250,
+   "name": "NoOdl3oo"
+  },
+  {
+   "place": 15,
    "score": 7035,
    "name": "numasan"
   },
   {
-   "place": 4,
+   "place": 16,
+   "score": 6675,
+   "name": "Lease"
+  },
+  {
+   "place": 17,
+   "score": 6126,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 18,
+   "score": 4622,
+   "name": "Leviadon"
+  },
+  {
+   "place": 19,
+   "score": 3776,
+   "name": "FearLesS"
+  },
+  {
+   "place": 20,
+   "score": 3201,
+   "name": "Dingus"
+  },
+  {
+   "place": 21,
    "score": 3039,
    "name": "Lankywanky"
   },
   {
-   "place": 5,
-   "score": 2436,
-   "name": "Дед"
+   "place": 22,
+   "score": 2783,
+   "name": "dai19kura75"
   },
   {
-   "place": 6,
-   "score": 2276,
-   "name": "FearLesS"
+   "place": 23,
+   "score": 2577,
+   "name": "soulrend"
   },
   {
-   "place": 7,
+   "place": 24,
    "score": 2085,
    "name": "Unemployed duke"
   },
   {
-   "place": 8,
+   "place": 25,
+   "score": 2040,
+   "name": "Fusefire Lesvest"
+  },
+  {
+   "place": 26,
    "score": 1647,
    "name": "Yotaro"
   },
   {
-   "place": 9,
+   "place": 27,
+   "score": 1415,
+   "name": "RedDevil"
+  },
+  {
+   "place": 28,
    "score": 1284,
    "name": "allisonburr92"
   }

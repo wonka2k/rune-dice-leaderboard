@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-24",
  "final": false,
- "updatedUtc": "2026-12-25T02:58:44+00:00",
+ "updatedUtc": "2026-12-25T10:13:08+00:00",
  "players": 52,
  "modifier": "Trickster Run",
  "top": [
@@ -123,48 +123,48 @@
   },
   {
    "place": 24,
+   "score": 6834,
+   "name": "gcillo"
+  },
+  {
+   "place": 25,
    "score": 5889,
    "name": "zx3"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 5558,
    "name": "floremodt"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 4593,
    "name": "effrit"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 4431,
    "name": "dobermad"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 4164,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 3488,
    "name": "soulrend"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 2948,
    "name": "false_incarnate"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 2720,
    "name": "comtessetataire"
-  },
-  {
-   "place": 32,
-   "score": 2402,
-   "name": "gcillo"
   },
   {
    "place": 33,
