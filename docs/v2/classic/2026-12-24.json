@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-24",
  "final": false,
- "updatedUtc": "2026-12-24T22:44:13+00:00",
+ "updatedUtc": "2026-12-25T02:58:44+00:00",
  "players": 52,
  "modifier": "Trickster Run",
  "top": [
@@ -113,88 +113,88 @@
   },
   {
    "place": 22,
+   "score": 8782,
+   "name": "Undead"
+  },
+  {
+   "place": 23,
    "score": 7257,
    "name": "dagumym"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 5889,
    "name": "zx3"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 5558,
    "name": "floremodt"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 4593,
    "name": "effrit"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 4431,
    "name": "dobermad"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 4164,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 3488,
    "name": "soulrend"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 2948,
    "name": "false_incarnate"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 2720,
    "name": "comtessetataire"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 2402,
    "name": "gcillo"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 2235,
    "name": "dsbdn4"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 2226,
    "name": "molyth0701"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 2213,
    "name": "Brutus"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 2075,
    "name": "Fusefire Lesvest"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 1824,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 1812,
    "name": "The Haunted"
-  },
-  {
-   "place": 38,
-   "score": 1554,
-   "name": "Undead"
   },
   {
    "place": 39,
