@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-26",
  "final": false,
- "updatedUtc": "2026-12-26T16:13:49+00:00",
- "players": 49,
+ "updatedUtc": "2026-12-26T20:45:57+00:00",
+ "players": 59,
  "modifier": "No Runes",
  "top": [
   {
@@ -48,208 +48,213 @@
   },
   {
    "place": 9,
+   "score": 26015,
+   "name": "Snafu"
+  },
+  {
+   "place": 10,
    "score": 24936,
    "name": "thor"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 24104,
    "name": "Tonan"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 22307,
    "name": "dJ"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 22113,
    "name": "GumboVariations"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 22014,
    "name": "numasan"
   },
   {
-   "place": 14,
+   "place": 15,
+   "score": 21554,
+   "name": "Chestercheater"
+  },
+  {
+   "place": 16,
    "score": 21150,
    "name": "floremodt"
   },
   {
-   "place": 15,
+   "place": 17,
    "score": 20511,
    "name": "Ahapi"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 20066,
    "name": "Thibz"
   },
   {
-   "place": 17,
+   "place": 19,
+   "score": 19533,
+   "name": "schiz87"
+  },
+  {
+   "place": 20,
    "score": 19070,
    "name": "penguin_panguin"
   },
   {
-   "place": 18,
+   "place": 21,
+   "score": 19068,
+   "name": "KoniBobriK"
+  },
+  {
+   "place": 22,
    "score": 19052,
    "name": "romantiqueamour01"
   },
   {
-   "place": 19,
+   "place": 23,
    "score": 18980,
    "name": "dai19kura75"
   },
   {
-   "place": 20,
+   "place": 24,
    "score": 18683,
    "name": "Unemployed duke"
   },
   {
-   "place": 21,
+   "place": 25,
    "score": 18192,
    "name": "Yotaro"
   },
   {
-   "place": 22,
+   "place": 26,
    "score": 18140,
    "name": "dicker84"
   },
   {
-   "place": 23,
-   "score": 16874,
-   "name": "schiz87"
-  },
-  {
-   "place": 24,
+   "place": 27,
    "score": 15920,
    "name": "yuk"
   },
   {
-   "place": 25,
+   "place": 28,
    "score": 15699,
    "name": "Matty0716"
   },
   {
-   "place": 26,
+   "place": 29,
    "score": 15036,
    "name": "pinkuooo"
   },
   {
-   "place": 27,
+   "place": 30,
    "score": 14771,
    "name": "CandiedMango"
   },
   {
-   "place": 28,
+   "place": 31,
    "score": 13775,
    "name": "effrit"
   },
   {
-   "place": 29,
+   "place": 32,
    "score": 12622,
    "name": "sealink66"
   },
   {
-   "place": 30,
+   "place": 33,
    "score": 10041,
    "name": "The Haunted"
   },
   {
-   "place": 31,
+   "place": 34,
    "score": 6564,
    "name": "soulrend"
   },
   {
-   "place": 32,
-   "score": 5825,
-   "name": "MiWho"
-  },
-  {
-   "place": 33,
-   "score": 5528,
-   "name": "dgdg3302"
-  },
-  {
-   "place": 34,
-   "score": 5427,
-   "name": "Melancholic_Kun"
-  },
-  {
    "place": 35,
-   "score": 4964,
+   "score": 5970,
    "name": "jlb.bourdeau"
   },
   {
    "place": 36,
+   "score": 5825,
+   "name": "MiWho"
+  },
+  {
+   "place": 37,
+   "score": 5528,
+   "name": "dgdg3302"
+  },
+  {
+   "place": 38,
+   "score": 5427,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 39,
+   "score": 4095,
+   "name": "MitterMak"
+  },
+  {
+   "place": 40,
+   "score": 4083,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 41,
+   "score": 3836,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 42,
    "score": 2934,
    "name": "Jorgealbores4"
   },
   {
-   "place": 37,
+   "place": 43,
+   "score": 2838,
+   "name": "Blackrovert"
+  },
+  {
+   "place": 44,
+   "score": 2667,
+   "name": "dwarf84"
+  },
+  {
+   "place": 45,
    "score": 2552,
    "name": "Floppa"
   },
   {
-   "place": 38,
+   "place": 46,
+   "score": 2454,
+   "name": "funahky0072"
+  },
+  {
+   "place": 47,
    "score": 2141,
    "name": "bxdfr"
   },
   {
-   "place": 39,
+   "place": 48,
    "score": 2106,
    "name": "Xanatos"
   },
   {
-   "place": 40,
+   "place": 49,
    "score": 1961,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 41,
-   "score": 1883,
-   "name": "MitterMak"
-  },
-  {
-   "place": 42,
+   "place": 50,
    "score": 1845,
    "name": "crossingham"
-  },
-  {
-   "place": 43,
-   "score": 1844,
-   "name": "Fusefire Lesvest"
-  },
-  {
-   "place": 44,
-   "score": 1727,
-   "name": "kaede5244"
-  },
-  {
-   "place": 45,
-   "score": 1700,
-   "name": "zx3"
-  },
-  {
-   "place": 46,
-   "score": 1539,
-   "name": "Grolardon"
-  },
-  {
-   "place": 47,
-   "score": 1455,
-   "name": "Zasekamoz"
-  },
-  {
-   "place": 48,
-   "score": 1313,
-   "name": "frnk"
-  },
-  {
-   "place": 49,
-   "score": 950,
-   "name": "Beavis"
   }
  ]
 }

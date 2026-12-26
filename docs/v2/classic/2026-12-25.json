@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-26T16:13:49+00:00",
+ "updatedUtc": "2026-12-26T20:45:57+00:00",
  "players": 64,
  "modifier": "No modifier",
  "top": [
@@ -38,93 +38,93 @@
   },
   {
    "place": 7,
+   "score": 21878,
+   "name": "Snafu"
+  },
+  {
+   "place": 8,
    "score": 21629,
    "name": "Slightly Toasted"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 21620,
    "name": "Jozzy"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 19407,
    "name": "dagumym"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 19325,
    "name": "romantiqueamour01"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 18630,
    "name": "yuk"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 17115,
    "name": "Undead"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 17091,
    "name": "Zasekamoz"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 17019,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 17004,
    "name": "Brutus"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 16743,
    "name": "Дед"
   },
   {
-   "place": 17,
+   "place": 18,
    "score": 16632,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 18,
+   "place": 19,
    "score": 16521,
    "name": "Matya♿"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 15663,
    "name": "frnk"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 15366,
    "name": "fixit"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 15354,
    "name": "dsbdn4"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 14292,
    "name": "Azula"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 13142,
    "name": "effrit"
-  },
-  {
-   "place": 24,
-   "score": 13027,
-   "name": "Snafu"
   },
   {
    "place": 25,
