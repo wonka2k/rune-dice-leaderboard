@@ -1,8 +1,8 @@
 {
  "kind": "adventure",
  "period": "2026-12-24",
- "final": false,
- "updatedUtc": "2026-12-25T22:44:08+00:00",
+ "final": true,
+ "updatedUtc": "2026-12-26T02:53:26+00:00",
  "players": 101,
  "modifier": "No modifier",
  "top": [

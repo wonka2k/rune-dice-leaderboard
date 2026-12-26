@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-25T22:44:08+00:00",
- "players": 60,
+ "updatedUtc": "2026-12-26T02:53:26+00:00",
+ "players": 64,
  "modifier": "No modifier",
  "top": [
   {
@@ -203,58 +203,58 @@
   },
   {
    "place": 40,
+   "score": 4632,
+   "name": "ReLive"
+  },
+  {
+   "place": 41,
    "score": 4622,
    "name": "Leviadon"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 4454,
    "name": "DaKoot"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 4160,
    "name": "Aclira"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 3776,
    "name": "FearLesS"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 3563,
    "name": "kindair"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 3201,
    "name": "Dingus"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 3039,
    "name": "Lankywanky"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 2783,
    "name": "dai19kura75"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 2577,
    "name": "soulrend"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 2531,
    "name": "GumboVariations"
-  },
-  {
-   "place": 50,
-   "score": 2268,
-   "name": "jlb.bourdeau"
   }
  ]
 }

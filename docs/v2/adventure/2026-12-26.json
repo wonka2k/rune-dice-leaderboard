@@ -1,0 +1,90 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-26",
+ "final": false,
+ "updatedUtc": "2026-12-26T02:53:26+00:00",
+ "players": 16,
+ "modifier": "Trickster Run",
+ "top": [
+  {
+   "place": 1,
+   "score": 4887,
+   "name": "omberzombie"
+  },
+  {
+   "place": 2,
+   "score": 3554,
+   "name": "numasan"
+  },
+  {
+   "place": 3,
+   "score": 3372,
+   "name": "yuk"
+  },
+  {
+   "place": 4,
+   "score": 2985,
+   "name": "ReLive"
+  },
+  {
+   "place": 5,
+   "score": 2795,
+   "name": "Rocketboy1313"
+  },
+  {
+   "place": 6,
+   "score": 2720,
+   "name": "Yotaro"
+  },
+  {
+   "place": 7,
+   "score": 2622,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 8,
+   "score": 2555,
+   "name": "soulrend"
+  },
+  {
+   "place": 9,
+   "score": 2250,
+   "name": "zx3"
+  },
+  {
+   "place": 10,
+   "score": 2124,
+   "name": "Tonan"
+  },
+  {
+   "place": 11,
+   "score": 1602,
+   "name": "deroan"
+  },
+  {
+   "place": 12,
+   "score": 1185,
+   "name": "Nugget"
+  },
+  {
+   "place": 13,
+   "score": 1029,
+   "name": "Beavis"
+  },
+  {
+   "place": 14,
+   "score": 965,
+   "name": "GalaktycznyQtas!"
+  },
+  {
+   "place": 15,
+   "score": 623,
+   "name": "AugustWst"
+  },
+  {
+   "place": 16,
+   "score": 389,
+   "name": "Sirius"
+  }
+ ]
+}

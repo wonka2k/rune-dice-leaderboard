@@ -1,0 +1,85 @@
+{
+ "kind": "classic",
+ "period": "2026-12-26",
+ "final": false,
+ "updatedUtc": "2026-12-26T02:53:26+00:00",
+ "players": 15,
+ "modifier": "No Runes",
+ "top": [
+  {
+   "place": 1,
+   "score": 31502,
+   "name": "FearLesS"
+  },
+  {
+   "place": 2,
+   "score": 26487,
+   "name": "Дед"
+  },
+  {
+   "place": 3,
+   "score": 24104,
+   "name": "Tonan"
+  },
+  {
+   "place": 4,
+   "score": 18683,
+   "name": "Unemployed duke"
+  },
+  {
+   "place": 5,
+   "score": 15920,
+   "name": "yuk"
+  },
+  {
+   "place": 6,
+   "score": 14771,
+   "name": "CandiedMango"
+  },
+  {
+   "place": 7,
+   "score": 2106,
+   "name": "Xanatos"
+  },
+  {
+   "place": 8,
+   "score": 1883,
+   "name": "MitterMak"
+  },
+  {
+   "place": 9,
+   "score": 1845,
+   "name": "crossingham"
+  },
+  {
+   "place": 10,
+   "score": 1844,
+   "name": "Fusefire Lesvest"
+  },
+  {
+   "place": 11,
+   "score": 1727,
+   "name": "kaede5244"
+  },
+  {
+   "place": 12,
+   "score": 1700,
+   "name": "zx3"
+  },
+  {
+   "place": 13,
+   "score": 1610,
+   "name": "Yotaro"
+  },
+  {
+   "place": 14,
+   "score": 1455,
+   "name": "Zasekamoz"
+  },
+  {
+   "place": 15,
+   "score": 950,
+   "name": "Beavis"
+  }
+ ]
+}

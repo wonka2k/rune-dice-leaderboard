@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-25T22:44:08+00:00",
- "players": 105,
+ "updatedUtc": "2026-12-26T02:53:26+00:00",
+ "players": 113,
  "modifier": "Rookie",
  "top": [
   {
@@ -133,128 +133,128 @@
   },
   {
    "place": 26,
+   "score": 3386,
+   "name": "Dingus"
+  },
+  {
+   "place": 27,
    "score": 3336,
    "name": "Anna"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 3251,
    "name": "schiz87"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 3198,
    "name": "harmlessmostly"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 3186,
    "name": "Lease"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 3167,
    "name": "Undead"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 3149,
    "name": "effrit"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 3140,
    "name": "harald"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 3090,
    "name": "kaede5244"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 3089,
    "name": "bichler70"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 3072,
    "name": "damaton76"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 3069,
    "name": "Draghmar 🐲"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 3059,
    "name": "MrKarate_11"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 3053,
    "name": "Thurny007"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 3018,
    "name": "其晟"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 3003,
    "name": "Finbey"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 2972,
    "name": "Kantholz"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 2912,
    "name": "pinkuooo"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 2900,
    "name": "soulrend"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 2874,
    "name": "Thunderscrub"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 2852,
    "name": "nicolas.jauquier"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 2841,
    "name": "Jan Michael Vincent"
   },
   {
-   "place": 47,
+   "place": 48,
+   "score": 2834,
+   "name": "CRAB"
+  },
+  {
+   "place": 49,
    "score": 2820,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 48,
+   "place": 50,
    "score": 2811,
    "name": "brokenGPS"
-  },
-  {
-   "place": 49,
-   "score": 2789,
-   "name": "Bluekiwi"
-  },
-  {
-   "place": 50,
-   "score": 2781,
-   "name": "Brightstorm Rising"
   }
  ]
 }
