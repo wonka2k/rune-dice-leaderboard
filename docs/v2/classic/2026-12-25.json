@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-25",
  "final": false,
- "updatedUtc": "2026-12-26T02:53:26+00:00",
+ "updatedUtc": "2026-12-26T09:42:48+00:00",
  "players": 64,
  "modifier": "No modifier",
  "top": [
@@ -178,18 +178,18 @@
   },
   {
    "place": 35,
+   "score": 7131,
+   "name": "KoniBobriK"
+  },
+  {
+   "place": 36,
    "score": 7035,
    "name": "numasan"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 6675,
    "name": "Lease"
-  },
-  {
-   "place": 37,
-   "score": 6267,
-   "name": "KoniBobriK"
   },
   {
    "place": 38,

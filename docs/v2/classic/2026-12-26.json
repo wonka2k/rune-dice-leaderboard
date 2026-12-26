@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-26",
  "final": false,
- "updatedUtc": "2026-12-26T02:53:26+00:00",
- "players": 15,
+ "updatedUtc": "2026-12-26T09:42:48+00:00",
+ "players": 27,
  "modifier": "No Runes",
  "top": [
   {
@@ -18,66 +18,126 @@
   },
   {
    "place": 3,
+   "score": 26130,
+   "name": "kosmos-s"
+  },
+  {
+   "place": 4,
+   "score": 24936,
+   "name": "thor"
+  },
+  {
+   "place": 5,
    "score": 24104,
    "name": "Tonan"
   },
   {
-   "place": 4,
+   "place": 6,
+   "score": 22113,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 7,
+   "score": 22014,
+   "name": "numasan"
+  },
+  {
+   "place": 8,
+   "score": 20511,
+   "name": "Ahapi"
+  },
+  {
+   "place": 9,
    "score": 18683,
    "name": "Unemployed duke"
   },
   {
-   "place": 5,
+   "place": 10,
+   "score": 18192,
+   "name": "Yotaro"
+  },
+  {
+   "place": 11,
    "score": 15920,
    "name": "yuk"
   },
   {
-   "place": 6,
+   "place": 12,
+   "score": 15699,
+   "name": "Matty0716"
+  },
+  {
+   "place": 13,
    "score": 14771,
    "name": "CandiedMango"
   },
   {
-   "place": 7,
+   "place": 14,
+   "score": 13775,
+   "name": "effrit"
+  },
+  {
+   "place": 15,
+   "score": 10041,
+   "name": "The Haunted"
+  },
+  {
+   "place": 16,
+   "score": 6564,
+   "name": "soulrend"
+  },
+  {
+   "place": 17,
+   "score": 5528,
+   "name": "dgdg3302"
+  },
+  {
+   "place": 18,
+   "score": 2552,
+   "name": "Floppa"
+  },
+  {
+   "place": 19,
+   "score": 2141,
+   "name": "bxdfr"
+  },
+  {
+   "place": 20,
    "score": 2106,
    "name": "Xanatos"
   },
   {
-   "place": 8,
+   "place": 21,
    "score": 1883,
    "name": "MitterMak"
   },
   {
-   "place": 9,
+   "place": 22,
    "score": 1845,
    "name": "crossingham"
   },
   {
-   "place": 10,
+   "place": 23,
    "score": 1844,
    "name": "Fusefire Lesvest"
   },
   {
-   "place": 11,
+   "place": 24,
    "score": 1727,
    "name": "kaede5244"
   },
   {
-   "place": 12,
+   "place": 25,
    "score": 1700,
    "name": "zx3"
   },
   {
-   "place": 13,
-   "score": 1610,
-   "name": "Yotaro"
-  },
-  {
-   "place": 14,
+   "place": 26,
    "score": 1455,
    "name": "Zasekamoz"
   },
   {
-   "place": 15,
+   "place": 27,
    "score": 950,
    "name": "Beavis"
   }
