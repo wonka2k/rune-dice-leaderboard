@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-26",
  "final": false,
- "updatedUtc": "2026-12-27T07:00:13+00:00",
+ "updatedUtc": "2026-12-27T14:24:31+00:00",
  "players": 71,
  "modifier": "No Runes",
  "top": [
@@ -228,33 +228,33 @@
   },
   {
    "place": 45,
+   "score": 8351,
+   "name": "Xanatos"
+  },
+  {
+   "place": 46,
    "score": 7416,
    "name": "Domsie"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 6564,
    "name": "soulrend"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 6483,
    "name": "sildfoxlol"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 5970,
    "name": "jlb.bourdeau"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 5825,
    "name": "MiWho"
-  },
-  {
-   "place": 50,
-   "score": 5528,
-   "name": "dgdg3302"
   }
  ]
 }

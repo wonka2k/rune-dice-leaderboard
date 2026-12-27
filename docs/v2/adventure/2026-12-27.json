@@ -2,169 +2,259 @@
  "kind": "adventure",
  "period": "2026-12-27",
  "final": false,
- "updatedUtc": "2026-12-27T07:00:13+00:00",
- "players": 32,
+ "updatedUtc": "2026-12-27T14:24:31+00:00",
+ "players": 60,
  "modifier": "Mighty Bosses",
  "top": [
   {
    "place": 1,
+   "score": 22589,
+   "name": "Lucyans"
+  },
+  {
+   "place": 2,
+   "score": 12468,
+   "name": "Isralizer"
+  },
+  {
+   "place": 3,
+   "score": 10785,
+   "name": "bichler70"
+  },
+  {
+   "place": 4,
    "score": 10682,
    "name": "thor"
   },
   {
-   "place": 2,
+   "place": 5,
    "score": 10368,
    "name": "NightMonkey"
   },
   {
-   "place": 3,
+   "place": 6,
+   "score": 10353,
+   "name": "JimmeN"
+  },
+  {
+   "place": 7,
    "score": 10262,
    "name": "meow"
   },
   {
-   "place": 4,
+   "place": 8,
    "score": 9371,
    "name": "imsobad"
   },
   {
-   "place": 5,
+   "place": 9,
    "score": 8889,
    "name": "🤘"
   },
   {
-   "place": 6,
+   "place": 10,
+   "score": 8831,
+   "name": "FearLesS"
+  },
+  {
+   "place": 11,
+   "score": 8670,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 12,
    "score": 8462,
    "name": "donutman"
   },
   {
-   "place": 7,
+   "place": 13,
    "score": 8405,
    "name": "Wooster"
   },
   {
-   "place": 8,
+   "place": 14,
+   "score": 8238,
+   "name": "Thurny007"
+  },
+  {
+   "place": 15,
    "score": 8000,
    "name": "soulrend"
   },
   {
-   "place": 9,
+   "place": 16,
+   "score": 7856,
+   "name": "Lapisaurus"
+  },
+  {
+   "place": 17,
    "score": 7721,
    "name": "w i n d u u f m"
   },
   {
-   "place": 10,
+   "place": 18,
    "score": 7701,
    "name": "yuk"
   },
   {
-   "place": 11,
+   "place": 19,
+   "score": 7452,
+   "name": "Libra89x"
+  },
+  {
+   "place": 20,
+   "score": 7239,
+   "name": "tyrant666"
+  },
+  {
+   "place": 21,
    "score": 6813,
    "name": "Nugget"
   },
   {
-   "place": 12,
+   "place": 22,
    "score": 6590,
    "name": "effrit"
   },
   {
-   "place": 13,
-   "score": 6522,
-   "name": "BlaZz<3R"
-  },
-  {
-   "place": 14,
+   "place": 23,
    "score": 6189,
    "name": "Beavis"
   },
   {
-   "place": 15,
+   "place": 24,
+   "score": 5313,
+   "name": "QR7"
+  },
+  {
+   "place": 25,
+   "score": 5210,
+   "name": "mitchbankert"
+  },
+  {
+   "place": 26,
    "score": 5042,
    "name": "Tofucat"
   },
   {
-   "place": 16,
+   "place": 27,
    "score": 4824,
    "name": "Domsie"
   },
   {
-   "place": 17,
-   "score": 3468,
-   "name": "Thurny007"
+   "place": 28,
+   "score": 4800,
+   "name": "chs702951"
   },
   {
-   "place": 18,
+   "place": 29,
+   "score": 3890,
+   "name": "For the Democracy"
+  },
+  {
+   "place": 30,
+   "score": 3500,
+   "name": "Brutus"
+  },
+  {
+   "place": 31,
    "score": 3377,
    "name": "omberzombie"
   },
   {
-   "place": 19,
+   "place": 32,
    "score": 3056,
    "name": "GumboVariations"
   },
   {
-   "place": 20,
+   "place": 33,
+   "score": 2721,
+   "name": "SleepySoprano"
+  },
+  {
+   "place": 34,
    "score": 2693,
    "name": "peckr52"
   },
   {
-   "place": 21,
+   "place": 35,
    "score": 2573,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 22,
+   "place": 36,
+   "score": 2343,
+   "name": "ateichert"
+  },
+  {
+   "place": 37,
+   "score": 2304,
+   "name": "Thunderscrub"
+  },
+  {
+   "place": 38,
    "score": 2232,
    "name": "kami_no_michi"
   },
   {
-   "place": 23,
+   "place": 39,
+   "score": 2178,
+   "name": "pritstift"
+  },
+  {
+   "place": 40,
    "score": 1725,
    "name": "sinnergonetohell"
   },
   {
-   "place": 24,
+   "place": 41,
+   "score": 1658,
+   "name": "robotisuni"
+  },
+  {
+   "place": 42,
    "score": 1490,
    "name": "Wakami_hiro"
   },
   {
-   "place": 25,
+   "place": 43,
    "score": 1466,
    "name": "ymmmymasam"
   },
   {
-   "place": 26,
+   "place": 44,
+   "score": 1419,
+   "name": "貢wow湯"
+  },
+  {
+   "place": 45,
+   "score": 1265,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 46,
    "score": 1250,
    "name": "gcillo"
   },
   {
-   "place": 27,
+   "place": 47,
+   "score": 1184,
+   "name": "dsbdn4"
+  },
+  {
+   "place": 48,
    "score": 1131,
    "name": "sildfoxlol"
   },
   {
-   "place": 28,
-   "score": 1052,
-   "name": "Dansen"
+   "place": 49,
+   "score": 1116,
+   "name": "bxdfr"
   },
   {
-   "place": 29,
-   "score": 995,
-   "name": "zx3"
-  },
-  {
-   "place": 30,
-   "score": 684,
-   "name": "蓦辰."
-  },
-  {
-   "place": 31,
-   "score": 539,
-   "name": "ronaldpwade"
-  },
-  {
-   "place": 32,
-   "score": 516,
-   "name": "Cat_pancake"
+   "place": 50,
+   "score": 1092,
+   "name": "Ryuka"
   }
  ]
 }
