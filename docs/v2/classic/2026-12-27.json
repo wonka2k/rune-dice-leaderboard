@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-27",
  "final": false,
- "updatedUtc": "2026-12-27T22:37:14+00:00",
- "players": 72,
+ "updatedUtc": "2026-12-27T23:41:08+00:00",
+ "players": 74,
  "modifier": "Rich Baron",
  "top": [
   {
@@ -198,63 +198,63 @@
   },
   {
    "place": 39,
+   "score": 11385,
+   "name": "Confusedsobing"
+  },
+  {
+   "place": 40,
    "score": 11381,
    "name": "frnk"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 11280,
    "name": "schiz87"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 11213,
    "name": "CRAB"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 11210,
    "name": "Kepslok"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 11124,
    "name": "Lease"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 11058,
    "name": "Дед"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 10860,
    "name": "lautinho"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 10860,
    "name": "Xanatos"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 10739,
    "name": "KoniBobriK"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 10457,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 10244,
    "name": "effrit"
-  },
-  {
-   "place": 50,
-   "score": 9944,
-   "name": "Senpai"
   }
  ]
 }
