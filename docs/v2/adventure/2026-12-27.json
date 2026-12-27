@@ -1,0 +1,25 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-27",
+ "final": false,
+ "updatedUtc": "2026-12-27T00:33:31+00:00",
+ "players": 3,
+ "modifier": "Mighty Bosses",
+ "top": [
+  {
+   "place": 1,
+   "score": 7721,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 2,
+   "score": 1131,
+   "name": "sildfoxlol"
+  },
+  {
+   "place": 3,
+   "score": 539,
+   "name": "ronaldpwade"
+  }
+ ]
+}

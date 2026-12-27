@@ -2,259 +2,259 @@
  "kind": "classic",
  "period": "2026-12-26",
  "final": false,
- "updatedUtc": "2026-12-26T20:45:57+00:00",
- "players": 59,
+ "updatedUtc": "2026-12-27T00:33:31+00:00",
+ "players": 71,
  "modifier": "No Runes",
  "top": [
   {
    "place": 1,
+   "score": 36336,
+   "name": "Brutus"
+  },
+  {
+   "place": 2,
+   "score": 31661,
+   "name": "🤘"
+  },
+  {
+   "place": 3,
    "score": 31502,
    "name": "FearLesS"
   },
   {
-   "place": 2,
+   "place": 4,
    "score": 28602,
    "name": "gcillo"
   },
   {
-   "place": 3,
+   "place": 5,
    "score": 28401,
    "name": "Guilhão"
   },
   {
-   "place": 4,
+   "place": 6,
    "score": 28100,
    "name": "Jozzy"
   },
   {
-   "place": 5,
+   "place": 7,
    "score": 27497,
    "name": "Noname"
   },
   {
-   "place": 6,
+   "place": 8,
+   "score": 27159,
+   "name": "cwbear2"
+  },
+  {
+   "place": 9,
    "score": 27048,
    "name": "Lucyans"
   },
   {
-   "place": 7,
+   "place": 10,
    "score": 26487,
    "name": "Дед"
   },
   {
-   "place": 8,
+   "place": 11,
    "score": 26130,
    "name": "kosmos-s"
   },
   {
-   "place": 9,
+   "place": 12,
    "score": 26015,
    "name": "Snafu"
   },
   {
-   "place": 10,
+   "place": 13,
    "score": 24936,
    "name": "thor"
   },
   {
-   "place": 11,
+   "place": 14,
    "score": 24104,
    "name": "Tonan"
   },
   {
-   "place": 12,
+   "place": 15,
+   "score": 23553,
+   "name": "funahky0072"
+  },
+  {
+   "place": 16,
    "score": 22307,
    "name": "dJ"
   },
   {
-   "place": 13,
+   "place": 17,
+   "score": 22113,
+   "name": "Ascent"
+  },
+  {
+   "place": 18,
    "score": 22113,
    "name": "GumboVariations"
   },
   {
-   "place": 14,
+   "place": 19,
    "score": 22014,
    "name": "numasan"
   },
   {
-   "place": 15,
+   "place": 20,
    "score": 21554,
    "name": "Chestercheater"
   },
   {
-   "place": 16,
+   "place": 21,
    "score": 21150,
    "name": "floremodt"
   },
   {
-   "place": 17,
+   "place": 22,
+   "score": 21038,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 23,
+   "score": 20846,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 24,
    "score": 20511,
    "name": "Ahapi"
   },
   {
-   "place": 18,
+   "place": 25,
    "score": 20066,
    "name": "Thibz"
   },
   {
-   "place": 19,
+   "place": 26,
    "score": 19533,
    "name": "schiz87"
   },
   {
-   "place": 20,
+   "place": 27,
+   "score": 19289,
+   "name": "lautinho"
+  },
+  {
+   "place": 28,
    "score": 19070,
    "name": "penguin_panguin"
   },
   {
-   "place": 21,
+   "place": 29,
    "score": 19068,
    "name": "KoniBobriK"
   },
   {
-   "place": 22,
+   "place": 30,
    "score": 19052,
    "name": "romantiqueamour01"
   },
   {
-   "place": 23,
+   "place": 31,
    "score": 18980,
    "name": "dai19kura75"
   },
   {
-   "place": 24,
+   "place": 32,
    "score": 18683,
    "name": "Unemployed duke"
   },
   {
-   "place": 25,
+   "place": 33,
+   "score": 18368,
+   "name": "Astolzinho"
+  },
+  {
+   "place": 34,
    "score": 18192,
    "name": "Yotaro"
   },
   {
-   "place": 26,
+   "place": 35,
    "score": 18140,
    "name": "dicker84"
   },
   {
-   "place": 27,
+   "place": 36,
+   "score": 16499,
+   "name": "Goblin"
+  },
+  {
+   "place": 37,
    "score": 15920,
    "name": "yuk"
   },
   {
-   "place": 28,
+   "place": 38,
    "score": 15699,
    "name": "Matty0716"
   },
   {
-   "place": 29,
+   "place": 39,
    "score": 15036,
    "name": "pinkuooo"
   },
   {
-   "place": 30,
+   "place": 40,
    "score": 14771,
    "name": "CandiedMango"
   },
   {
-   "place": 31,
+   "place": 41,
    "score": 13775,
    "name": "effrit"
   },
   {
-   "place": 32,
+   "place": 42,
+   "score": 12920,
+   "name": "Confusedsobing"
+  },
+  {
+   "place": 43,
    "score": 12622,
    "name": "sealink66"
   },
   {
-   "place": 33,
+   "place": 44,
    "score": 10041,
    "name": "The Haunted"
   },
   {
-   "place": 34,
+   "place": 45,
+   "score": 7416,
+   "name": "Domsie"
+  },
+  {
+   "place": 46,
    "score": 6564,
    "name": "soulrend"
   },
   {
-   "place": 35,
+   "place": 47,
+   "score": 6483,
+   "name": "sildfoxlol"
+  },
+  {
+   "place": 48,
    "score": 5970,
    "name": "jlb.bourdeau"
   },
   {
-   "place": 36,
+   "place": 49,
    "score": 5825,
    "name": "MiWho"
   },
   {
-   "place": 37,
+   "place": 50,
    "score": 5528,
    "name": "dgdg3302"
-  },
-  {
-   "place": 38,
-   "score": 5427,
-   "name": "Melancholic_Kun"
-  },
-  {
-   "place": 39,
-   "score": 4095,
-   "name": "MitterMak"
-  },
-  {
-   "place": 40,
-   "score": 4083,
-   "name": "w i n d u u f m"
-  },
-  {
-   "place": 41,
-   "score": 3836,
-   "name": "Concrete_Pete"
-  },
-  {
-   "place": 42,
-   "score": 2934,
-   "name": "Jorgealbores4"
-  },
-  {
-   "place": 43,
-   "score": 2838,
-   "name": "Blackrovert"
-  },
-  {
-   "place": 44,
-   "score": 2667,
-   "name": "dwarf84"
-  },
-  {
-   "place": 45,
-   "score": 2552,
-   "name": "Floppa"
-  },
-  {
-   "place": 46,
-   "score": 2454,
-   "name": "funahky0072"
-  },
-  {
-   "place": 47,
-   "score": 2141,
-   "name": "bxdfr"
-  },
-  {
-   "place": 48,
-   "score": 2106,
-   "name": "Xanatos"
-  },
-  {
-   "place": 49,
-   "score": 1961,
-   "name": "=7Cav=SPC.Otter.D"
-  },
-  {
-   "place": 50,
-   "score": 1845,
-   "name": "crossingham"
   }
  ]
 }
