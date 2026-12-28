@@ -2,129 +2,259 @@
  "kind": "classic",
  "period": "2026-12-28",
  "final": false,
- "updatedUtc": "2026-12-28T05:58:07+00:00",
- "players": 24,
+ "updatedUtc": "2026-12-28T16:16:34+00:00",
+ "players": 51,
  "modifier": "No modifier",
  "top": [
   {
    "place": 1,
+   "score": 29420,
+   "name": "prostofilat"
+  },
+  {
+   "place": 2,
+   "score": 22631,
+   "name": "Concrete_Pete"
+  },
+  {
+   "place": 3,
    "score": 21627,
    "name": "FearLesS"
   },
   {
-   "place": 2,
+   "place": 4,
    "score": 19395,
    "name": "thor"
   },
   {
-   "place": 3,
+   "place": 5,
+   "score": 19325,
+   "name": "dagumym"
+  },
+  {
+   "place": 6,
    "score": 19199,
    "name": "dicker84"
   },
   {
-   "place": 4,
+   "place": 7,
+   "score": 18473,
+   "name": "yuk"
+  },
+  {
+   "place": 8,
    "score": 18258,
    "name": "MitterMak"
   },
   {
-   "place": 5,
+   "place": 9,
+   "score": 17009,
+   "name": "QR7"
+  },
+  {
+   "place": 10,
+   "score": 16874,
+   "name": "funahky0072"
+  },
+  {
+   "place": 11,
+   "score": 16760,
+   "name": "Azula"
+  },
+  {
+   "place": 12,
    "score": 16655,
    "name": "Дед"
   },
   {
-   "place": 6,
+   "place": 13,
    "score": 16634,
    "name": "Tonan"
   },
   {
-   "place": 7,
+   "place": 14,
    "score": 16337,
    "name": "BlaZz<3R"
   },
   {
-   "place": 8,
+   "place": 15,
+   "score": 16085,
+   "name": "esinel"
+  },
+  {
+   "place": 16,
+   "score": 15948,
+   "name": "pritstift"
+  },
+  {
+   "place": 17,
    "score": 15604,
    "name": "Snafu"
   },
   {
-   "place": 9,
+   "place": 18,
    "score": 15572,
    "name": "Ahapi"
   },
   {
-   "place": 10,
+   "place": 19,
+   "score": 15470,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 20,
+   "score": 15408,
+   "name": "DI-BOONG"
+  },
+  {
+   "place": 21,
    "score": 15365,
    "name": "H-e, 3 Fusion"
   },
   {
-   "place": 11,
-   "score": 14799,
+   "place": 22,
+   "score": 15206,
    "name": "lautinho"
   },
   {
-   "place": 12,
+   "place": 23,
+   "score": 15182,
+   "name": "Xanatos"
+  },
+  {
+   "place": 24,
+   "score": 15134,
+   "name": "CSn| KngScottieV"
+  },
+  {
+   "place": 25,
+   "score": 15116,
+   "name": "Aclira"
+  },
+  {
+   "place": 26,
    "score": 14679,
    "name": "The Haunted"
   },
   {
-   "place": 13,
+   "place": 27,
    "score": 14537,
    "name": "ReLive"
   },
   {
-   "place": 14,
+   "place": 28,
    "score": 12588,
    "name": "DaKoot"
   },
   {
-   "place": 15,
+   "place": 29,
+   "score": 12485,
+   "name": "Lease"
+  },
+  {
+   "place": 30,
+   "score": 12435,
+   "name": "floremodt"
+  },
+  {
+   "place": 31,
    "score": 12347,
    "name": "M@niac"
   },
   {
-   "place": 16,
+   "place": 32,
+   "score": 12315,
+   "name": "sealink66"
+  },
+  {
+   "place": 33,
+   "score": 11574,
+   "name": "Leviadon"
+  },
+  {
+   "place": 34,
    "score": 11537,
    "name": "effrit"
   },
   {
-   "place": 17,
+   "place": 35,
    "score": 11091,
    "name": "Yotaro"
   },
   {
-   "place": 18,
+   "place": 36,
    "score": 10355,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 19,
+   "place": 37,
+   "score": 9728,
+   "name": "stillio33"
+  },
+  {
+   "place": 38,
    "score": 9644,
    "name": "JoVY"
   },
   {
-   "place": 20,
+   "place": 39,
    "score": 8724,
    "name": "Matty0716"
   },
   {
-   "place": 21,
+   "place": 40,
+   "score": 8612,
+   "name": "Hitori"
+  },
+  {
+   "place": 41,
    "score": 6000,
    "name": "Thurny007"
   },
   {
-   "place": 22,
+   "place": 42,
    "score": 5891,
    "name": "gcillo"
   },
   {
-   "place": 23,
-   "score": 908,
-   "name": "lyduton"
+   "place": 43,
+   "score": 5243,
+   "name": "MiWho"
   },
   {
-   "place": 24,
-   "score": 731,
-   "name": "zombaby"
+   "place": 44,
+   "score": 3060,
+   "name": "texraider"
+  },
+  {
+   "place": 45,
+   "score": 2060,
+   "name": "xilk"
+  },
+  {
+   "place": 46,
+   "score": 2027,
+   "name": "jlb.bourdeau"
+  },
+  {
+   "place": 47,
+   "score": 1892,
+   "name": "dobermad"
+  },
+  {
+   "place": 48,
+   "score": 1430,
+   "name": "tina3284"
+  },
+  {
+   "place": 49,
+   "score": 1139,
+   "name": "greg.saunders"
+  },
+  {
+   "place": 50,
+   "score": 908,
+   "name": "lyduton"
   }
  ]
 }
