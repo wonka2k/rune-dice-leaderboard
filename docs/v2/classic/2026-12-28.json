@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-28",
  "final": false,
- "updatedUtc": "2026-12-28T04:38:22+00:00",
- "players": 19,
+ "updatedUtc": "2026-12-28T05:58:07+00:00",
+ "players": 24,
  "modifier": "No modifier",
  "top": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "place": 4,
-   "score": 18197,
+   "score": 18258,
    "name": "MitterMak"
   },
   {
@@ -38,68 +38,93 @@
   },
   {
    "place": 7,
+   "score": 16337,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 8,
    "score": 15604,
    "name": "Snafu"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 15572,
    "name": "Ahapi"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 15365,
    "name": "H-e, 3 Fusion"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 14799,
    "name": "lautinho"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 14679,
    "name": "The Haunted"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 14537,
    "name": "ReLive"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 12588,
    "name": "DaKoot"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 12347,
    "name": "M@niac"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 11537,
    "name": "effrit"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 11091,
    "name": "Yotaro"
   },
   {
-   "place": 17,
+   "place": 18,
+   "score": 10355,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 19,
    "score": 9644,
    "name": "JoVY"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 8724,
    "name": "Matty0716"
   },
   {
-   "place": 19,
+   "place": 21,
+   "score": 6000,
+   "name": "Thurny007"
+  },
+  {
+   "place": 22,
+   "score": 5891,
+   "name": "gcillo"
+  },
+  {
+   "place": 23,
    "score": 908,
    "name": "lyduton"
+  },
+  {
+   "place": 24,
+   "score": 731,
+   "name": "zombaby"
   }
  ]
 }
