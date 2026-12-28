@@ -1,0 +1,90 @@
+{
+ "kind": "adventure",
+ "period": "2026-12-28",
+ "final": false,
+ "updatedUtc": "2026-12-28T02:01:57+00:00",
+ "players": 16,
+ "modifier": "Rich Baron",
+ "top": [
+  {
+   "place": 1,
+   "score": 39842,
+   "name": "Lucyans"
+  },
+  {
+   "place": 2,
+   "score": 18453,
+   "name": "ReLive"
+  },
+  {
+   "place": 3,
+   "score": 15948,
+   "name": "Snafu"
+  },
+  {
+   "place": 4,
+   "score": 9957,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 5,
+   "score": 7425,
+   "name": "thor"
+  },
+  {
+   "place": 6,
+   "score": 7418,
+   "name": "DaKoot"
+  },
+  {
+   "place": 7,
+   "score": 7286,
+   "name": "Nugget"
+  },
+  {
+   "place": 8,
+   "score": 7190,
+   "name": "brokenGPS"
+  },
+  {
+   "place": 9,
+   "score": 6482,
+   "name": "effrit"
+  },
+  {
+   "place": 10,
+   "score": 6465,
+   "name": "FearLesS"
+  },
+  {
+   "place": 11,
+   "score": 6233,
+   "name": "Mr. MondayNight"
+  },
+  {
+   "place": 12,
+   "score": 5337,
+   "name": "pzigmant"
+  },
+  {
+   "place": 13,
+   "score": 4373,
+   "name": "JoVY"
+  },
+  {
+   "place": 14,
+   "score": 4149,
+   "name": "M@niac"
+  },
+  {
+   "place": 15,
+   "score": 2904,
+   "name": "THeReYZR"
+  },
+  {
+   "place": 16,
+   "score": 1698,
+   "name": "zombaby"
+  }
+ ]
+}
