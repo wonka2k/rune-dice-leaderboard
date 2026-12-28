@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-28",
  "final": false,
- "updatedUtc": "2026-12-28T02:01:57+00:00",
- "players": 16,
+ "updatedUtc": "2026-12-28T04:38:22+00:00",
+ "players": 27,
  "modifier": "Rich Baron",
  "top": [
   {
@@ -23,66 +23,121 @@
   },
   {
    "place": 4,
-   "score": 9957,
-   "name": "GumboVariations"
+   "score": 13884,
+   "name": "Thurny007"
   },
   {
    "place": 5,
-   "score": 7425,
+   "score": 10311,
    "name": "thor"
   },
   {
    "place": 6,
+   "score": 10070,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 7,
+   "score": 9957,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 8,
+   "score": 7756,
+   "name": "imsobad"
+  },
+  {
+   "place": 9,
    "score": 7418,
    "name": "DaKoot"
   },
   {
-   "place": 7,
+   "place": 10,
    "score": 7286,
    "name": "Nugget"
   },
   {
-   "place": 8,
+   "place": 11,
+   "score": 7200,
+   "name": "yatsu＊"
+  },
+  {
+   "place": 12,
    "score": 7190,
    "name": "brokenGPS"
   },
   {
-   "place": 9,
+   "place": 13,
    "score": 6482,
    "name": "effrit"
   },
   {
-   "place": 10,
+   "place": 14,
    "score": 6465,
    "name": "FearLesS"
   },
   {
-   "place": 11,
+   "place": 15,
+   "score": 6381,
+   "name": "QuiGonGinNJuice"
+  },
+  {
+   "place": 16,
    "score": 6233,
    "name": "Mr. MondayNight"
   },
   {
-   "place": 12,
+   "place": 17,
+   "score": 5444,
+   "name": "yuk"
+  },
+  {
+   "place": 18,
    "score": 5337,
    "name": "pzigmant"
   },
   {
-   "place": 13,
+   "place": 19,
+   "score": 5127,
+   "name": "lyduton"
+  },
+  {
+   "place": 20,
    "score": 4373,
    "name": "JoVY"
   },
   {
-   "place": 14,
+   "place": 21,
    "score": 4149,
    "name": "M@niac"
   },
   {
-   "place": 15,
+   "place": 22,
+   "score": 4100,
+   "name": "Tonan"
+  },
+  {
+   "place": 23,
+   "score": 4092,
+   "name": "LR groooo"
+  },
+  {
+   "place": 24,
+   "score": 3327,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 25,
    "score": 2904,
    "name": "THeReYZR"
   },
   {
-   "place": 16,
+   "place": 26,
+   "score": 2186,
+   "name": "OttoBot"
+  },
+  {
+   "place": 27,
    "score": 1698,
    "name": "zombaby"
   }
