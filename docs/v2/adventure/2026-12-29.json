@@ -2,52 +2,227 @@
  "kind": "adventure",
  "period": "2026-12-29",
  "final": false,
- "updatedUtc": "2026-12-29T00:57:19+00:00",
- "players": 9,
+ "updatedUtc": "2026-12-29T08:06:37+00:00",
+ "players": 44,
  "modifier": "Fragile Hero",
  "top": [
   {
    "place": 1,
+   "score": 9254,
+   "name": "smart.raven"
+  },
+  {
+   "place": 2,
+   "score": 8043,
+   "name": "soulrend"
+  },
+  {
+   "place": 3,
+   "score": 7245,
+   "name": "Libra89x"
+  },
+  {
+   "place": 4,
+   "score": 6567,
+   "name": "imsobad"
+  },
+  {
+   "place": 5,
+   "score": 6306,
+   "name": "Stazz3399"
+  },
+  {
+   "place": 6,
+   "score": 5771,
+   "name": "Sempiturtle"
+  },
+  {
+   "place": 7,
+   "score": 5616,
+   "name": "Trollhugger"
+  },
+  {
+   "place": 8,
+   "score": 5528,
+   "name": "numasan"
+  },
+  {
+   "place": 9,
+   "score": 5508,
+   "name": "donutman"
+  },
+  {
+   "place": 10,
+   "score": 5385,
+   "name": "effrit"
+  },
+  {
+   "place": 11,
+   "score": 5349,
+   "name": "Tehkjel"
+  },
+  {
+   "place": 12,
+   "score": 5328,
+   "name": "THeReYZR"
+  },
+  {
+   "place": 13,
    "score": 5022,
    "name": "yuk"
   },
   {
-   "place": 2,
-   "score": 1572,
-   "name": "numasan"
+   "place": 14,
+   "score": 5010,
+   "name": "shinonome_yui"
   },
   {
-   "place": 3,
-   "score": 1518,
-   "name": "donutman"
+   "place": 15,
+   "score": 4857,
+   "name": "PBP"
   },
   {
-   "place": 4,
-   "score": 1433,
+   "place": 16,
+   "score": 3953,
+   "name": "clumzy_riri"
+  },
+  {
+   "place": 17,
+   "score": 3633,
+   "name": "Blackrovert"
+  },
+  {
+   "place": 18,
+   "score": 3116,
    "name": "Lucyans"
   },
   {
-   "place": 5,
+   "place": 19,
+   "score": 2208,
+   "name": "silicor"
+  },
+  {
+   "place": 20,
+   "score": 1356,
+   "name": "zx3"
+  },
+  {
+   "place": 21,
    "score": 1340,
    "name": "Brutus"
   },
   {
-   "place": 6,
-   "score": 1065,
-   "name": "Trollhugger"
+   "place": 22,
+   "score": 1224,
+   "name": "GumboVariations"
   },
   {
-   "place": 7,
+   "place": 23,
+   "score": 1140,
+   "name": "BlaZz<3R"
+  },
+  {
+   "place": 24,
+   "score": 1131,
+   "name": "thor"
+  },
+  {
+   "place": 25,
+   "score": 1125,
+   "name": "DaKoot"
+  },
+  {
+   "place": 26,
+   "score": 1020,
+   "name": "JoVY"
+  },
+  {
+   "place": 27,
+   "score": 996,
+   "name": "aitorca.89"
+  },
+  {
+   "place": 28,
+   "score": 963,
+   "name": "Burijidah"
+  },
+  {
+   "place": 29,
+   "score": 923,
+   "name": "dinsw98104"
+  },
+  {
+   "place": 30,
+   "score": 917,
+   "name": "Anoderguan"
+  },
+  {
+   "place": 31,
+   "score": 887,
+   "name": "Ago"
+  },
+  {
+   "place": 32,
    "score": 852,
    "name": "Elzybub"
   },
   {
-   "place": 8,
+   "place": 33,
+   "score": 816,
+   "name": "PaRad0x"
+  },
+  {
+   "place": 34,
+   "score": 798,
+   "name": "lyduton"
+  },
+  {
+   "place": 35,
+   "score": 788,
+   "name": "SleepySoprano"
+  },
+  {
+   "place": 36,
+   "score": 707,
+   "name": "A_Echoes"
+  },
+  {
+   "place": 37,
+   "score": 633,
+   "name": "Thano"
+  },
+  {
+   "place": 38,
+   "score": 573,
+   "name": "=7Cav=SPC.Otter.D"
+  },
+  {
+   "place": 39,
+   "score": 557,
+   "name": "Egofry"
+  },
+  {
+   "place": 40,
+   "score": 474,
+   "name": "FearLesS"
+  },
+  {
+   "place": 41,
    "score": 452,
    "name": "Zeafar"
   },
   {
-   "place": 9,
+   "place": 42,
+   "score": 437,
+   "name": "mugnutboy"
+  },
+  {
+   "place": 43,
+   "score": 389,
+   "name": "Kalopeckos"
+  },
+  {
+   "place": 44,
    "score": 380,
    "name": "crossingham"
   }
