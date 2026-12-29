@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-29",
  "final": false,
- "updatedUtc": "2026-12-29T08:06:37+00:00",
- "players": 44,
+ "updatedUtc": "2026-12-29T09:33:14+00:00",
+ "players": 50,
  "modifier": "Fragile Hero",
  "top": [
   {
@@ -23,206 +23,236 @@
   },
   {
    "place": 4,
+   "score": 7139,
+   "name": "dagumym"
+  },
+  {
+   "place": 5,
    "score": 6567,
    "name": "imsobad"
   },
   {
-   "place": 5,
+   "place": 6,
    "score": 6306,
    "name": "Stazz3399"
   },
   {
-   "place": 6,
+   "place": 7,
    "score": 5771,
    "name": "Sempiturtle"
   },
   {
-   "place": 7,
+   "place": 8,
    "score": 5616,
    "name": "Trollhugger"
   },
   {
-   "place": 8,
+   "place": 9,
    "score": 5528,
    "name": "numasan"
   },
   {
-   "place": 9,
+   "place": 10,
    "score": 5508,
    "name": "donutman"
   },
   {
-   "place": 10,
+   "place": 11,
    "score": 5385,
    "name": "effrit"
   },
   {
-   "place": 11,
+   "place": 12,
    "score": 5349,
    "name": "Tehkjel"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 5328,
    "name": "THeReYZR"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 5022,
    "name": "yuk"
   },
   {
-   "place": 14,
+   "place": 15,
    "score": 5010,
    "name": "shinonome_yui"
   },
   {
-   "place": 15,
+   "place": 16,
    "score": 4857,
    "name": "PBP"
   },
   {
-   "place": 16,
+   "place": 17,
    "score": 3953,
    "name": "clumzy_riri"
   },
   {
-   "place": 17,
+   "place": 18,
+   "score": 3903,
+   "name": "bxdfr"
+  },
+  {
+   "place": 19,
    "score": 3633,
    "name": "Blackrovert"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 3116,
    "name": "Lucyans"
   },
   {
-   "place": 19,
+   "place": 21,
    "score": 2208,
    "name": "silicor"
   },
   {
-   "place": 20,
+   "place": 22,
+   "score": 1493,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 23,
    "score": 1356,
    "name": "zx3"
   },
   {
-   "place": 21,
+   "place": 24,
    "score": 1340,
    "name": "Brutus"
   },
   {
-   "place": 22,
+   "place": 25,
+   "score": 1257,
+   "name": "Chekov"
+  },
+  {
+   "place": 26,
    "score": 1224,
    "name": "GumboVariations"
   },
   {
-   "place": 23,
+   "place": 27,
+   "score": 1151,
+   "name": "avmoreno"
+  },
+  {
+   "place": 28,
    "score": 1140,
    "name": "BlaZz<3R"
   },
   {
-   "place": 24,
+   "place": 29,
    "score": 1131,
    "name": "thor"
   },
   {
-   "place": 25,
+   "place": 30,
    "score": 1125,
    "name": "DaKoot"
   },
   {
-   "place": 26,
+   "place": 31,
+   "score": 1103,
+   "name": "bichler70"
+  },
+  {
+   "place": 32,
    "score": 1020,
    "name": "JoVY"
   },
   {
-   "place": 27,
+   "place": 33,
    "score": 996,
    "name": "aitorca.89"
   },
   {
-   "place": 28,
+   "place": 34,
    "score": 963,
    "name": "Burijidah"
   },
   {
-   "place": 29,
+   "place": 35,
    "score": 923,
    "name": "dinsw98104"
   },
   {
-   "place": 30,
+   "place": 36,
    "score": 917,
    "name": "Anoderguan"
   },
   {
-   "place": 31,
+   "place": 37,
    "score": 887,
    "name": "Ago"
   },
   {
-   "place": 32,
+   "place": 38,
    "score": 852,
    "name": "Elzybub"
   },
   {
-   "place": 33,
+   "place": 39,
    "score": 816,
    "name": "PaRad0x"
   },
   {
-   "place": 34,
+   "place": 40,
    "score": 798,
    "name": "lyduton"
   },
   {
-   "place": 35,
+   "place": 41,
    "score": 788,
    "name": "SleepySoprano"
   },
   {
-   "place": 36,
+   "place": 42,
    "score": 707,
    "name": "A_Echoes"
   },
   {
-   "place": 37,
+   "place": 43,
    "score": 633,
    "name": "Thano"
   },
   {
-   "place": 38,
+   "place": 44,
    "score": 573,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 39,
+   "place": 45,
    "score": 557,
    "name": "Egofry"
   },
   {
-   "place": 40,
+   "place": 46,
    "score": 474,
    "name": "FearLesS"
   },
   {
-   "place": 41,
+   "place": 47,
    "score": 452,
    "name": "Zeafar"
   },
   {
-   "place": 42,
+   "place": 48,
    "score": 437,
    "name": "mugnutboy"
   },
   {
-   "place": 43,
+   "place": 49,
    "score": 389,
    "name": "Kalopeckos"
   },
   {
-   "place": 44,
+   "place": 50,
    "score": 380,
    "name": "crossingham"
   }
