@@ -1,0 +1,45 @@
+{
+ "kind": "classic",
+ "period": "2026-12-29",
+ "final": false,
+ "updatedUtc": "2026-12-29T00:57:19+00:00",
+ "players": 7,
+ "modifier": "Dabble Run",
+ "top": [
+  {
+   "place": 1,
+   "score": 20259,
+   "name": "fixit"
+  },
+  {
+   "place": 2,
+   "score": 11541,
+   "name": "aitorca.89"
+  },
+  {
+   "place": 3,
+   "score": 1991,
+   "name": "Zeafar"
+  },
+  {
+   "place": 4,
+   "score": 1965,
+   "name": "Elzybub"
+  },
+  {
+   "place": 5,
+   "score": 1911,
+   "name": "crossingham"
+  },
+  {
+   "place": 6,
+   "score": 1656,
+   "name": "sildfoxlol"
+  },
+  {
+   "place": 7,
+   "score": 960,
+   "name": "inFaser"
+  }
+ ]
+}
