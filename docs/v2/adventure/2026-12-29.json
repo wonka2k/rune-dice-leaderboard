@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-29",
  "final": false,
- "updatedUtc": "2026-12-29T22:39:59+00:00",
- "players": 110,
+ "updatedUtc": "2026-12-30T03:26:16+00:00",
+ "players": 118,
  "modifier": "Fragile Hero",
  "top": [
   {
@@ -18,18 +18,18 @@
   },
   {
    "place": 3,
+   "score": 11196,
+   "name": "Snafu"
+  },
+  {
+   "place": 4,
    "score": 10541,
    "name": "🤘"
   },
   {
-   "place": 4,
+   "place": 5,
    "score": 9488,
    "name": "Lucyans"
-  },
-  {
-   "place": 5,
-   "score": 9359,
-   "name": "Snafu"
   },
   {
    "place": 6,

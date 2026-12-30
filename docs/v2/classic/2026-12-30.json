@@ -1,0 +1,90 @@
+{
+ "kind": "classic",
+ "period": "2026-12-30",
+ "final": false,
+ "updatedUtc": "2026-12-30T03:26:16+00:00",
+ "players": 16,
+ "modifier": "No Bonus Dice",
+ "top": [
+  {
+   "place": 1,
+   "score": 9663,
+   "name": "fixit"
+  },
+  {
+   "place": 2,
+   "score": 7944,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 3,
+   "score": 7082,
+   "name": "Tonan"
+  },
+  {
+   "place": 4,
+   "score": 6786,
+   "name": "FearLesS"
+  },
+  {
+   "place": 5,
+   "score": 6687,
+   "name": "yuk"
+  },
+  {
+   "place": 6,
+   "score": 5313,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 7,
+   "score": 4388,
+   "name": "๖ۣۣۜRev"
+  },
+  {
+   "place": 8,
+   "score": 4142,
+   "name": "potetosarada2070"
+  },
+  {
+   "place": 9,
+   "score": 1814,
+   "name": "clintfindley"
+  },
+  {
+   "place": 10,
+   "score": 1749,
+   "name": "zx3"
+  },
+  {
+   "place": 11,
+   "score": 1641,
+   "name": "numasan"
+  },
+  {
+   "place": 12,
+   "score": 1524,
+   "name": "thor"
+  },
+  {
+   "place": 13,
+   "score": 1490,
+   "name": "RabidHampsters"
+  },
+  {
+   "place": 14,
+   "score": 1404,
+   "name": "Yotaro"
+  },
+  {
+   "place": 15,
+   "score": 1091,
+   "name": "Thano"
+  },
+  {
+   "place": 16,
+   "score": 1043,
+   "name": "Elzybub"
+  }
+ ]
+}
