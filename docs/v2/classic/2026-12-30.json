@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-30",
  "final": false,
- "updatedUtc": "2026-12-30T19:23:52+00:00",
- "players": 70,
+ "updatedUtc": "2026-12-30T20:23:27+00:00",
+ "players": 72,
  "modifier": "No Bonus Dice",
  "top": [
   {
@@ -173,38 +173,38 @@
   },
   {
    "place": 34,
+   "score": 2552,
+   "name": "MitterMak"
+  },
+  {
+   "place": 35,
    "score": 2064,
    "name": "thor"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 1874,
    "name": "dicker84"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 1814,
    "name": "clintfindley"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 1778,
    "name": "zatrite1138"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 1766,
    "name": "floremodt"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 1749,
    "name": "zx3"
-  },
-  {
-   "place": 40,
-   "score": 1743,
-   "name": "MitterMak"
   },
   {
    "place": 41,
@@ -243,18 +243,18 @@
   },
   {
    "place": 48,
-   "score": 1557,
-   "name": "stillio33"
+   "score": 1599,
+   "name": "Jorgealbores4"
   },
   {
    "place": 49,
-   "score": 1520,
-   "name": "=7Cav=SPC.Otter.D"
+   "score": 1578,
+   "name": "soulrend"
   },
   {
    "place": 50,
-   "score": 1518,
-   "name": "Lapisaurus"
+   "score": 1557,
+   "name": "stillio33"
   }
  ]
 }
