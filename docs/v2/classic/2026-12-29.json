@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-29",
  "final": false,
- "updatedUtc": "2026-12-30T03:26:16+00:00",
- "players": 111,
+ "updatedUtc": "2026-12-30T11:44:40+00:00",
+ "players": 112,
  "modifier": "Dabble Run",
  "top": [
   {
@@ -108,153 +108,153 @@
   },
   {
    "place": 21,
+   "score": 20661,
+   "name": "Thibz"
+  },
+  {
+   "place": 22,
    "score": 20459,
    "name": "Not a fish"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 20259,
    "name": "fixit"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 20204,
    "name": "Unemployed duke"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 20112,
    "name": "drivec"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 20111,
    "name": "Jozzy"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 19928,
    "name": "MitterMak"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 19193,
    "name": "Tehkjel"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 19014,
    "name": "aitorca.89"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 19008,
    "name": "Undead"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 18855,
    "name": "ChewyB"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 18774,
    "name": "penguin_panguin"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 18714,
    "name": "MiWho"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 18531,
    "name": "frnk"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 18257,
    "name": "Kepslok"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 18217,
    "name": "penth90"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 18180,
    "name": "CSn| KngScottieV"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 17970,
    "name": "Anoderguan"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 17754,
    "name": "xilk"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 17718,
    "name": "funahky0072"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 17666,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 17622,
    "name": "Xanatos"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 17514,
    "name": "Snafu"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 17255,
    "name": "Lapisaurus"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 17234,
    "name": "=7Cav=SPC.Otter.D"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 17232,
    "name": "jlb.bourdeau"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 17229,
    "name": "false_incarnate"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 17159,
    "name": "floremodt"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 16823,
    "name": "Zasekamoz"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 16526,
    "name": "Lease"
-  },
-  {
-   "place": 50,
-   "score": 16106,
-   "name": "Rilzor"
   }
  ]
 }
