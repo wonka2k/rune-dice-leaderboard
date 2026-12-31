@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2026-12-31T07:52:24+00:00",
- "players": 49,
+ "updatedUtc": "2026-12-31T08:19:47+00:00",
+ "players": 50,
  "modifier": "No Bonus Dice",
  "top": [
   {
@@ -203,51 +203,56 @@
   },
   {
    "place": 40,
+   "score": 1931,
+   "name": "tyrant666"
+  },
+  {
+   "place": 41,
    "score": 1818,
    "name": "jreasonsailor"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 1508,
    "name": "Tofucat"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 1400,
    "name": "anthar3s"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 1320,
    "name": "Lynmeh"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 942,
    "name": "FuuMixALot"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 824,
    "name": "Glaser"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 734,
    "name": "sinnergonetohell"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 591,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 533,
    "name": "Halvy52"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 227,
    "name": "Sylphiette My Beloved!"
   }

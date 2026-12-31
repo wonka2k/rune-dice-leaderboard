@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2026-12-31T07:52:24+00:00",
- "players": 44,
+ "updatedUtc": "2026-12-31T08:19:47+00:00",
+ "players": 45,
  "modifier": "Mirror Run",
  "top": [
   {
@@ -58,7 +58,7 @@
   },
   {
    "place": 11,
-   "score": 24081,
+   "score": 24848,
    "name": "NumberRaj"
   },
   {
@@ -203,26 +203,31 @@
   },
   {
    "place": 40,
+   "score": 15492,
+   "name": "stillio33"
+  },
+  {
+   "place": 41,
    "score": 14448,
    "name": "Tofucat"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 12354,
    "name": "foxtrot-delta-tango"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 4712,
    "name": "GumboVariations"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 1892,
    "name": "silicor"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 1523,
    "name": "sinnergonetohell"
   }
