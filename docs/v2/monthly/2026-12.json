@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-31T19:55:40+00:00",
+ "updatedUtc": "2026-12-31T22:36:29+00:00",
  "rules": {
   "points": [
    25,
@@ -432,12 +432,12 @@
   {
    "place": 30,
    "name": "gcillo",
-   "points": 59,
-   "adventurePoints": 11,
+   "points": 60,
+   "adventurePoints": 12,
    "classicPoints": 48,
    "wins": 0,
    "top10": 1,
-   "played": 24,
+   "played": 25,
    "adventureWins": 0,
    "adventureTop10": 0,
    "classicWins": 0,

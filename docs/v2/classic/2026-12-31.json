@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2026-12-31T19:55:40+00:00",
- "players": 80,
+ "updatedUtc": "2026-12-31T22:36:29+00:00",
+ "players": 86,
  "modifier": "Mirror Run",
  "top": [
   {
@@ -118,143 +118,143 @@
   },
   {
    "place": 23,
+   "score": 25145,
+   "name": "P69B"
+  },
+  {
+   "place": 24,
    "score": 25049,
    "name": "Goblin"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 24848,
    "name": "NumberRaj"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 24564,
    "name": "Mukade"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 23942,
    "name": "silicor"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 23876,
    "name": "Дед"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 23837,
    "name": "TheHippieMan"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 23679,
    "name": "numasan"
   },
   {
-   "place": 30,
+   "place": 31,
    "score": 23636,
    "name": "aitorca.89"
   },
   {
-   "place": 31,
+   "place": 32,
    "score": 23489,
    "name": "巨大持久有力"
   },
   {
-   "place": 32,
+   "place": 33,
    "score": 23364,
    "name": "Rhombuspiano"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 23190,
    "name": "fixit"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 23028,
    "name": "gegel.hune"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 22917,
    "name": "Xanatos"
   },
   {
-   "place": 36,
+   "place": 37,
+   "score": 22394,
+   "name": "dagumym"
+  },
+  {
+   "place": 38,
    "score": 22218,
    "name": "DI-BOONG"
   },
   {
-   "place": 37,
+   "place": 39,
+   "score": 22134,
+   "name": "ChewyB"
+  },
+  {
+   "place": 40,
    "score": 22079,
    "name": "Ryuka"
   },
   {
-   "place": 38,
+   "place": 41,
    "score": 21654,
    "name": "Lease"
   },
   {
-   "place": 39,
+   "place": 42,
    "score": 21407,
    "name": "sealink66"
   },
   {
-   "place": 40,
+   "place": 43,
    "score": 21267,
    "name": "氪不救飞"
   },
   {
-   "place": 41,
+   "place": 44,
    "score": 21099,
    "name": "Unemployed duke"
   },
   {
-   "place": 42,
+   "place": 45,
    "score": 21039,
    "name": "tina3284"
   },
   {
-   "place": 43,
+   "place": 46,
    "score": 20769,
    "name": "xRod"
   },
   {
-   "place": 44,
+   "place": 47,
    "score": 20646,
    "name": "crossingham"
   },
   {
-   "place": 45,
+   "place": 48,
    "score": 20637,
    "name": "w i n d u u f m"
   },
   {
-   "place": 46,
+   "place": 49,
    "score": 20496,
    "name": "Mikeyy"
   },
   {
-   "place": 47,
+   "place": 50,
    "score": 20330,
    "name": "MiWho"
-  },
-  {
-   "place": 48,
-   "score": 20075,
-   "name": "floremodt"
-  },
-  {
-   "place": 49,
-   "score": 20024,
-   "name": "The Haunted"
-  },
-  {
-   "place": 50,
-   "score": 19602,
-   "name": "the.steve"
   }
  ]
 }

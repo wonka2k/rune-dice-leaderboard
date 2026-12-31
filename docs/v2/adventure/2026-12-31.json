@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2026-12-31T19:55:40+00:00",
- "players": 104,
+ "updatedUtc": "2026-12-31T22:36:29+00:00",
+ "players": 112,
  "modifier": "No Bonus Dice",
  "top": [
   {
@@ -93,168 +93,168 @@
   },
   {
    "place": 18,
+   "score": 3891,
+   "name": "Moandain"
+  },
+  {
+   "place": 19,
    "score": 3849,
    "name": "viann.tv2020"
   },
   {
-   "place": 19,
+   "place": 20,
    "score": 3815,
    "name": "toony"
   },
   {
-   "place": 20,
+   "place": 21,
    "score": 3803,
    "name": "comtessetataire"
   },
   {
-   "place": 21,
+   "place": 22,
    "score": 3789,
    "name": "gegel.hune"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 3776,
    "name": "BlaZz<3R"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 3761,
    "name": "bichler70"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 3743,
    "name": "aitorca.89"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 3731,
    "name": "numasan"
   },
   {
-   "place": 26,
+   "place": 27,
    "score": 3693,
    "name": "Thurny007"
   },
   {
-   "place": 27,
+   "place": 28,
    "score": 3642,
    "name": "Finbey"
   },
   {
-   "place": 28,
+   "place": 29,
    "score": 3618,
    "name": "Franck"
   },
   {
-   "place": 29,
+   "place": 30,
    "score": 3578,
    "name": "carlos_zubi"
   },
   {
-   "place": 30,
+   "place": 31,
+   "score": 3539,
+   "name": "NinjaCoon"
+  },
+  {
+   "place": 32,
    "score": 3522,
    "name": "Tonan"
   },
   {
-   "place": 31,
+   "place": 33,
    "score": 3449,
    "name": "Lucyans"
   },
   {
-   "place": 32,
+   "place": 34,
    "score": 3431,
    "name": "yuk"
   },
   {
-   "place": 33,
+   "place": 35,
    "score": 3431,
    "name": "xRod"
   },
   {
-   "place": 34,
+   "place": 36,
    "score": 3363,
    "name": "FearLesS"
   },
   {
-   "place": 35,
+   "place": 37,
    "score": 3338,
    "name": "Raz O'Xane"
   },
   {
-   "place": 36,
+   "place": 38,
    "score": 3291,
    "name": "kosmos-s"
   },
   {
-   "place": 37,
+   "place": 39,
    "score": 3206,
    "name": "Anna"
   },
   {
-   "place": 38,
+   "place": 40,
    "score": 3192,
    "name": "damaton76"
   },
   {
-   "place": 39,
+   "place": 41,
    "score": 3188,
    "name": "Ryuka"
   },
   {
-   "place": 40,
+   "place": 42,
    "score": 3168,
    "name": "floremodt"
   },
   {
-   "place": 41,
+   "place": 43,
    "score": 3158,
    "name": "QR7"
   },
   {
-   "place": 42,
+   "place": 44,
    "score": 3155,
    "name": "kenny_rodjers"
   },
   {
-   "place": 43,
+   "place": 45,
    "score": 3120,
    "name": "Goblin"
   },
   {
-   "place": 44,
+   "place": 46,
    "score": 3120,
    "name": "Sempiturtle"
   },
   {
-   "place": 45,
+   "place": 47,
    "score": 3092,
    "name": "Wooster"
   },
   {
-   "place": 46,
+   "place": 48,
    "score": 3080,
    "name": "thor"
   },
   {
-   "place": 47,
+   "place": 49,
    "score": 3023,
    "name": "Thano"
   },
   {
-   "place": 48,
+   "place": 50,
    "score": 3012,
    "name": "GodWeasel"
-  },
-  {
-   "place": 49,
-   "score": 2994,
-   "name": "ElNegro"
-  },
-  {
-   "place": 50,
-   "score": 2960,
-   "name": "Sajita184"
   }
  ]
 }
