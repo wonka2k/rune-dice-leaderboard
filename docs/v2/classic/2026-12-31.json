@@ -2,44 +2,229 @@
  "kind": "classic",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2026-12-31T00:58:35+00:00",
- "players": 7,
+ "updatedUtc": "2026-12-31T07:52:24+00:00",
+ "players": 44,
  "modifier": "Mirror Run",
  "top": [
   {
    "place": 1,
+   "score": 29982,
+   "name": "kosmos-s"
+  },
+  {
+   "place": 2,
+   "score": 29090,
+   "name": "Snafu"
+  },
+  {
+   "place": 3,
    "score": 27257,
    "name": "Bailes"
   },
   {
-   "place": 2,
-   "score": 21564,
+   "place": 4,
+   "score": 27177,
+   "name": "🤘"
+  },
+  {
+   "place": 5,
+   "score": 26978,
+   "name": "FearLesS"
+  },
+  {
+   "place": 6,
+   "score": 26034,
+   "name": "MitterMak"
+  },
+  {
+   "place": 7,
+   "score": 25916,
+   "name": "GodWeasel"
+  },
+  {
+   "place": 8,
+   "score": 25572,
    "name": "yuk"
   },
   {
-   "place": 3,
+   "place": 9,
+   "score": 25475,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 10,
+   "score": 25299,
+   "name": "thor"
+  },
+  {
+   "place": 11,
+   "score": 24081,
+   "name": "NumberRaj"
+  },
+  {
+   "place": 12,
+   "score": 23876,
+   "name": "Дед"
+  },
+  {
+   "place": 13,
+   "score": 23679,
+   "name": "numasan"
+  },
+  {
+   "place": 14,
+   "score": 23636,
+   "name": "aitorca.89"
+  },
+  {
+   "place": 15,
+   "score": 23568,
+   "name": "fishc0p"
+  },
+  {
+   "place": 16,
+   "score": 23364,
+   "name": "Rhombuspiano"
+  },
+  {
+   "place": 17,
+   "score": 22218,
+   "name": "DI-BOONG"
+  },
+  {
+   "place": 18,
+   "score": 22079,
+   "name": "Ryuka"
+  },
+  {
+   "place": 19,
+   "score": 21654,
+   "name": "Lease"
+  },
+  {
+   "place": 20,
    "score": 21452,
    "name": "Mukade"
   },
   {
-   "place": 4,
+   "place": 21,
+   "score": 21407,
+   "name": "sealink66"
+  },
+  {
+   "place": 22,
+   "score": 20646,
+   "name": "crossingham"
+  },
+  {
+   "place": 23,
+   "score": 20496,
+   "name": "Mikeyy"
+  },
+  {
+   "place": 24,
+   "score": 20024,
+   "name": "The Haunted"
+  },
+  {
+   "place": 25,
    "score": 19602,
    "name": "the.steve"
   },
   {
-   "place": 5,
+   "place": 26,
+   "score": 19466,
+   "name": "巨大持久有力"
+  },
+  {
+   "place": 27,
+   "score": 19460,
+   "name": "Tonan"
+  },
+  {
+   "place": 28,
+   "score": 19392,
+   "name": "Sempiturtle"
+  },
+  {
+   "place": 29,
+   "score": 19380,
+   "name": "lautinho"
+  },
+  {
+   "place": 30,
+   "score": 18545,
+   "name": "mugnutboy"
+  },
+  {
+   "place": 31,
+   "score": 18435,
+   "name": "SleepySoprano"
+  },
+  {
+   "place": 32,
+   "score": 18255,
+   "name": "QIMXIN(yososexykim)"
+  },
+  {
+   "place": 33,
+   "score": 18045,
+   "name": "allisonburr92"
+  },
+  {
+   "place": 34,
+   "score": 17741,
+   "name": "effrit"
+  },
+  {
+   "place": 35,
+   "score": 17717,
+   "name": "Thano"
+  },
+  {
+   "place": 36,
    "score": 17238,
    "name": "Pizza Douglas"
   },
   {
-   "place": 6,
+   "place": 37,
    "score": 17040,
    "name": "fixit"
   },
   {
-   "place": 7,
-   "score": 1919,
-   "name": "fishc0p"
+   "place": 38,
+   "score": 16197,
+   "name": "false_incarnate"
+  },
+  {
+   "place": 39,
+   "score": 15623,
+   "name": "sabertoothfly"
+  },
+  {
+   "place": 40,
+   "score": 14448,
+   "name": "Tofucat"
+  },
+  {
+   "place": 41,
+   "score": 12354,
+   "name": "foxtrot-delta-tango"
+  },
+  {
+   "place": 42,
+   "score": 4712,
+   "name": "GumboVariations"
+  },
+  {
+   "place": 43,
+   "score": 1892,
+   "name": "silicor"
+  },
+  {
+   "place": 44,
+   "score": 1523,
+   "name": "sinnergonetohell"
   }
  ]
 }

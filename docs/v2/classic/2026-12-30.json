@@ -2,7 +2,7 @@
  "kind": "classic",
  "period": "2026-12-30",
  "final": false,
- "updatedUtc": "2026-12-31T00:58:35+00:00",
+ "updatedUtc": "2026-12-31T07:52:24+00:00",
  "players": 82,
  "modifier": "No Bonus Dice",
  "top": [
@@ -118,13 +118,13 @@
   },
   {
    "place": 23,
-   "score": 6542,
-   "name": "effrit"
+   "score": 6633,
+   "name": "soulrend"
   },
   {
    "place": 24,
-   "score": 6392,
-   "name": "soulrend"
+   "score": 6542,
+   "name": "effrit"
   },
   {
    "place": 25,
