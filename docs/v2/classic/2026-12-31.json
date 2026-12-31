@@ -1,0 +1,45 @@
+{
+ "kind": "classic",
+ "period": "2026-12-31",
+ "final": false,
+ "updatedUtc": "2026-12-31T00:58:35+00:00",
+ "players": 7,
+ "modifier": "Mirror Run",
+ "top": [
+  {
+   "place": 1,
+   "score": 27257,
+   "name": "Bailes"
+  },
+  {
+   "place": 2,
+   "score": 21564,
+   "name": "yuk"
+  },
+  {
+   "place": 3,
+   "score": 21452,
+   "name": "Mukade"
+  },
+  {
+   "place": 4,
+   "score": 19602,
+   "name": "the.steve"
+  },
+  {
+   "place": 5,
+   "score": 17238,
+   "name": "Pizza Douglas"
+  },
+  {
+   "place": 6,
+   "score": 17040,
+   "name": "fixit"
+  },
+  {
+   "place": 7,
+   "score": 1919,
+   "name": "fishc0p"
+  }
+ ]
+}
