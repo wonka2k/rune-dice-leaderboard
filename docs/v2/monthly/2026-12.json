@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2026-12-31T22:36:29+00:00",
+ "updatedUtc": "2027-01-01T03:43:04+00:00",
  "rules": {
   "points": [
    25,
@@ -54,9 +54,9 @@
   {
    "place": 3,
    "name": "Snafu",
-   "points": 428,
+   "points": 420,
    "adventurePoints": 210,
-   "classicPoints": 218,
+   "classicPoints": 210,
    "wins": 3,
    "top10": 25,
    "played": 29,
@@ -123,20 +123,6 @@
   },
   {
    "place": 8,
-   "name": "FearLesS",
-   "points": 147,
-   "adventurePoints": 9,
-   "classicPoints": 138,
-   "wins": 0,
-   "top10": 6,
-   "played": 23,
-   "adventureWins": 0,
-   "adventureTop10": 0,
-   "classicWins": 0,
-   "classicTop10": 6
-  },
-  {
-   "place": 9,
    "name": "thor",
    "points": 146,
    "adventurePoints": 66,
@@ -148,6 +134,20 @@
    "adventureTop10": 8,
    "classicWins": 0,
    "classicTop10": 7
+  },
+  {
+   "place": 9,
+   "name": "FearLesS",
+   "points": 139,
+   "adventurePoints": 9,
+   "classicPoints": 130,
+   "wins": 0,
+   "top10": 6,
+   "played": 23,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 6
   },
   {
    "place": 10,
@@ -166,9 +166,9 @@
   {
    "place": 11,
    "name": "Concrete_Pete",
-   "points": 107,
+   "points": 101,
    "adventurePoints": 5,
-   "classicPoints": 102,
+   "classicPoints": 96,
    "wins": 1,
    "top10": 3,
    "played": 15,
@@ -240,12 +240,12 @@
    "adventurePoints": 9,
    "classicPoints": 80,
    "wins": 0,
-   "top10": 4,
+   "top10": 3,
    "played": 21,
    "adventureWins": 0,
    "adventureTop10": 0,
    "classicWins": 0,
-   "classicTop10": 4
+   "classicTop10": 3
   },
   {
    "place": 17,
@@ -417,6 +417,20 @@
   },
   {
    "place": 29,
+   "name": "gcillo",
+   "points": 62,
+   "adventurePoints": 12,
+   "classicPoints": 50,
+   "wins": 0,
+   "top10": 1,
+   "played": 26,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
+  },
+  {
+   "place": 30,
    "name": "juliosisson",
    "points": 61,
    "adventurePoints": 27,
@@ -428,20 +442,6 @@
    "adventureTop10": 1,
    "classicWins": 0,
    "classicTop10": 2
-  },
-  {
-   "place": 30,
-   "name": "gcillo",
-   "points": 60,
-   "adventurePoints": 12,
-   "classicPoints": 48,
-   "wins": 0,
-   "top10": 1,
-   "played": 25,
-   "adventureWins": 0,
-   "adventureTop10": 0,
-   "classicWins": 0,
-   "classicTop10": 1
   },
   {
    "place": 31,
@@ -697,20 +697,6 @@
   },
   {
    "place": 49,
-   "name": "bxdfr",
-   "points": 40,
-   "adventurePoints": 14,
-   "classicPoints": 26,
-   "wins": 0,
-   "top10": 1,
-   "played": 26,
-   "adventureWins": 0,
-   "adventureTop10": 0,
-   "classicWins": 0,
-   "classicTop10": 1
-  },
-  {
-   "place": 50,
    "name": "Lease",
    "points": 40,
    "adventurePoints": 8,
@@ -718,6 +704,20 @@
    "wins": 0,
    "top10": 1,
    "played": 19,
+   "adventureWins": 0,
+   "adventureTop10": 0,
+   "classicWins": 0,
+   "classicTop10": 1
+  },
+  {
+   "place": 50,
+   "name": "MiWho",
+   "points": 40,
+   "adventurePoints": 8,
+   "classicPoints": 32,
+   "wins": 0,
+   "top10": 1,
+   "played": 17,
    "adventureWins": 0,
    "adventureTop10": 0,
    "classicWins": 0,
