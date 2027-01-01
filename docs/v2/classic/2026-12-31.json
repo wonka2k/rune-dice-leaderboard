@@ -2,8 +2,8 @@
  "kind": "classic",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2027-01-01T03:43:04+00:00",
- "players": 92,
+ "updatedUtc": "2027-01-01T12:34:06+00:00",
+ "players": 93,
  "modifier": "Mirror Run",
  "top": [
   {
@@ -253,8 +253,8 @@
   },
   {
    "place": 50,
-   "score": 20769,
-   "name": "xRod"
+   "score": 20982,
+   "name": "SleepySoprano"
   }
  ]
 }

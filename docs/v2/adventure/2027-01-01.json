@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2027-01-01",
  "final": false,
- "updatedUtc": "2027-01-01T03:43:04+00:00",
- "players": 21,
+ "updatedUtc": "2027-01-01T12:34:06+00:00",
+ "players": 73,
  "modifier": "No modifier",
  "top": [
   {
@@ -18,98 +18,243 @@
   },
   {
    "place": 3,
+   "score": 6122,
+   "name": "Jozzy"
+  },
+  {
+   "place": 4,
+   "score": 5589,
+   "name": "Draghmar 🐲"
+  },
+  {
+   "place": 5,
+   "score": 5586,
+   "name": "Guilhão"
+  },
+  {
+   "place": 6,
+   "score": 5349,
+   "name": "imsobad"
+  },
+  {
+   "place": 7,
+   "score": 4998,
+   "name": "numasan"
+  },
+  {
+   "place": 8,
    "score": 4842,
    "name": "w i n d u u f m"
   },
   {
-   "place": 4,
+   "place": 9,
    "score": 4452,
    "name": "kenny_rodjers"
   },
   {
-   "place": 5,
+   "place": 10,
+   "score": 4291,
+   "name": "Snafu"
+  },
+  {
+   "place": 11,
    "score": 4281,
    "name": "🤘"
   },
   {
-   "place": 6,
+   "place": 12,
+   "score": 4256,
+   "name": "FearLesS"
+  },
+  {
+   "place": 13,
+   "score": 4046,
+   "name": "zs8128"
+  },
+  {
+   "place": 14,
+   "score": 4004,
+   "name": "ReLive"
+  },
+  {
+   "place": 15,
    "score": 4001,
    "name": "Tonan"
   },
   {
-   "place": 7,
+   "place": 16,
+   "score": 3933,
+   "name": "kurtjunior74"
+  },
+  {
+   "place": 17,
+   "score": 3863,
+   "name": "Melancholic_Kun"
+  },
+  {
+   "place": 18,
    "score": 3852,
    "name": "GumboVariations"
   },
   {
-   "place": 8,
+   "place": 19,
+   "score": 3836,
+   "name": "yama_"
+  },
+  {
+   "place": 20,
+   "score": 3824,
+   "name": "kindair"
+  },
+  {
+   "place": 21,
    "score": 3792,
    "name": "thor"
   },
   {
-   "place": 9,
+   "place": 22,
+   "score": 3734,
+   "name": "Isralizer"
+  },
+  {
+   "place": 23,
    "score": 3728,
    "name": "THeReYZR"
   },
   {
-   "place": 10,
+   "place": 24,
+   "score": 3711,
+   "name": "Chekov"
+  },
+  {
+   "place": 25,
+   "score": 3620,
+   "name": "PBP"
+  },
+  {
+   "place": 26,
+   "score": 3603,
+   "name": "DraaxLP"
+  },
+  {
+   "place": 27,
    "score": 3587,
    "name": "donutman"
   },
   {
-   "place": 11,
+   "place": 28,
    "score": 3584,
    "name": "Seyven"
   },
   {
-   "place": 12,
+   "place": 29,
+   "score": 3581,
+   "name": "omberzombie"
+  },
+  {
+   "place": 30,
+   "score": 3552,
+   "name": "JimmeN"
+  },
+  {
+   "place": 31,
+   "score": 3521,
+   "name": "aitorca.89"
+  },
+  {
+   "place": 32,
+   "score": 3515,
+   "name": "floremodt"
+  },
+  {
+   "place": 33,
+   "score": 3501,
+   "name": "Master Fry"
+  },
+  {
+   "place": 34,
+   "score": 3447,
+   "name": "tina3284"
+  },
+  {
+   "place": 35,
+   "score": 3440,
+   "name": "effrit"
+  },
+  {
+   "place": 36,
+   "score": 3365,
+   "name": "QR7"
+  },
+  {
+   "place": 37,
+   "score": 3264,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 38,
+   "score": 3234,
+   "name": "kashikoi26"
+  },
+  {
+   "place": 39,
    "score": 3051,
    "name": "Brightstorm Rising"
   },
   {
-   "place": 13,
+   "place": 40,
    "score": 3012,
    "name": "Tofucat"
   },
   {
-   "place": 14,
+   "place": 41,
+   "score": 3009,
+   "name": "Калека кен"
+  },
+  {
+   "place": 42,
+   "score": 2987,
+   "name": "Lease"
+  },
+  {
+   "place": 43,
    "score": 2972,
    "name": "QIMXIN(yososexykim)"
   },
   {
-   "place": 15,
-   "score": 2786,
+   "place": 44,
+   "score": 2925,
+   "name": "Thanabelle"
+  },
+  {
+   "place": 45,
+   "score": 2909,
+   "name": "4857r4c710n"
+  },
+  {
+   "place": 46,
+   "score": 2825,
+   "name": "Libra89x"
+  },
+  {
+   "place": 47,
+   "score": 2823,
+   "name": "Syllenria"
+  },
+  {
+   "place": 48,
+   "score": 2807,
    "name": "Rhombuspiano"
   },
   {
-   "place": 16,
-   "score": 2678,
-   "name": "Trollhugger"
+   "place": 49,
+   "score": 2765,
+   "name": "penguin_panguin"
   },
   {
-   "place": 17,
-   "score": 2460,
-   "name": "Burzzzum"
-  },
-  {
-   "place": 18,
-   "score": 2459,
-   "name": "curtisjhnsn2"
-  },
-  {
-   "place": 19,
-   "score": 2382,
-   "name": "Greebly"
-  },
-  {
-   "place": 20,
-   "score": 2066,
-   "name": "sildfoxlol"
-  },
-  {
-   "place": 21,
-   "score": 2055,
-   "name": "FuuMixALot"
+   "place": 50,
+   "score": 2756,
+   "name": "brandebock"
   }
  ]
 }

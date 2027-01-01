@@ -2,7 +2,7 @@
  "kind": "monthly",
  "period": "2026-12",
  "final": false,
- "updatedUtc": "2027-01-01T03:43:04+00:00",
+ "updatedUtc": "2027-01-01T12:34:06+00:00",
  "rules": {
   "points": [
    25,
