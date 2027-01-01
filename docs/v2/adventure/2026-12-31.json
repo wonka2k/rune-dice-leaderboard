@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2026-12-31",
  "final": false,
- "updatedUtc": "2027-01-01T12:34:06+00:00",
- "players": 115,
+ "updatedUtc": "2027-01-01T20:47:15+00:00",
+ "players": 116,
  "modifier": "No Bonus Dice",
  "top": [
   {
@@ -163,98 +163,98 @@
   },
   {
    "place": 32,
+   "score": 3563,
+   "name": "Respectthehouse"
+  },
+  {
+   "place": 33,
    "score": 3539,
    "name": "NinjaCoon"
   },
   {
-   "place": 33,
+   "place": 34,
    "score": 3522,
    "name": "Tonan"
   },
   {
-   "place": 34,
+   "place": 35,
    "score": 3449,
    "name": "Lucyans"
   },
   {
-   "place": 35,
+   "place": 36,
    "score": 3431,
    "name": "yuk"
   },
   {
-   "place": 36,
+   "place": 37,
    "score": 3431,
    "name": "xRod"
   },
   {
-   "place": 37,
+   "place": 38,
    "score": 3363,
    "name": "FearLesS"
   },
   {
-   "place": 38,
+   "place": 39,
    "score": 3338,
    "name": "Raz O'Xane"
   },
   {
-   "place": 39,
+   "place": 40,
    "score": 3291,
    "name": "kosmos-s"
   },
   {
-   "place": 40,
+   "place": 41,
    "score": 3206,
    "name": "Anna"
   },
   {
-   "place": 41,
+   "place": 42,
    "score": 3192,
    "name": "damaton76"
   },
   {
-   "place": 42,
+   "place": 43,
    "score": 3188,
    "name": "Ryuka"
   },
   {
-   "place": 43,
+   "place": 44,
    "score": 3168,
    "name": "floremodt"
   },
   {
-   "place": 44,
+   "place": 45,
    "score": 3158,
    "name": "QR7"
   },
   {
-   "place": 45,
+   "place": 46,
    "score": 3155,
    "name": "kenny_rodjers"
   },
   {
-   "place": 46,
+   "place": 47,
    "score": 3120,
    "name": "Goblin"
   },
   {
-   "place": 47,
+   "place": 48,
    "score": 3120,
    "name": "Sempiturtle"
   },
   {
-   "place": 48,
+   "place": 49,
    "score": 3092,
    "name": "Wooster"
   },
   {
-   "place": 49,
+   "place": 50,
    "score": 3080,
    "name": "thor"
-  },
-  {
-   "place": 50,
-   "score": 3023,
-   "name": "Thano"
   }
  ]
 }
