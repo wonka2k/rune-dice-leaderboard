@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2027-01-02",
  "final": false,
- "updatedUtc": "2027-01-02T01:55:33+00:00",
- "players": 14,
+ "updatedUtc": "2027-01-02T08:59:20+00:00",
+ "players": 48,
  "modifier": "Small Hand",
  "top": [
   {
@@ -13,66 +13,236 @@
   },
   {
    "place": 2,
+   "score": 10880,
+   "name": "Ascent"
+  },
+  {
+   "place": 3,
    "score": 8109,
    "name": "🤘"
   },
   {
-   "place": 3,
+   "place": 4,
+   "score": 7761,
+   "name": "thor"
+  },
+  {
+   "place": 5,
+   "score": 7502,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 6,
+   "score": 7427,
+   "name": "Thurny007"
+  },
+  {
+   "place": 7,
+   "score": 7104,
+   "name": "ivvvixdracula"
+  },
+  {
+   "place": 8,
+   "score": 6873,
+   "name": "Snafu"
+  },
+  {
+   "place": 9,
+   "score": 6789,
+   "name": "Chekov"
+  },
+  {
+   "place": 10,
+   "score": 6680,
+   "name": "numasan"
+  },
+  {
+   "place": 11,
+   "score": 6602,
+   "name": "bichler70"
+  },
+  {
+   "place": 12,
+   "score": 6590,
+   "name": "tyrant666"
+  },
+  {
+   "place": 13,
+   "score": 6516,
+   "name": "imsobad"
+  },
+  {
+   "place": 14,
+   "score": 6312,
+   "name": "Slightly Toasted"
+  },
+  {
+   "place": 15,
    "score": 5808,
    "name": "DLFReporter"
   },
   {
-   "place": 4,
+   "place": 16,
+   "score": 5730,
+   "name": "MitterMak"
+  },
+  {
+   "place": 17,
+   "score": 5555,
+   "name": "Snascher"
+  },
+  {
+   "place": 18,
    "score": 5544,
    "name": "FearLesS"
   },
   {
-   "place": 5,
+   "place": 19,
    "score": 5426,
    "name": "yuk"
   },
   {
-   "place": 6,
-   "score": 5061,
-   "name": "w i n d u u f m"
+   "place": 20,
+   "score": 5333,
+   "name": "mitchbankert"
   },
   {
-   "place": 7,
+   "place": 21,
+   "score": 5180,
+   "name": "Thunderscrub"
+  },
+  {
+   "place": 22,
+   "score": 4965,
+   "name": "ConCaliber"
+  },
+  {
+   "place": 23,
+   "score": 4940,
+   "name": "Isralizer"
+  },
+  {
+   "place": 24,
+   "score": 4862,
+   "name": "Respectthehouse"
+  },
+  {
+   "place": 25,
+   "score": 4803,
+   "name": "Ryuka"
+  },
+  {
+   "place": 26,
    "score": 4778,
    "name": "Fredie"
   },
   {
-   "place": 8,
+   "place": 27,
+   "score": 4520,
+   "name": "effrit"
+  },
+  {
+   "place": 28,
+   "score": 4469,
+   "name": "frnk"
+  },
+  {
+   "place": 29,
+   "score": 4259,
+   "name": "Tofucat"
+  },
+  {
+   "place": 30,
    "score": 3903,
    "name": "DaKoot"
   },
   {
-   "place": 9,
+   "place": 31,
+   "score": 3749,
+   "name": "kronakai_kristor"
+  },
+  {
+   "place": 32,
+   "score": 3636,
+   "name": "lyduton"
+  },
+  {
+   "place": 33,
+   "score": 3561,
+   "name": "gcillo"
+  },
+  {
+   "place": 34,
    "score": 3411,
    "name": "NightMonkey"
   },
   {
-   "place": 10,
+   "place": 35,
+   "score": 3246,
+   "name": "omberzombie"
+  },
+  {
+   "place": 36,
+   "score": 2943,
+   "name": "Thano"
+  },
+  {
+   "place": 37,
+   "score": 2916,
+   "name": "ciim.87"
+  },
+  {
+   "place": 38,
    "score": 2819,
    "name": "PBP"
   },
   {
-   "place": 11,
+   "place": 39,
+   "score": 2583,
+   "name": "comtessetataire"
+  },
+  {
+   "place": 40,
+   "score": 2378,
+   "name": "Mr. MondayNight"
+  },
+  {
+   "place": 41,
+   "score": 2067,
+   "name": "X↨£L P£|\\|îT£|\\|T£↨X"
+  },
+  {
+   "place": 42,
+   "score": 1710,
+   "name": "Briarthorne"
+  },
+  {
+   "place": 43,
    "score": 1685,
    "name": "[Seg]Wookins"
   },
   {
-   "place": 12,
+   "place": 44,
+   "score": 1556,
+   "name": "calladan"
+  },
+  {
+   "place": 45,
    "score": 1505,
    "name": "NiggoPuschel92"
   },
   {
-   "place": 13,
+   "place": 46,
+   "score": 1389,
+   "name": "zs8128"
+  },
+  {
+   "place": 47,
    "score": 1157,
    "name": "MentalBeast"
   },
   {
-   "place": 14,
+   "place": 48,
    "score": 795,
    "name": "mutherforker"
   }
