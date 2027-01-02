@@ -2,8 +2,8 @@
  "kind": "adventure",
  "period": "2027-01-01",
  "final": false,
- "updatedUtc": "2027-01-01T20:47:15+00:00",
- "players": 130,
+ "updatedUtc": "2027-01-02T01:55:33+00:00",
+ "players": 146,
  "modifier": "No modifier",
  "top": [
   {
@@ -58,203 +58,203 @@
   },
   {
    "place": 11,
+   "score": 4923,
+   "name": "🤘"
+  },
+  {
+   "place": 12,
    "score": 4842,
    "name": "w i n d u u f m"
   },
   {
-   "place": 12,
+   "place": 13,
    "score": 4778,
    "name": "Tehkjel"
   },
   {
-   "place": 13,
+   "place": 14,
    "score": 4680,
    "name": "silicor"
   },
   {
-   "place": 14,
+   "place": 15,
+   "score": 4670,
+   "name": "Lord Stark"
+  },
+  {
+   "place": 16,
    "score": 4620,
    "name": "Chekov"
   },
   {
-   "place": 15,
-   "score": 4460,
+   "place": 17,
+   "score": 4599,
    "name": "GodWeasel"
   },
   {
-   "place": 16,
+   "place": 18,
    "score": 4452,
    "name": "kenny_rodjers"
   },
   {
-   "place": 17,
+   "place": 19,
    "score": 4335,
    "name": "bichler70"
   },
   {
-   "place": 18,
+   "place": 20,
    "score": 4323,
    "name": "Isralizer"
   },
   {
-   "place": 19,
+   "place": 21,
    "score": 4291,
    "name": "Snafu"
   },
   {
-   "place": 20,
-   "score": 4281,
-   "name": "🤘"
-  },
-  {
-   "place": 21,
+   "place": 22,
    "score": 4256,
    "name": "FearLesS"
   },
   {
-   "place": 22,
+   "place": 23,
    "score": 4046,
    "name": "zs8128"
   },
   {
-   "place": 23,
+   "place": 24,
    "score": 4004,
    "name": "ReLive"
   },
   {
-   "place": 24,
+   "place": 25,
    "score": 4001,
    "name": "Tonan"
   },
   {
-   "place": 25,
+   "place": 26,
    "score": 3983,
    "name": "gcillo"
   },
   {
-   "place": 26,
+   "place": 27,
+   "score": 3951,
+   "name": "Zasekamoz"
+  },
+  {
+   "place": 28,
+   "score": 3947,
+   "name": "Chestercheater"
+  },
+  {
+   "place": 29,
    "score": 3933,
    "name": "kurtjunior74"
   },
   {
-   "place": 27,
+   "place": 30,
    "score": 3863,
    "name": "Melancholic_Kun"
   },
   {
-   "place": 28,
+   "place": 31,
    "score": 3852,
    "name": "GumboVariations"
   },
   {
-   "place": 29,
+   "place": 32,
    "score": 3837,
    "name": "ivvvixdracula"
   },
   {
-   "place": 30,
+   "place": 33,
    "score": 3836,
    "name": "yama_"
   },
   {
-   "place": 31,
+   "place": 34,
    "score": 3836,
    "name": "carlos_zubi"
   },
   {
-   "place": 32,
+   "place": 35,
    "score": 3824,
    "name": "kindair"
   },
   {
-   "place": 33,
+   "place": 36,
    "score": 3792,
    "name": "thor"
   },
   {
-   "place": 34,
+   "place": 37,
    "score": 3779,
    "name": "Aclira"
   },
   {
-   "place": 35,
+   "place": 38,
    "score": 3753,
    "name": "ChewyB"
   },
   {
-   "place": 36,
+   "place": 39,
    "score": 3734,
    "name": "Ascent"
   },
   {
-   "place": 37,
+   "place": 40,
    "score": 3728,
    "name": "THeReYZR"
   },
   {
-   "place": 38,
+   "place": 41,
    "score": 3722,
    "name": "Hionikikaze"
   },
   {
-   "place": 39,
+   "place": 42,
+   "score": 3675,
+   "name": "Pimpy_Skrimpy"
+  },
+  {
+   "place": 43,
    "score": 3620,
    "name": "PBP"
   },
   {
-   "place": 40,
+   "place": 44,
+   "score": 3617,
+   "name": "Terrorking"
+  },
+  {
+   "place": 45,
    "score": 3603,
    "name": "DraaxLP"
   },
   {
-   "place": 41,
+   "place": 46,
    "score": 3594,
    "name": "Courtney Strike"
   },
   {
-   "place": 42,
+   "place": 47,
    "score": 3587,
    "name": "donutman"
   },
   {
-   "place": 43,
+   "place": 48,
    "score": 3584,
    "name": "Seyven"
   },
   {
-   "place": 44,
+   "place": 49,
    "score": 3581,
    "name": "omberzombie"
   },
   {
-   "place": 45,
+   "place": 50,
    "score": 3578,
    "name": "Lapisaurus"
-  },
-  {
-   "place": 46,
-   "score": 3569,
-   "name": "nyn.acm"
-  },
-  {
-   "place": 47,
-   "score": 3521,
-   "name": "aitorca.89"
-  },
-  {
-   "place": 48,
-   "score": 3515,
-   "name": "floremodt"
-  },
-  {
-   "place": 49,
-   "score": 3501,
-   "name": "Master Fry"
-  },
-  {
-   "place": 50,
-   "score": 3491,
-   "name": "bxdfr"
   }
  ]
 }

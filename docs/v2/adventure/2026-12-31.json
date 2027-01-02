@@ -1,8 +1,8 @@
 {
  "kind": "adventure",
  "period": "2026-12-31",
- "final": false,
- "updatedUtc": "2027-01-01T20:47:15+00:00",
+ "final": true,
+ "updatedUtc": "2027-01-02T01:55:33+00:00",
  "players": 116,
  "modifier": "No Bonus Dice",
  "top": [

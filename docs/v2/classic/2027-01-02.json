@@ -1,0 +1,45 @@
+{
+ "kind": "classic",
+ "period": "2027-01-02",
+ "final": false,
+ "updatedUtc": "2027-01-02T01:55:33+00:00",
+ "players": 7,
+ "modifier": "Dabble Run",
+ "top": [
+  {
+   "place": 1,
+   "score": 24785,
+   "name": "FearLesS"
+  },
+  {
+   "place": 2,
+   "score": 23570,
+   "name": "Mukade"
+  },
+  {
+   "place": 3,
+   "score": 22535,
+   "name": "w i n d u u f m"
+  },
+  {
+   "place": 4,
+   "score": 19925,
+   "name": "Tonan"
+  },
+  {
+   "place": 5,
+   "score": 18809,
+   "name": "NightMonkey"
+  },
+  {
+   "place": 6,
+   "score": 5969,
+   "name": "Pingu"
+  },
+  {
+   "place": 7,
+   "score": 1268,
+   "name": "gotrice10"
+  }
+ ]
+}
